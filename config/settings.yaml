@@ -173,7 +173,7 @@ filters:                           # code-level filters run BEFORE any LLM call
     # Cities you would happily work in, including the metro's own name if postings use
     # it ("Bay Area", "Greater Boston"). Matching is whole-word and case-insensitive, so
     # list the forms that actually appear in job postings. Replace this list with yours.
-    preferred: ["Seattle", "Bellevue", "Redmond", "Kirkland"]
+    preferred: ["San Francisco", "South San Francisco", "San Mateo", "Palo Alto", "Mountain View", "Sunnyvale", "San Jose", "Oakland", "Bay Area"]
     accept_remote_us: true
     accept_other_us: true          # allowed, but scored lower
 

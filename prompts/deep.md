@@ -60,7 +60,7 @@ Return JSON:
 
 ## Reference example (real past output, for calibration)
 
-**Job:** Contoso Robotics — [2027] Software Engineer, Early Career, Seattle. General early-career SWE: full development lifecycle, distributed systems at high event volume, cross-functional teams; ML/LLMs listed as things to "investigate and experiment with"; team matching across Infra, Platform, Search & Discovery, Applied AI. Accepts Go, Java, Node.js, Ruby, Python, C++. Cover letter optional; form asks for Cumulative GPA and full-time availability date.
+**Job:** Contoso Robotics — [2027] Software Engineer, Early Career, Sunnyvale. General early-career SWE: full development lifecycle, distributed systems at high event volume, cross-functional teams; ML/LLMs listed as things to "investigate and experiment with"; team matching across Infra, Platform, Search & Discovery, Applied AI. Accepts Go, Java, Node.js, Ruby, Python, C++. Cover letter optional; form asks for Cumulative GPA and full-time availability date.
 
 **Output (prose form):**
 

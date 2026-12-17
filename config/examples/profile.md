@@ -17,7 +17,7 @@ Copy this file to `config/profile.md` and edit it. Your copy is gitignored.
 - Name: John Doe (placeholder)
 - MS Computer Science (Machine Learning), Example State University
 - US citizen — never requires visa sponsorship
-- Based in Seattle, WA
+- Based in the San Francisco Bay Area, CA
 
 ## Timeline (important for timing fit)
 
@@ -33,7 +33,7 @@ Individual-contributor roles only — no management tracks.
 
 ## Location preference (ranked)
 
-1. Seattle metro
+1. San Francisco Bay Area
 2. Remote (US)
 3. Elsewhere in the US
 4. Outside the US — only worth surfacing occasionally
