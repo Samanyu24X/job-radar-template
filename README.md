@@ -210,6 +210,11 @@ and commits `data/state.json` back so the screen cache, usage counters and job s
 survive between runs. It also **fails fast if an `ANTHROPIC_API_KEY` secret exists**, since
 that would silently move every call onto metered API billing.
 
+**On a fork, workflows are disabled until you turn them on.** Open the **Actions** tab and
+confirm the prompt, or no cron and no `workflow_dispatch` will ever fire. Secrets go in
+**Settings → Secrets and variables → Actions → New repository secret**; a fork does not
+inherit the upstream repo's secrets.
+
 Repository secrets:
 
 | Secret | Needed for | Where it comes from |
@@ -237,7 +242,7 @@ Behavior is config-driven — tune the YAML/Markdown, not the code.
 | `config/settings.yaml` | Models, run limits, filters, scoring weights, freshness, email |
 | `config/companies.yaml` | Target companies, tags, board slugs, `ats: other` for JSearch-only |
 | `config/profile.md` | Who I am, timeline, interests, hard skips, writing rules |
-| `config/resumes/*.md` | Both resumes — **never edited by this tool** |
+| `config/resumes/*.md` | One file per resume, wired up in `resumes:` — **never edited by this tool** |
 | `prompts/*.md` | The LLM prompts and their JSON schemas |
 
 `data/boards.json` and `data/state.json` are committed on purpose: the Actions workflow

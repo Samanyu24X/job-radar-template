@@ -109,8 +109,24 @@ Read the funnel **with** them and say what it means:
 Review the **ambiguous** boards from `discover` together. A guessed slug can land on a
 different company entirely, so each one needs a human look.
 
-Finally, tell them a second dry run reports the *same* jobs rather than zero — nothing was
+Then tell them a second dry run reports the *same* jobs rather than zero — nothing was
 emailed, so nothing was consumed.
+
+Verify their Claude credentials before spending anything — this calls nothing:
+
+```bash
+uv run jobradar llm-check --dry-run
+```
+
+It reports the resolved backend and whether they are signed in. `claude --version` proves the
+CLI is installed, not that it is authenticated. On an auth error, send them to
+`claude auth login`.
+
+Then, once the funnel looks right and they say go ahead, the first live call:
+
+```bash
+uv run jobradar llm-check        # one small batch, real usage numbers
+```
 
 ## Rules
 

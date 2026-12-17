@@ -123,7 +123,27 @@ fastest way to tell an over-tight filter from a genuinely quiet day. Look for:
 - a second run reports the **same** jobs, not zero — nothing was emailed, so nothing was
   consumed
 
-Then the real thing:
+### Check your Claude credentials — free
+
+```bash
+uv run jobradar llm-check --dry-run
+```
+
+Calls nothing. It prints which backend it resolved, **whether you are signed in** and on what
+(`auth: local login, subscription — no per-call billing`), your month-to-date usage, the caps,
+and the exact `claude -p` command it would run. `claude --version` only proves the CLI is
+installed; this proves it is signed in. If it isn't, run `claude auth login`.
+
+### Then one real call, before a whole run
+
+```bash
+uv run jobradar llm-check        # screens ONE small batch and reports usage
+```
+
+Real token counts and a cost estimate for a single batch — the honest way to judge what a
+full run costs before you make one.
+
+### Then the real thing
 
 ```bash
 uv run jobradar run              # screens, scores, renders, sends
