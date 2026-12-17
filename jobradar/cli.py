@@ -7,9 +7,13 @@ first model call and needs no credentials at all.
 
 from __future__ import annotations
 
+import contextlib
+import functools
 import json
 import logging
 import sys
+import typing
+from collections.abc import Iterator
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -67,6 +71,45 @@ def _setup_logging(verbose: bool) -> None:
         level=logging.DEBUG if verbose else logging.WARNING,
         format="%(levelname)s %(name)s: %(message)s",
     )
+
+
+# `--json` is documented as machine-readable, so the payload has to be the ONLY thing on
+# stdout. These commands also print progress, funnels and usage lines, which used to land
+# on stdout either side of the payload and made `json.load` fail on the raw output.
+#
+# Rather than route ~50 `click.echo` calls by hand, this points `sys.stdout` at stderr for
+# the duration of the command — `click.echo` resolves it per call — and keeps the real
+# stream aside for the payload. Non-`--json` runs are untouched.
+_PAYLOAD_OUT: typing.TextIO | None = None
+
+
+@contextlib.contextmanager
+def _payload_stdout_only(active: bool) -> Iterator[None]:
+    global _PAYLOAD_OUT
+    if not active:
+        yield
+        return
+    real = sys.stdout
+    sys.stdout, _PAYLOAD_OUT = sys.stderr, real
+    try:
+        yield
+    finally:
+        sys.stdout, _PAYLOAD_OUT = real, None
+
+
+def _emit_payload(text: str) -> None:
+    """Write machine-readable output to stdout, wherever stdout really is."""
+    click.echo(text, file=_PAYLOAD_OUT)
+
+
+def _json_aware(f):
+    """Give a command with a `--json` flag a stdout reserved for its payload."""
+    @functools.wraps(f)
+    def wrapper(*args, **kwargs):
+        with _payload_stdout_only(bool(kwargs.get("as_json"))):
+            return f(*args, **kwargs)
+
+    return wrapper
 
 
 @click.group(context_settings={"help_option_names": ["-h", "--help"]})
@@ -142,6 +185,7 @@ def discover(only: str | None, quiet: bool) -> None:
     help="Exit early unless it's the local send window and today's digest hasn't gone "
          "out. For the Actions schedule, which fires twice to cover PST and PDT.",
 )
+@_json_aware
 def run(
     no_llm: bool,
     dry_run: bool,
@@ -195,7 +239,7 @@ def run(
     )
 
     if as_json:
-        click.echo(
+        _emit_payload(
             json.dumps(
                 [json.loads(j.model_dump_json()) for j in result.jobs], indent=2
             )
@@ -752,6 +796,7 @@ def send_test(to_addr: str | None) -> None:
 @main.command("deep")
 @click.argument("job_id")
 @click.option("--json", "as_json", is_flag=True, help="Emit the raw analysis JSON.")
+@_json_aware
 def deep_cmd(job_id: str, as_json: bool) -> None:
     """Deep-analyze one job on demand, by id or unique prefix.
 
@@ -822,7 +867,7 @@ def deep_cmd(job_id: str, as_json: bool) -> None:
     if as_json:
         from dataclasses import asdict
 
-        click.echo(json.dumps(asdict(analysis), indent=2, default=str))
+        _emit_payload(json.dumps(asdict(analysis), indent=2, default=str))
     else:
         _print_deep(job, scored, analysis, warnings)
 
