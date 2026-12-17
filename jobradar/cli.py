@@ -380,6 +380,12 @@ def run(
             "State NOT written (--no-llm without --persist). Nothing was consumed."
         )
     else:
+        # The screen cache and the usage counters are worth keeping even from a dry run:
+        # re-screening 150 jobs costs calls, and `max_calls_per_month` undercounts if a
+        # dry run's calls vanish. Saving here marks nothing emailed or shown, so the
+        # "a dry run never consumes a job" invariant holds — that is about `status`,
+        # not about whether state was written at all.
+        state.save()
         click.echo("")
         click.echo(
             "Screen cache and usage counters saved. No job was marked emailed or "

@@ -402,3 +402,71 @@ class TestScreenCache:
         state.record_seen([job])
         self._entry(state, job, version=1)
         assert state.prune_screen_cache(keep_versions={2}) == 1
+
+
+class TestDryRunSavesWhatItClaims:
+    """`jobradar run --dry-run` printed "Screen cache and usage counters saved" without
+    ever calling `state.save()`, so every dry run re-screened everything and the monthly
+    call counter undercounted.
+
+    The unit tests missed it because they call `state.save()` themselves and assert on
+    `State`; the defect was in `cli.py` deciding not to. This checks the branch that
+    prints the claim actually performs it. There is no CLI harness in this suite, so the
+    check is structural rather than behavioural — crude, but it is the assertion that
+    would have failed.
+    """
+
+    CLAIM = "Screen cache and usage counters saved"
+
+    def _run_command_source(self) -> str:
+        import inspect
+
+        from jobradar import cli
+
+        return inspect.getsource(cli.run.callback)
+
+    def test_the_claim_is_still_worded_as_expected(self):
+        """If this fails, the test below is checking a branch that no longer exists."""
+        assert self.CLAIM in self._run_command_source()
+
+    def test_the_branch_that_claims_to_save_calls_save(self):
+        import ast
+        import textwrap
+
+        tree = ast.parse(textwrap.dedent(self._run_command_source()))
+
+        def mentions_claim(node) -> bool:
+            return any(
+                isinstance(n, ast.Constant)
+                and isinstance(n.value, str)
+                and self.CLAIM in n.value
+                for n in ast.walk(node)
+            )
+
+        def calls_save(node) -> bool:
+            return any(
+                isinstance(n, ast.Call)
+                and isinstance(n.func, ast.Attribute)
+                and n.func.attr == "save"
+                for n in ast.walk(node)
+            )
+
+        # The smallest statement block that makes the claim must also do the saving.
+        claiming_blocks = [
+            body
+            for node in ast.walk(tree)
+            if isinstance(node, ast.If)
+            for body in (node.body, node.orelse)
+            if body and mentions_claim(ast.Module(body=body, type_ignores=[]))
+            and not any(
+                isinstance(inner, ast.If)
+                and mentions_claim(inner)
+                for inner in body
+            )
+        ]
+        assert claiming_blocks, "no branch makes the claim — did the wording change?"
+        for body in claiming_blocks:
+            assert calls_save(ast.Module(body=body, type_ignores=[])), (
+                "the branch printing "
+                f"{self.CLAIM!r} does not call state.save() — the message would lie"
+            )
