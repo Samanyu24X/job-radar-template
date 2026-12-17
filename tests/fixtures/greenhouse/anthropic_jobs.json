@@ -1,0 +1,281 @@
+{
+ "jobs": [
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5445760008",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 4542825008,
+   "location": {
+    "name": "London, UK"
+   },
+   "metadata": [
+    {
+     "id": 4036944008,
+     "name": "Location Type",
+     "value": "On-Site",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 5445760008,
+   "updated_at": "2026-10-16T06:18:15-04:00",
+   "requisition_id": "267263",
+   "title": "Applied AI Engineer, Beneficial Deployments (Clinical Development, Rare and Neglected Diseases)",
+   "company_name": "Anthropic",
+   "first_published": "2026-10-06T16:06:00-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt;\n&lt;p&gt;Anthropic\u2019s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Anthropic&#39;s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;About Beneficial Deployments&lt;/strong&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;Beneficial Deployments ensures AI reaches and benefits the communities that need it most. We partner with nonprofits, foundations, and mission-driven organizations to deploy Claude in education, global health, economic mobility, and life sciences \u2014 focusing on raising the floor for those who need it most.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;About the Role&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;We&#39;re looking for an Applied AI Engineer to join our Beneficial Deployments, Life Sciences team. This is a partner-facing role: you&#39;ll support nonprofits, research institutes, academic medical centres and public-sector funders as they use Claude to get treatments to patients with rare and neglected diseases, where there is little or no commercial incentive to fund development.&lt;/p&gt;\n&lt;p&gt;The role focuses on clinical development, where we think Claude can help these partners today. Trials in these diseases have small patient populations, investigator-led or nonprofit funding and little operational support, and they often stall on protocol quality, operational risk and site start-up. Claude can help teams design better trials and start them sooner. Much of this work is drug repurposing: testing new uses for approved, usually off-patent or generic medicines, whose known safety profiles can let a good hypothesis reach patients years sooner than a new molecule.&lt;/p&gt;\n&lt;p&gt;You&#39;ll advise and embed in partners&#39; teams, building alongside their engineers, scientists and clinicians.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Responsibilities&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Work with partners&#39; trial teams to design, review and prioritise clinical trials with Claude: drafting and reviewing protocols and statistical analysis plans, and flagging enrolment and operational risks.&lt;/li&gt;\n&lt;li&gt;Build and validate tools that help partners find new uses for approved, mostly off-patent medicines in rare and neglected diseases, from literature, omics and patient data, and assemble the evidence ... [truncated for fixture]",
+   "departments": [
+    {
+     "id": 4079949008,
+     "name": "Applied AI",
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "offices": [
+    {
+     "id": 4001220008,
+     "name": "London, UK",
+     "location": "London, England, United Kingdom",
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5440821008",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 4556128008,
+   "location": {
+    "name": "London, UK"
+   },
+   "metadata": [
+    {
+     "id": 4036944008,
+     "name": "Location Type",
+     "value": "On-Site",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 5440821008,
+   "updated_at": "2026-10-14T06:49:28-04:00",
+   "requisition_id": "267806",
+   "title": "Applied AI Engineer, Beneficial Deployments (Lab Automation)",
+   "company_name": "Anthropic",
+   "first_published": "2026-10-13T07:46:09-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt;\n&lt;p&gt;Anthropic\u2019s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Anthropic&#39;s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;About Beneficial Deployments&lt;/strong&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;Beneficial Deployments ensures AI reaches and benefits the communities that need it most. We partner with nonprofits, foundations, and mission-driven organizations to deploy Claude in education, global health, economic mobility, and life sciences \u2014 focusing on raising the floor for those who need it most.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;About the Role&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;We&#39;re looking for an Applied AI Engineer to join our Beneficial Deployments, Life Sciences team. Our goal is for Claude to close the loop on scientific discovery, and a significant part of this is helping Claude to drive scientific hardware and software. You&#39;ll help deploy the Model Hardware Standard (MHS) to labs doing the world\u2019s most important research. You\u2019ll scale what you learn in the field by contributing back to the standard, building scalable assets, and driving associated internal product and research direction.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Responsibilities&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Work with labs to automate their experiments end-to-end with Claude - from advising, to prototyping, to writing production code.&lt;/li&gt;\n&lt;li&gt;Drive product, engineering and research direction based on field experience - e.g. building evals to measure limitations of our models in the physical world (capabilities and safety), developing new features on MHS, etc.&lt;/li&gt;\n&lt;li&gt;Scale your impact to the long tail of labs through reusable cookbooks, documentation, and other assets.&lt;/li&gt;\n&lt;li&gt;Be an EMEA ambassador for Claude in the lab - you\u2019ll both inspire and build trust with scientific audiences, from small settings to large conferences.&lt;/li&gt;\n&lt;li&gt;This role will require significant travel&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;You Might Be a Good Fit If You Have&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Hands-on experience connecting software to lab robots and instruments (liquid handlers, plate readers, scheduling software, LIMS), ideally in an automated ... [truncated for fixture]",
+   "departments": [
+    {
+     "id": 4079949008,
+     "name": "Applied AI",
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "offices": [
+    {
+     "id": 4001220008,
+     "name": "London, UK",
+     "location": "London, England, United Kingdom",
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5437172008",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 4554535008,
+   "location": {
+    "name": "San Francisco, CA | New York City, NY"
+   },
+   "metadata": [
+    {
+     "id": 4036944008,
+     "name": "Location Type",
+     "value": "On-Site",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 5437172008,
+   "updated_at": "2026-11-12T15:30:24-05:00",
+   "requisition_id": "PIP-267770",
+   "title": "Applied AI Engineer, Beneficial Deployments, Life Sciences (Molecular Design)",
+   "company_name": "Anthropic",
+   "first_published": "2026-09-28T22:57:03-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt;\n&lt;p&gt;Anthropic\u2019s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;strong&gt;About Beneficial Deployments&lt;/strong&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;Beneficial Deployments ensures AI reaches and benefits the communities that need it most. We partner with nonprofits, foundations, and mission-driven organizations to deploy Claude in education, global health, economic mobility, and life sciences \u2014 focusing on raising the floor for those who need it most.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;About the Role&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;We&#39;re looking for an Applied AI Engineer to join our Beneficial Deployments, Life Sciences team, focused on using Claude to speed up protein and small-molecule design. You&#39;ll work with research partners to apply modern design and structure models to real discovery problems, and build the agents and skills that turn those tools into end-to-end workflows. This role is about applying design models, not building new ones.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Responsibilities&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Work with research partners on protein and molecular design end-to-end with Claude, from advising, to prototyping, to writing production code.&lt;/li&gt;\n&lt;li&gt;Work in a design\u2013make\u2013test loop with wet-lab partners (e.g. antibody-repertoire mining, MD prep / trajectory analysis at proteome scale) and turn the expert steps into reusable agents/skills.&lt;/li&gt;\n&lt;li&gt;Build agents and skills that wrap design and structure tools into end-to-end workflows.&lt;/li&gt;\n&lt;li&gt;Support research efforts aimed at better understanding the protein sequence-to-function relationship&lt;/li&gt;\n&lt;li&gt;Help partners measure where AI speeds up their design cycles, and where it doesn&#39;t.&lt;/li&gt;\n&lt;li&gt;Drive product, engineering and research direction from field experience, e.g. benchmarks and evals for design and structure tasks (capabilities and safety).&lt;/li&gt;\n&lt;li&gt;Scale your impact to the long tail of labs through reusable skills, cookbooks and docs.&lt;/li&gt;\n&lt;li&gt;Be an ambassador for Claude in molecular design, from small settings to large conferences.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2&gt;&amp;nbsp;&lt;/h2&gt;\n&lt;p&gt;&lt;strong&gt;You Might Be a Good Fit If You Have&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Hands-on experience applying protein or small-molecule design to real drug development programs, in an AI-first biotech, pharma, a rare-disease non-profit, a research institute, or a translational academic design lab.&lt;/li&gt;\n&lt;li&gt;Experience with molecular dynamics ... [truncated for fixture]",
+   "departments": [
+    {
+     "id": 4079949008,
+     "name": "Applied AI",
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "offices": [
+    {
+     "id": 4001218008,
+     "name": "San Francisco, CA",
+     "location": "San Francisco, California, United States",
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5456619008",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 4563891008,
+   "location": {
+    "name": "San Francisco, CA | Seattle, WA"
+   },
+   "metadata": [
+    {
+     "id": 4036944008,
+     "name": "Location Type",
+     "value": "On-Site",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 5456619008,
+   "updated_at": "2026-10-19T11:17:24-04:00",
+   "requisition_id": "REQ-26-1145-01",
+   "title": "3P Revenue Accounting & Reporting",
+   "company_name": "Anthropic",
+   "first_published": "2026-10-19T11:17:24-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt;\n&lt;p&gt;Anthropic\u2019s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;&lt;strong&gt;About the role&lt;/strong&gt;&lt;/h2&gt;\n&lt;p&gt;We are looking for a Senior Manager, 3P Revenue Accounting &amp;amp; Reporting to join our Accounting team. You will own revenue recognition, month-end close and reporting for Claude sold through our cloud service provider (CSP) channels: AWS Bedrock, Google Cloud Vertex AI and Microsoft Azure Marketplace. These channels are among the fastest-growing revenue streams at the company. They run on consumption-based, partner-reported data that changes every month.&lt;/p&gt;\n&lt;p&gt;You will be the accounting point of contact for the finance and partner teams at AWS, Google and Microsoft. Internally, you will partner with Finance, FAB, Engineering and business teams to turn partner billing feeds into accurate, auditable revenue. You will also lead the automation of a close that is still heavily manual. If you want to build the financial infrastructure behind a fast-growing AI company, come join us in our mission to build safe, beneficial AI.&lt;/p&gt;\n&lt;h2&gt;&lt;strong&gt;Key responsibilities&lt;/strong&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;Lead the revenue close for cloud service provider Marketplace within a listed company timeline.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Prepare and review revenue, revenue-share, reserve journal entries, accruals and true-ups including memos for accounting assessments and judgments.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Own balance sheet reconciliations, reserves, and the usage-to-invoice-to-cash bridge.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Perform monthly and quarterly flux analysis and prepare flux decks for leadership.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Own quarter-end deliverables, including footnote disclosures, flux commentary and presentations to leadership and Corporate Accounting.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Serve as the primary contact for external auditors.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Review the work of accountants and contractors, set the close calendar, and keep close packages complete and audit-ready.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;Own monthly and quarterly 3P revenue reporting for leadership and FP&amp;amp;A, by partner, model, product, region and customer.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Review partner usage, invoice, disbursement and fraud reports each month, and resolve data issues before close.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Serve as the accounting point of cont ... [truncated for fixture]",
+   "departments": [
+    {
+     "id": 4002052008,
+     "name": "Finance",
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "offices": [
+    {
+     "id": 4001218008,
+     "name": "San Francisco, CA",
+     "location": "San Francisco, California, United States",
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/4461450008",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 4147866008,
+   "location": {
+    "name": "New York City, NY; San Francisco, CA | New York City, NY"
+   },
+   "metadata": [
+    {
+     "id": 4036944008,
+     "name": "Location Type",
+     "value": "On-Site",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 4461450008,
+   "updated_at": "2026-08-21T21:32:54-04:00",
+   "requisition_id": "3356",
+   "title": "Account Executive, AI Native",
+   "company_name": "Anthropic",
+   "first_published": "2024-12-20T13:53:38-05:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt;\n&lt;p&gt;Anthropic\u2019s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;div&gt;\n&lt;h2&gt;About the role&lt;/h2&gt;\n&lt;/div&gt;\n&lt;div&gt;As a AI Native Account Executive at Anthropic, you\u2019ll drive adoption of safe, frontier AI by securing strategic deals with some of the fastest growing startups in the world. You\u2019ll leverage your consultative sales expertise to propel revenue growth while becoming a trusted partner to customers, helping them embed and deploy AI while uncovering its full range of capabilities. In collaboration with GTM, product, and marketing teams, you\u2019ll continuously refine our value proposition, sales methodology, and market positioning to ensure differentiated value across the landscape.&lt;/div&gt;\n&lt;div&gt;&amp;nbsp;&lt;/div&gt;\n&lt;div&gt;The ideal candidate will have a passion for developing new market segments, pinpointing high-potential opportunities, and executing strategies to capture them. By driving deployment of Anthropic&#39;s emerging products, you will help enterprises obtain new capabilities while also advancing the ethical development of AI.&lt;/div&gt;\n&lt;h2&gt;Responsibilities:&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;Win new business and drive revenue for Anthropic. Find your way to the right people at prospective customers, educate them about LLMs, and help them succeed with Anthropic. You\u2019ll own the full sales cycle, from first outbound to launch&lt;/li&gt;\n&lt;li&gt;Design and execute innovative sales strategies to meet and exceed revenue quotas. Analyze market landscapes, trends, and dynamics to translate high-level plans into targeted sales activities, partnerships, and campaigns&lt;/li&gt;\n&lt;li&gt;Spearhead market expansion by pinpointing new customer segments and use cases. Collaborate cross-functionally to differentiate our offerings and sustain a competitive edge&lt;/li&gt;\n&lt;li&gt;Inform product roadmaps and features by gathering customer feedback and conveying market needs. Provide insights that strengthen our value proposition and enhance the customer experience&lt;/li&gt;\n&lt;li&gt;Continuously refine the sales methodology by incorporating learnings into playbooks, templates, and best practices. Identify process improvements that optimize sales productivity and consistency&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2&gt;You may be a good fit if you have:&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;4+ years of experience prospecting and closing startup leads, driving adoption of emerging technologies with a consultative, solutions-oriented sales approach&lt;/li&gt;\n&lt;li&gt;Familiarity working within complex sales cycles, selling to te ... [truncated for fixture]",
+   "departments": [
+    {
+     "id": 4002062008,
+     "name": "Sales",
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "offices": [
+    {
+     "id": 4001219008,
+     "name": "New York City, NY",
+     "location": "New York, New York, United States",
+     "child_ids": [],
+     "parent_id": null
+    },
+    {
+     "id": 4001218008,
+     "name": "San Francisco, CA",
+     "location": "San Francisco, California, United States",
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.jobradar.daily</string>
+
+  <!-- The script must live OUTSIDE ~/Desktop, ~/Documents and ~/Downloads: macOS TCC
+       denies a LaunchAgent access to those without Full Disk Access, and the job dies with
+       a bare "Operation not permitted". Install it with:
+         cp scripts/trigger-digest.sh ~/.local/bin/jobradar-trigger.sh
+         chmod +x ~/.local/bin/jobradar-trigger.sh
+         cp scripts/com.jobradar.daily.plist ~/Library/LaunchAgents/
+         launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.jobradar.daily.plist -->
+  <key>ProgramArguments</key>
+  <array>
+    <string>/Users/YOUR_USERNAME/.local/bin/jobradar-trigger.sh</string>
+  </array>
+
+  <!-- Local time, so this follows PST/PDT without edits. Two firings: the midday send,
+       and an afternoon retry in case the Mac was asleep at 12:00 and woke after it.
+       force=false means the second is a no-op once the digest is out.
+
+       launchd replays a StartCalendarInterval missed while ASLEEP on the next wake
+       (coalescing several missed firings into one), so a closed lid only delays the
+       digest. A missed firing while the Mac was powered OFF is not replayed. -->
+  <key>StartCalendarInterval</key>
+  <array>
+    <dict>
+      <key>Hour</key><integer>12</integer>
+      <key>Minute</key><integer>0</integer>
+    </dict>
+    <dict>
+      <key>Hour</key><integer>16</integer>
+      <key>Minute</key><integer>30</integer>
+    </dict>
+  </array>
+
+  <key>StandardOutPath</key>
+  <string>/Users/YOUR_USERNAME/Library/Logs/jobradar-trigger.out.log</string>
+  <key>StandardErrorPath</key>
+  <string>/Users/YOUR_USERNAME/Library/Logs/jobradar-trigger.err.log</string>
+
+  <key>RunAtLoad</key>
+  <false/>
+</dict>
+</plist>

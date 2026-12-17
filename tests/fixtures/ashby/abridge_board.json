@@ -1,0 +1,376 @@
+{
+ "apiVersion": "1",
+ "jobs": [
+  {
+   "id": "097490e8-48c6-46e3-a0ce-882151fb4fa2",
+   "title": "Member of Technical Staff, Machine Learning",
+   "department": "Builder",
+   "team": "Science",
+   "employmentType": "FullTime",
+   "location": "SF Office",
+   "shouldDisplayCompensationOnJobPostings": true,
+   "secondaryLocations": [
+    {
+     "location": "NYC Office",
+     "address": {
+      "postalAddress": {
+       "addressRegion": "New York",
+       "addressCountry": "USA",
+       "addressLocality": "New York City"
+      }
+     }
+    }
+   ],
+   "publishedAt": "2026-11-18T20:50:04.289+00:00",
+   "isListed": true,
+   "isRemote": true,
+   "workplaceType": "Hybrid",
+   "address": {
+    "postalAddress": {
+     "addressRegion": "California",
+     "addressCountry": "USA",
+     "addressLocality": "San Francisco"
+    }
+   },
+   "jobUrl": "https://jobs.ashbyhq.com/Abridge/097490e8-48c6-46e3-a0ce-882151fb4fa2",
+   "applyUrl": "https://jobs.ashbyhq.com/Abridge/097490e8-48c6-46e3-a0ce-882151fb4fa2/application",
+   "descriptionHtml": "<h2><strong>About Abridge</strong></h2><p style=\"min-height:1.5em\">Founded in 2018, Abridge is the first AI-native clinician intelligence platform organized around the patient, built for clinicians, and designed to help health systems coordinate the clinical, financial, and evidence-based decisions for every moment of care. Powered by purpose-built AI for healthcare, Abridge connects patients, providers, payers, and life sciences companies. This year, the platform will support more than 100 million patient-clinician conversations across more than 300 of the largest and most complex health systems in the U.S. With deep workflow integration, the Abridge clinician intelligence platform has been validated to support encounters in 28+ languages across specialties and care settings.<br /><br />Abridge is setting the industry standard for the responsible deployment of Al across health systems with continual and transparent Al evaluation. Clinical decision support references and cites gold-standard sources of evidence, and features like Linked Evidence map AI-generated documentation to source data, helping clinicians quickly trust and verify the output.<br /><br />Abridge was awarded Best in KLAS for Ambient AI in 2025 and 2026, in addition to other accolades, including TIME Best Inventions of 2024 and 2025, CNBC Disruptor 2025, and Fast Company\u2019s Most Innovative Companies 2025.<br /><br />We are a growing team of practicing clinicians, AI scientists, PhDs, creatives, technologists, and engineers working together to transform healthcare. We have offices located in San Francisco, New York, and Pittsburgh.</p><h2><strong>The Role</strong></h2><p style=\"min-height:1.5em\">From transcribing medical conversations to delivering key takeaways, our trailblazing work in machine learning research makes the Abridge experience possible. We're currently looking to hire research scientists with experience in machine learning and natural language processing. The ideal candidate will bring technical mastery, fluency with foundation models, genuine interest in the medical domain, and strong critical thinking skills to the role. At Abridge, all of our ML work has a strong research component, and all of our research scientists contribute directly to real products that impact the lives of doctors. </p><h2><strong>What You'll Do</strong></h2><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Advance the state of the art in medical NLP, in areas including conversation summariz ... [truncated for fixture]",
+   "descriptionPlain": "ABOUT ABRIDGE\n\nFounded in 2018, Abridge is the first AI-native clinician intelligence platform organized around the patient, built for clinicians, and designed to help health systems coordinate the clinical, financial, and evidence-based decisions for every moment of care. Powered by purpose-built AI for healthcare, Abridge connects patients, providers, payers, and life sciences companies. This year, the platform will support more than 100 million patient-clinician conversations across more than 300 of the largest and most complex health systems in the U.S. With deep workflow integration, the Abridge clinician intelligence platform has been validated to support encounters in 28+ languages across specialties and care settings.\n\nAbridge is setting the industry standard for the responsible deployment of Al across health systems with continual and transparent Al evaluation. Clinical decision support references and cites gold-standard sources of evidence, and features like Linked Evidence map AI-generated documentation to source data, helping clinicians quickly trust and verify the output.\n\nAbridge was awarded Best in KLAS for Ambient AI in 2025 and 2026, in addition to other accolades, including TIME Best Inventions of 2024 and 2025, CNBC Disruptor 2025, and Fast Company\u2019s Most Innovative Companies 2025.\n\nWe are a growing team of practicing clinicians, AI scientists, PhDs, creatives, technologists, and engineers working together to transform healthcare. We have offices located in San Francisco, New York, and Pittsburgh.\n\n\nTHE ROLE\n\nFrom transcribing medical conversations to delivering key takeaways, our trailblazing work in machine learning research makes the Abridge experience possible. We're currently looking to hire research scientists with experience in machine learning and natural language processing. The ideal candidate will bring technical mastery, fluency with foundation models, genuine interest in the medical domain, and strong critical thinking skills to the role. At Abridge, all of our ML work has a strong research component, and all of our research scientists contribute directly to real products that impact the lives of doctors. \n\n\nWHAT YOU'LL DO\n\n - Advance the state of the art in medical NLP, in areas including conversation summarization, evidence extraction, outcome prediction, evaluation techniques, and experimentation.\n\n - Actively contribute to the wider research community by sharing and publishing original research\n\n - Help to define importa ... [truncated for fixture]",
+   "compensation": {
+    "compensationTierSummary": "$205K \u2013 $300K \u2022 Offers Equity",
+    "scrapeableCompensationSalarySummary": "$205K - $300K",
+    "compensationTiers": [
+     {
+      "id": "efcb144e-973d-4fff-9409-34d7a0ef0023",
+      "tierSummary": "Base Salary $205K \u2013 $300K \u2022 Offers Equity",
+      "title": null,
+      "additionalInformation": null,
+      "components": [
+       {
+        "id": "77a344a2-19a8-4ece-adc7-603399992e13",
+        "summary": "Base Salary $205K \u2013 $300K",
+        "compensationType": "Salary",
+        "interval": "1 YEAR",
+        "currencyCode": "USD",
+        "minValue": 205000,
+        "maxValue": 300000
+       },
+       {
+        "id": "274e8285-309d-44b6-996b-29eab26fee33",
+        "summary": "Offers Equity",
+        "compensationType": "EquityCashValue",
+        "interval": "1 YEAR",
+        "currencyCode": "USD",
+        "minValue": null,
+        "maxValue": null
+       }
+      ]
+     }
+    ],
+    "summaryComponents": [
+     {
+      "compensationType": "Salary",
+      "interval": "1 YEAR",
+      "currencyCode": "USD",
+      "minValue": 205000,
+      "maxValue": 300000
+     },
+     {
+      "compensationType": "EquityCashValue",
+      "interval": "1 YEAR",
+      "currencyCode": "USD",
+      "minValue": null,
+      "maxValue": null
+     }
+    ]
+   }
+  },
+  {
+   "id": "c3837e7e-2d59-49b6-95dc-0f670494fb31",
+   "title": "Member of Data Science Staff",
+   "department": "Operations",
+   "team": "Data Science",
+   "employmentType": "FullTime",
+   "location": "SF Office",
+   "shouldDisplayCompensationOnJobPostings": true,
+   "secondaryLocations": [],
+   "publishedAt": "2026-11-16T23:35:03.793+00:00",
+   "isListed": true,
+   "isRemote": true,
+   "workplaceType": "Hybrid",
+   "address": {
+    "postalAddress": {
+     "addressRegion": "California",
+     "addressCountry": "USA",
+     "addressLocality": "San Francisco"
+    }
+   },
+   "jobUrl": "https://jobs.ashbyhq.com/Abridge/c3837e7e-2d59-49b6-95dc-0f670494fb31",
+   "applyUrl": "https://jobs.ashbyhq.com/Abridge/c3837e7e-2d59-49b6-95dc-0f670494fb31/application",
+   "descriptionHtml": "<h2><strong>About Abridge</strong></h2><p style=\"min-height:1.5em\">Founded in 2018, Abridge is the first AI-native clinician intelligence platform organized around the patient, built for clinicians, and designed to help health systems coordinate the clinical, financial, and evidence-based decisions for every moment of care. Powered by purpose-built AI for healthcare, Abridge connects patients, providers, payers, and life sciences companies. This year, the platform will support more than 100 million patient-clinician conversations across more than 300 of the largest and most complex health systems in the U.S. With deep workflow integration, the Abridge clinician intelligence platform has been validated to support encounters in 28+ languages across specialties and care settings.<br /><br />Abridge is setting the industry standard for the responsible deployment of Al across health systems with continual and transparent Al evaluation. Clinical decision support references and cites gold-standard sources of evidence, and features like Linked Evidence map AI-generated documentation to source data, helping clinicians quickly trust and verify the output.<br /><br />Abridge was awarded Best in KLAS for Ambient AI in 2025 and 2026, in addition to other accolades, including TIME Best Inventions of 2024 and 2025, CNBC Disruptor 2025, and Fast Company\u2019s Most Innovative Companies 2025.<br /><br />We are a growing team of practicing clinicians, AI scientists, PhDs, creatives, technologists, and engineers working together to transform healthcare. We have offices located in San Francisco, New York, and Pittsburgh.</p><p style=\"min-height:1.5em\"></p><h2><strong>The Role</strong></h2><p style=\"min-height:1.5em\">Our generative AI-powered products are revolutionizing the practice of medicine, and we\u2019re looking for a highly motivated Senior Data Scientist to join our growing US-based Data Science team. Your work will be instrumental in driving product strategy, directly influencing how healthcare professionals engage with patient data. You\u2019ll work across Abridge\u2019s full product portfolio, partnering with product, engineering, science, commercial and finance teams to drive decisions with data.</p><p style=\"min-height:1.5em\"></p><h2><strong>What You'll Do</strong></h2><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\"><strong>Extract meaningful insights</strong> and <strong>identify trends and patterns</strong> relevant to our business and product, by collecting, cleaning ... [truncated for fixture]",
+   "descriptionPlain": "ABOUT ABRIDGE\n\nFounded in 2018, Abridge is the first AI-native clinician intelligence platform organized around the patient, built for clinicians, and designed to help health systems coordinate the clinical, financial, and evidence-based decisions for every moment of care. Powered by purpose-built AI for healthcare, Abridge connects patients, providers, payers, and life sciences companies. This year, the platform will support more than 100 million patient-clinician conversations across more than 300 of the largest and most complex health systems in the U.S. With deep workflow integration, the Abridge clinician intelligence platform has been validated to support encounters in 28+ languages across specialties and care settings.\n\nAbridge is setting the industry standard for the responsible deployment of Al across health systems with continual and transparent Al evaluation. Clinical decision support references and cites gold-standard sources of evidence, and features like Linked Evidence map AI-generated documentation to source data, helping clinicians quickly trust and verify the output.\n\nAbridge was awarded Best in KLAS for Ambient AI in 2025 and 2026, in addition to other accolades, including TIME Best Inventions of 2024 and 2025, CNBC Disruptor 2025, and Fast Company\u2019s Most Innovative Companies 2025.\n\nWe are a growing team of practicing clinicians, AI scientists, PhDs, creatives, technologists, and engineers working together to transform healthcare. We have offices located in San Francisco, New York, and Pittsburgh.\n\n\n\n\nTHE ROLE\n\nOur generative AI-powered products are revolutionizing the practice of medicine, and we\u2019re looking for a highly motivated Senior Data Scientist to join our growing US-based Data Science team. Your work will be instrumental in driving product strategy, directly influencing how healthcare professionals engage with patient data. You\u2019ll work across Abridge\u2019s full product portfolio, partnering with product, engineering, science, commercial and finance teams to drive decisions with data.\n\n\n\n\nWHAT YOU'LL DO\n\n - Extract meaningful insights and identify trends and patterns relevant to our business and product, by collecting, cleaning, and analyzing internal and external data.\n\n - Ensure end-to-end visibility and understanding of our AI generation pipelines, from internal quality metrics to automated assessment in production.\n\n - Investigate and correct issues identified through data operations monitors, tools, and reports.\n\n - User Behavio ... [truncated for fixture]",
+   "compensation": {
+    "compensationTierSummary": "$195K \u2013 $225K \u2022 Offers Equity",
+    "scrapeableCompensationSalarySummary": "$195K - $225K",
+    "compensationTiers": [
+     {
+      "id": "bebfcb5a-5981-48bf-acec-c3a3bb6061d6",
+      "tierSummary": "Base Salary Range $195K \u2013 $225K \u2022 Offers Equity",
+      "title": null,
+      "additionalInformation": null,
+      "components": [
+       {
+        "id": "a3c45ac7-abdf-4117-90b3-c4bf081c9644",
+        "summary": "Offers Equity",
+        "compensationType": "EquityCashValue",
+        "interval": "1 YEAR",
+        "currencyCode": "USD",
+        "minValue": null,
+        "maxValue": null
+       },
+       {
+        "id": "95d3fd74-558b-4c84-95ff-798496aed471",
+        "summary": "Base Salary Range $195K \u2013 $225K",
+        "compensationType": "Salary",
+        "interval": "1 YEAR",
+        "currencyCode": "USD",
+        "minValue": 195000,
+        "maxValue": 225000
+       }
+      ]
+     }
+    ],
+    "summaryComponents": [
+     {
+      "compensationType": "EquityCashValue",
+      "interval": "1 YEAR",
+      "currencyCode": "USD",
+      "minValue": null,
+      "maxValue": null
+     },
+     {
+      "compensationType": "Salary",
+      "interval": "1 YEAR",
+      "currencyCode": "USD",
+      "minValue": 195000,
+      "maxValue": 225000
+     }
+    ]
+   }
+  },
+  {
+   "id": "c7f09dee-07ca-444f-803d-961e7f88056b",
+   "title": "Member of Technical Staff, Machine Learning Platform",
+   "department": "Builder",
+   "team": "ML Engineering",
+   "employmentType": "FullTime",
+   "location": "SF Office",
+   "shouldDisplayCompensationOnJobPostings": true,
+   "secondaryLocations": [],
+   "publishedAt": "2025-08-25T17:05:29.951+00:00",
+   "isListed": true,
+   "isRemote": true,
+   "workplaceType": "Hybrid",
+   "address": {
+    "postalAddress": {
+     "addressRegion": "California",
+     "addressCountry": "USA",
+     "addressLocality": "San Francisco"
+    }
+   },
+   "jobUrl": "https://jobs.ashbyhq.com/Abridge/c7f09dee-07ca-444f-803d-961e7f88056b",
+   "applyUrl": "https://jobs.ashbyhq.com/Abridge/c7f09dee-07ca-444f-803d-961e7f88056b/application",
+   "descriptionHtml": "<h2><strong>About Abridge</strong></h2><p style=\"min-height:1.5em\">Founded in 2018, Abridge is the first AI-native clinician intelligence platform organized around the patient, built for clinicians, and designed to help health systems coordinate the clinical, financial, and evidence-based decisions for every moment of care. Powered by purpose-built AI for healthcare, Abridge connects patients, providers, payers, and life sciences companies. This year, the platform will support more than 100 million patient-clinician conversations across more than 300 of the largest and most complex health systems in the U.S. With deep workflow integration, the Abridge clinician intelligence platform has been validated to support encounters in 28+ languages across specialties and care settings.<br /><br />Abridge is setting the industry standard for the responsible deployment of Al across health systems with continual and transparent Al evaluation. Clinical decision support references and cites gold-standard sources of evidence, and features like Linked Evidence map AI-generated documentation to source data, helping clinicians quickly trust and verify the output.<br /><br />Abridge was awarded Best in KLAS for Ambient AI in 2025 and 2026, in addition to other accolades, including TIME Best Inventions of 2024 and 2025, CNBC Disruptor 2025, and Fast Company\u2019s Most Innovative Companies 2025.<br /><br />We are a growing team of practicing clinicians, AI scientists, PhDs, creatives, technologists, and engineers working together to transform healthcare. We have offices located in San Francisco, New York, and Pittsburgh.</p><h2><strong>The Role</strong></h2><p style=\"min-height:1.5em\">As an <strong>ML Infrastructure Engineer</strong> at Abridge, you\u2019ll play a pivotal role in building and optimizing the core inference infrastructure that powers our machine learning models. Your work will be instrumental in enhancing the scalability, efficiency, and performance of our AI-driven solutions. You will work with our Infrastructure and Research teams to build, deploy, optimize and orchestrate across our AI models.</p><p style=\"min-height:1.5em\"><strong>What You'll Do</strong></p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Design, deploy and maintain scalable Kubernetes clusters for AI model inference and training</p></li><li><p style=\"min-height:1.5em\">Develop, optimize, and maintain ML model serving infrastructure, ensuring high-performance and low-latency.</p></li><li>< ... [truncated for fixture]",
+   "descriptionPlain": "ABOUT ABRIDGE\n\nFounded in 2018, Abridge is the first AI-native clinician intelligence platform organized around the patient, built for clinicians, and designed to help health systems coordinate the clinical, financial, and evidence-based decisions for every moment of care. Powered by purpose-built AI for healthcare, Abridge connects patients, providers, payers, and life sciences companies. This year, the platform will support more than 100 million patient-clinician conversations across more than 300 of the largest and most complex health systems in the U.S. With deep workflow integration, the Abridge clinician intelligence platform has been validated to support encounters in 28+ languages across specialties and care settings.\n\nAbridge is setting the industry standard for the responsible deployment of Al across health systems with continual and transparent Al evaluation. Clinical decision support references and cites gold-standard sources of evidence, and features like Linked Evidence map AI-generated documentation to source data, helping clinicians quickly trust and verify the output.\n\nAbridge was awarded Best in KLAS for Ambient AI in 2025 and 2026, in addition to other accolades, including TIME Best Inventions of 2024 and 2025, CNBC Disruptor 2025, and Fast Company\u2019s Most Innovative Companies 2025.\n\nWe are a growing team of practicing clinicians, AI scientists, PhDs, creatives, technologists, and engineers working together to transform healthcare. We have offices located in San Francisco, New York, and Pittsburgh.\n\n\nTHE ROLE\n\nAs an ML Infrastructure Engineer at Abridge, you\u2019ll play a pivotal role in building and optimizing the core inference infrastructure that powers our machine learning models. Your work will be instrumental in enhancing the scalability, efficiency, and performance of our AI-driven solutions. You will work with our Infrastructure and Research teams to build, deploy, optimize and orchestrate across our AI models.\n\nWhat You'll Do\n\n - Design, deploy and maintain scalable Kubernetes clusters for AI model inference and training\n\n - Develop, optimize, and maintain ML model serving infrastructure, ensuring high-performance and low-latency.\n\n - Collaborate with ML and product teams to scale backend infrastructure for AI-driven products, focusing on model deployment, throughput optimization, and compute efficiency.\n\n - Optimize compute-heavy workflows and enhance GPU utilization for ML workloads.\n\n - Build a robust model API orchestration syste ... [truncated for fixture]",
+   "compensation": {
+    "compensationTierSummary": "$221K \u2013 $260K",
+    "scrapeableCompensationSalarySummary": "$221K - $260K",
+    "compensationTiers": [
+     {
+      "id": "7319d544-bbca-418c-be78-0c5287925a14",
+      "tierSummary": "$221K \u2013 $260K",
+      "title": null,
+      "additionalInformation": null,
+      "components": [
+       {
+        "id": "6261b6e7-d91e-4ff9-824e-b0a89147b192",
+        "summary": "$221K \u2013 $260K",
+        "compensationType": "Salary",
+        "interval": "1 YEAR",
+        "currencyCode": "USD",
+        "minValue": 221000,
+        "maxValue": 260000
+       }
+      ]
+     }
+    ],
+    "summaryComponents": [
+     {
+      "compensationType": "Salary",
+      "interval": "1 YEAR",
+      "currencyCode": "USD",
+      "minValue": 221000,
+      "maxValue": 260000
+     }
+    ]
+   }
+  },
+  {
+   "id": "d48553c1-a360-4509-a1e0-9df6d8b480f6",
+   "title": "Member of Design Staff, Product Design",
+   "department": "Builder",
+   "team": "Product Design",
+   "employmentType": "FullTime",
+   "location": "SF Office",
+   "shouldDisplayCompensationOnJobPostings": true,
+   "secondaryLocations": [
+    {
+     "location": "NYC Office",
+     "address": {
+      "postalAddress": {
+       "addressRegion": "New York",
+       "addressCountry": "USA",
+       "addressLocality": "New York City"
+      }
+     }
+    }
+   ],
+   "publishedAt": "2025-09-02T22:25:07.056+00:00",
+   "isListed": true,
+   "isRemote": true,
+   "workplaceType": "Hybrid",
+   "address": {
+    "postalAddress": {
+     "addressRegion": "California",
+     "addressCountry": "USA",
+     "addressLocality": "San Francisco"
+    }
+   },
+   "jobUrl": "https://jobs.ashbyhq.com/Abridge/d48553c1-a360-4509-a1e0-9df6d8b480f6",
+   "applyUrl": "https://jobs.ashbyhq.com/Abridge/d48553c1-a360-4509-a1e0-9df6d8b480f6/application",
+   "descriptionHtml": "<h2><strong>About Abridge</strong></h2><p style=\"min-height:1.5em\">Founded in 2018, Abridge is the first AI-native clinician intelligence platform organized around the patient, built for clinicians, and designed to help health systems coordinate the clinical, financial, and evidence-based decisions for every moment of care. Powered by purpose-built AI for healthcare, Abridge connects patients, providers, payers, and life sciences companies. This year, the platform will support more than 100 million patient-clinician conversations across more than 300 of the largest and most complex health systems in the U.S. With deep workflow integration, the Abridge clinician intelligence platform has been validated to support encounters in 28+ languages across specialties and care settings.<br /><br />Abridge is setting the industry standard for the responsible deployment of Al across health systems with continual and transparent Al evaluation. Clinical decision support references and cites gold-standard sources of evidence, and features like Linked Evidence map AI-generated documentation to source data, helping clinicians quickly trust and verify the output.<br /><br />Abridge was awarded Best in KLAS for Ambient AI in 2025 and 2026, in addition to other accolades, including TIME Best Inventions of 2024 and 2025, CNBC Disruptor 2025, and Fast Company\u2019s Most Innovative Companies 2025.<br /><br />We are a growing team of practicing clinicians, AI scientists, PhDs, creatives, technologists, and engineers working together to transform healthcare. We have offices located in San Francisco, New York, and Pittsburgh.</p><h2>The Role</h2><p style=\"min-height:1.5em\">As a Product Designer at Abridge, you won\u2019t just be designing software. You\u2019ll be redesigning the future of healthcare delivery. You\u2019ll create experiences that give clinicians back time, reduce cognitive load, and enable doctors to give their patients undivided attention again.</p><p style=\"min-height:1.5em\">Healthcare is broken in ways most people don\u2019t see. Clinicians spend much of their time on administrative tasks, contributing to unprecedented burnout and compromised patient care. The current state of clinical documentation forces doctors to choose between looking at their patients and looking at their computers.</p><p style=\"min-height:1.5em\">We\u2019re hiring product designers with a range of experience levels, strengths, and areas of expertise. Your scope will reflect what you bring to the team, but every designer ... [truncated for fixture]",
+   "descriptionPlain": "ABOUT ABRIDGE\n\nFounded in 2018, Abridge is the first AI-native clinician intelligence platform organized around the patient, built for clinicians, and designed to help health systems coordinate the clinical, financial, and evidence-based decisions for every moment of care. Powered by purpose-built AI for healthcare, Abridge connects patients, providers, payers, and life sciences companies. This year, the platform will support more than 100 million patient-clinician conversations across more than 300 of the largest and most complex health systems in the U.S. With deep workflow integration, the Abridge clinician intelligence platform has been validated to support encounters in 28+ languages across specialties and care settings.\n\nAbridge is setting the industry standard for the responsible deployment of Al across health systems with continual and transparent Al evaluation. Clinical decision support references and cites gold-standard sources of evidence, and features like Linked Evidence map AI-generated documentation to source data, helping clinicians quickly trust and verify the output.\n\nAbridge was awarded Best in KLAS for Ambient AI in 2025 and 2026, in addition to other accolades, including TIME Best Inventions of 2024 and 2025, CNBC Disruptor 2025, and Fast Company\u2019s Most Innovative Companies 2025.\n\nWe are a growing team of practicing clinicians, AI scientists, PhDs, creatives, technologists, and engineers working together to transform healthcare. We have offices located in San Francisco, New York, and Pittsburgh.\n\n\nTHE ROLE\n\nAs a Product Designer at Abridge, you won\u2019t just be designing software. You\u2019ll be redesigning the future of healthcare delivery. You\u2019ll create experiences that give clinicians back time, reduce cognitive load, and enable doctors to give their patients undivided attention again.\n\nHealthcare is broken in ways most people don\u2019t see. Clinicians spend much of their time on administrative tasks, contributing to unprecedented burnout and compromised patient care. The current state of clinical documentation forces doctors to choose between looking at their patients and looking at their computers.\n\nWe\u2019re hiring product designers with a range of experience levels, strengths, and areas of expertise. Your scope will reflect what you bring to the team, but every designer at Abridge is expected to take meaningful ownership, navigate ambiguity, and help raise the quality of our products and practice.\n\nThis role is for someone who dreams big and ca ... [truncated for fixture]",
+   "compensation": {
+    "compensationTierSummary": "$218K \u2013 $299K \u2022 Offers Equity",
+    "scrapeableCompensationSalarySummary": "$218K - $299K",
+    "compensationTiers": [
+     {
+      "id": "eafec82c-1765-476e-b154-ef6482706acc",
+      "tierSummary": "Estimated base salary for NYC / SF $218K \u2013 $299K \u2022 Offers Equity",
+      "title": null,
+      "additionalInformation": null,
+      "components": [
+       {
+        "id": "42a091b9-a160-4833-b01e-3be3ba775ecc",
+        "summary": "Offers Equity",
+        "compensationType": "EquityCashValue",
+        "interval": "1 YEAR",
+        "currencyCode": "USD",
+        "minValue": null,
+        "maxValue": null
+       },
+       {
+        "id": "34609a5a-be11-495b-80d3-69f8bca2828a",
+        "summary": "Estimated base salary for NYC / SF $218K \u2013 $299K",
+        "compensationType": "Salary",
+        "interval": "1 YEAR",
+        "currencyCode": "USD",
+        "minValue": 218000,
+        "maxValue": 299000
+       }
+      ]
+     }
+    ],
+    "summaryComponents": [
+     {
+      "compensationType": "EquityCashValue",
+      "interval": "1 YEAR",
+      "currencyCode": "USD",
+      "minValue": null,
+      "maxValue": null
+     },
+     {
+      "compensationType": "Salary",
+      "interval": "1 YEAR",
+      "currencyCode": "USD",
+      "minValue": 218000,
+      "maxValue": 299000
+     }
+    ]
+   }
+  },
+  {
+   "id": "03a3231f-8361-405e-87a6-192d710ca912",
+   "title": "Member of Technical Staff, Research Science",
+   "department": "Builder",
+   "team": "Strategic Research",
+   "employmentType": "FullTime",
+   "location": "NYC Office",
+   "shouldDisplayCompensationOnJobPostings": true,
+   "secondaryLocations": [],
+   "publishedAt": "2026-03-03T21:19:40.269+00:00",
+   "isListed": true,
+   "isRemote": true,
+   "workplaceType": "Hybrid",
+   "address": {
+    "postalAddress": {
+     "addressRegion": "New York",
+     "addressCountry": "USA",
+     "addressLocality": "New York City"
+    }
+   },
+   "jobUrl": "https://jobs.ashbyhq.com/Abridge/03a3231f-8361-405e-87a6-192d710ca912",
+   "applyUrl": "https://jobs.ashbyhq.com/Abridge/03a3231f-8361-405e-87a6-192d710ca912/application",
+   "descriptionHtml": "<h2><strong>About Abridge</strong></h2><p style=\"min-height:1.5em\">Founded in 2018, Abridge is the first AI-native clinician intelligence platform organized around the patient, built for clinicians, and designed to help health systems coordinate the clinical, financial, and evidence-based decisions for every moment of care. Powered by purpose-built AI for healthcare, Abridge connects patients, providers, payers, and life sciences companies. This year, the platform will support more than 100 million patient-clinician conversations across more than 300 of the largest and most complex health systems in the U.S. With deep workflow integration, the Abridge clinician intelligence platform has been validated to support encounters in 28+ languages across specialties and care settings.<br /><br />Abridge is setting the industry standard for the responsible deployment of Al across health systems with continual and transparent Al evaluation. Clinical decision support references and cites gold-standard sources of evidence, and features like Linked Evidence map AI-generated documentation to source data, helping clinicians quickly trust and verify the output.<br /><br />Abridge was awarded Best in KLAS for Ambient AI in 2025 and 2026, in addition to other accolades, including TIME Best Inventions of 2024 and 2025, CNBC Disruptor 2025, and Fast Company\u2019s Most Innovative Companies 2025.<br /><br />We are a growing team of practicing clinicians, AI scientists, PhDs, creatives, technologists, and engineers working together to transform healthcare. We have offices located in San Francisco, New York, and Pittsburgh.</p><p style=\"min-height:1.5em\"></p><h2><strong>The Role</strong></h2><p style=\"min-height:1.5em\">Abridge is hiring Members of Technical Staff to join our Strategic Research team. We are looking for candidates who combine strong computational and quantitative research skills with a deep understanding of clinical care\u2014and who want to apply these skills in translational research to develop better clinical AI, establish better evidence, and support better care delivery.</p><p style=\"min-height:1.5em\">You may be a clinician-engineer or clinician informaticist with an established record of high-impact research, or a computational scientist who has years of experience working closely with clinicians and health systems. You understand how care is delivered, have worked extensively with clinical data, and can lead scientific collaborations with experienced researchers and  ... [truncated for fixture]",
+   "descriptionPlain": "ABOUT ABRIDGE\n\nFounded in 2018, Abridge is the first AI-native clinician intelligence platform organized around the patient, built for clinicians, and designed to help health systems coordinate the clinical, financial, and evidence-based decisions for every moment of care. Powered by purpose-built AI for healthcare, Abridge connects patients, providers, payers, and life sciences companies. This year, the platform will support more than 100 million patient-clinician conversations across more than 300 of the largest and most complex health systems in the U.S. With deep workflow integration, the Abridge clinician intelligence platform has been validated to support encounters in 28+ languages across specialties and care settings.\n\nAbridge is setting the industry standard for the responsible deployment of Al across health systems with continual and transparent Al evaluation. Clinical decision support references and cites gold-standard sources of evidence, and features like Linked Evidence map AI-generated documentation to source data, helping clinicians quickly trust and verify the output.\n\nAbridge was awarded Best in KLAS for Ambient AI in 2025 and 2026, in addition to other accolades, including TIME Best Inventions of 2024 and 2025, CNBC Disruptor 2025, and Fast Company\u2019s Most Innovative Companies 2025.\n\nWe are a growing team of practicing clinicians, AI scientists, PhDs, creatives, technologists, and engineers working together to transform healthcare. We have offices located in San Francisco, New York, and Pittsburgh.\n\n\n\n\nTHE ROLE\n\nAbridge is hiring Members of Technical Staff to join our Strategic Research team. We are looking for candidates who combine strong computational and quantitative research skills with a deep understanding of clinical care\u2014and who want to apply these skills in translational research to develop better clinical AI, establish better evidence, and support better care delivery.\n\nYou may be a clinician-engineer or clinician informaticist with an established record of high-impact research, or a computational scientist who has years of experience working closely with clinicians and health systems. You understand how care is delivered, have worked extensively with clinical data, and can lead scientific collaborations with experienced researchers and clinical leaders across health systems and research institutions.\n\nIn this role, you will drive research studies of Abridge models and products in partnership with health systems, leveraging larg ... [truncated for fixture]",
+   "compensation": {
+    "compensationTierSummary": "$188K \u2013 $277K \u2022 Offers Equity",
+    "scrapeableCompensationSalarySummary": "$188K - $277K",
+    "compensationTiers": [
+     {
+      "id": "5fb732ed-2890-42de-a182-3f4242b46fad",
+      "tierSummary": "$188K \u2013 $277K \u2022 Offers Equity",
+      "title": null,
+      "additionalInformation": null,
+      "components": [
+       {
+        "id": "172cdb89-dd39-4eb0-8f88-1c4fa4b7fdeb",
+        "summary": "Offers Equity",
+        "compensationType": "EquityCashValue",
+        "interval": "1 YEAR",
+        "currencyCode": "USD",
+        "minValue": null,
+        "maxValue": null
+       },
+       {
+        "id": "e40f5cb6-63da-4bb7-aa2c-253058759407",
+        "summary": "$188K \u2013 $277K",
+        "compensationType": "Salary",
+        "interval": "1 YEAR",
+        "currencyCode": "USD",
+        "minValue": 188000,
+        "maxValue": 277000
+       }
+      ]
+     }
+    ],
+    "summaryComponents": [
+     {
+      "compensationType": "EquityCashValue",
+      "interval": "1 YEAR",
+      "currencyCode": "USD",
+      "minValue": null,
+      "maxValue": null
+     },
+     {
+      "compensationType": "Salary",
+      "interval": "1 YEAR",
+      "currencyCode": "USD",
+      "minValue": 188000,
+      "maxValue": 277000
+     }
+    ]
+   }
+  }
+ ]
+}

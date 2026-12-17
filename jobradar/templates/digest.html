@@ -1,0 +1,90 @@
+{#
+  The daily email is a FINDER, not an analyst: what to look at today, three lines each.
+  No score tables (that's `jobradar show <id>`), no bullet tweaks or fit essays (that's
+  `jobradar deep <id>`). Gmail constraints as ever: tables, inline styles, 600px.
+#}<!doctype html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ subject }}</title></head>
+<body style="margin:0;padding:0;background:#f3f4f6;">
+<table cellpadding="0" cellspacing="0" border="0" style="width:100%;background:#f3f4f6;"><tr><td align="center" style="padding:16px 8px;">
+<table cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:600px;background:#ffffff;border-radius:6px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;">
+
+  <tr><td style="padding:16px 20px 10px 20px;border-bottom:2px solid #111827;">
+    <div style="font-size:18px;font-weight:700;color:#111827;">Job Radar</div>
+    <div style="font-size:12px;color:#6b7280;margin-top:2px;">
+      {{ date_label }} &middot; {{ described|length }}
+      {{ 'job' if described|length == 1 else 'jobs' }} posted in the last
+      {{ max_age }} days{% if title_only %} &middot; {{ title_only|length }} title-only{% endif %}
+    </div>
+  </td></tr>
+
+  {% for s in described %}
+  <tr><td style="padding:11px 20px;border-bottom:1px solid #f3f4f6;">
+    {# line 1: company — title · score #}
+    <div style="font-size:14px;color:#111827;line-height:1.35;">
+      <strong>{{ s.job.company }}</strong> &mdash; {{ s.job.title }}
+      <span style="color:#6b7280;">&middot;</span>
+      <strong style="color:{% if s.score >= 70 %}#065f46{% elif s.score >= 60 %}#1d4ed8{% else %}#6b7280{% endif %};">{{ s.score }}</strong>
+    </div>
+    {# line 2: location · age · comp · tags #}
+    <div style="font-size:12px;color:#6b7280;margin-top:2px;line-height:1.4;">
+      {{ s.job.location_summary }}{% if s.job.is_remote %} (remote){% endif %}
+      &middot; {{ ages[s.job.id] }}
+      &middot; {{ s.job.comp_text or 'comp n/a' }}
+      {%- if s.out_of_region %} &middot; <span style="color:#b45309;">out of region</span>{% endif -%}
+      {%- set bs = badges(s) -%}
+      {%- if bs %} &middot;
+      {%- for b in bs %} <span title="{{ b.label }}">{{ b.emoji or b.label }}</span>
+      {%- endfor -%}
+      {%- endif %}
+    </div>
+    {# line 3: reason · resume · apply #}
+    <div style="font-size:12px;color:#374151;margin-top:3px;line-height:1.4;">
+      {{ s.screen.one_line }}
+      <span style="color:#9ca3af;">&middot;</span>
+      <strong>{{ resume_labels.get(s.screen.recommended_resume, s.screen.recommended_resume) }}</strong>
+      <span style="color:#9ca3af;">&middot;</span>
+      <a href="{{ s.job.apply_url or s.job.url }}" style="color:#1d4ed8;font-weight:600;text-decoration:none;">[Apply]</a>
+    </div>
+  </td></tr>
+  {% endfor %}
+
+  {% if not described %}
+  <tr><td style="padding:20px;border-bottom:1px solid #f3f4f6;">
+    <div style="font-size:14px;color:#111827;font-weight:600;">Nothing new today.</div>
+    <div style="font-size:12px;color:#6b7280;margin-top:4px;">
+      {% if zero_reason %}{{ zero_reason }}{% else %}
+      No job posted in the last {{ max_age }} days cleared a score of {{ min_score }}.
+      {% endif %}
+    </div>
+  </td></tr>
+  {% endif %}
+
+  {% if title_only %}
+  <tr><td style="padding:12px 20px 6px 20px;background:#fffbeb;border-top:1px solid #fde68a;">
+    <div style="font-size:12px;font-weight:700;color:#92400e;">Title-only &mdash; check before applying</div>
+    <div style="font-size:11px;color:#b45309;margin-top:1px;">
+      No description was available, so these were scored from the title and company alone.
+    </div>
+  </td></tr>
+  {% for s in title_only %}
+  <tr><td style="padding:9px 20px;background:#fffbeb;border-bottom:1px solid #fef3c7;">
+    <div style="font-size:13px;color:#111827;line-height:1.35;">
+      <strong>{{ s.job.company }}</strong> &mdash; {{ s.job.title }}
+      <span style="color:#9ca3af;">&middot; {{ s.score }}</span>
+    </div>
+    <div style="font-size:12px;color:#92400e;margin-top:2px;line-height:1.4;">
+      {{ s.job.location_summary }} &middot; {{ ages[s.job.id] }}
+      &middot; {{ s.job.comp_text or 'comp n/a' }}
+      &middot; <strong>{{ resume_labels.get(s.screen.recommended_resume, s.screen.recommended_resume) }}</strong>
+      &middot; <a href="{{ s.job.apply_url or s.job.url }}" style="color:#1d4ed8;font-weight:600;text-decoration:none;">[Apply]</a>
+    </div>
+  </td></tr>
+  {% endfor %}
+  {% endif %}
+
+  <tr><td style="padding:10px 20px;background:#f9fafb;border-radius:0 0 6px 6px;">
+    <div style="font-size:11px;color:#9ca3af;line-height:1.5;">{{ footer_line }}</div>
+  </td></tr>
+
+</table></td></tr></table></body></html>

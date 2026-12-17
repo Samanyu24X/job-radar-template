@@ -1,0 +1,174 @@
+name: Daily digest
+
+# These crons are the BACKUP, not the primary trigger. The digest is fired from the user's
+# Mac by the com.jobradar.daily LaunchAgent (scripts/trigger-digest.sh) at 07:05 local,
+# which is the only path that reliably lands in the morning.
+#
+# Measured over 2026-11-24..26, every one of the six entries this replaces did fire, but
+# six to nine hours late, and the lateness shrank monotonically down the list like a queue
+# draining. The effect was that all six landed between 15:00 and 20:00 PST, so they could
+# never produce a morning digest -- only skip behind the local trigger, or deliver at
+# dinnertime on a day the Mac never woke.
+#
+# GitHub documents the cause: "The schedule event can be delayed during periods of high
+# loads of GitHub Actions workflow runs. High load times include the start of every hour.
+# To decrease the chance of delay, schedule your workflow to run at a different time of the
+# hour." All six old entries sat on :00 or :30 -- the two worst minutes available. These
+# three sit on odd minutes instead.
+#
+# Three is enough because each firing only has to catch a day the Mac stayed shut: the
+# once-per-local-date guard means whichever runs first sends and the rest skip in ~35s, so
+# extra entries buy redundancy against GitHub, not against ourselves.
+#
+# The times are chosen for the DRIFT, not for when they nominally fire. With 6-11h of
+# lateness, an entry placed at the hour you actually want arrives overnight -- which is how
+# 2026-12-01's digest went out at 00:37 PST. The target is now 12:00 local, so:
+#
+#   20:20 UTC  on time -> 12:20 PST (the one that is right if GitHub is punctual)
+#   11:47 UTC  +6-11h  -> 09:47-14:47 PST
+#   14:13 UTC  +6-11h  -> 12:13-17:13 PST
+#
+# Whatever still lands before 11:00 local is refused by run.earliest_send_hour_local, so an
+# early arrival costs a ~35s skip instead of pre-empting the midday send. Drift is observed,
+# not promised, so the floor is the guarantee and this is only the odds.
+on:
+  schedule:
+    - cron: "20 20 * * *"  # 12:20 PST if punctual; evening if late
+    - cron: "47 11 * * *"  # aimed to arrive 09:47-14:47 PST once delayed
+    - cron: "13 14 * * *"  # aimed to arrive 12:13-17:13 PST once delayed
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Render the digest but do not send it"
+        type: boolean
+        default: false
+      force:
+        description: "Ignore the send window and the already-sent check"
+        type: boolean
+        default: true
+
+concurrency:
+  # Never let two runs race on data/state.json.
+  group: jobradar-daily
+  cancel-in-progress: false
+
+permissions:
+  contents: write   # needed to commit data/state.json back (SPEC §7)
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      # Subscription auth for the Claude Code CLI. ANTHROPIC_API_KEY is deliberately NOT
+      # set: Claude Code's credential precedence would use it over the subscription in -p
+      # mode with no prompt, and the backend refuses to start if it finds one.
+      CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+      GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
+      GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+      JSEARCH_API_KEY: ${{ secrets.JSEARCH_API_KEY }}   # optional; skipped when empty
+
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Fail fast if ANTHROPIC_API_KEY is present
+        # A stray repo secret would silently move every call onto metered API billing.
+        # The backend also refuses, but failing here makes the cause obvious.
+        run: |
+          if [ -n "${{ secrets.ANTHROPIC_API_KEY }}" ]; then
+            echo "::error::ANTHROPIC_API_KEY is set as a repository secret."
+            echo "This pipeline runs on a Claude subscription via the Claude Code CLI."
+            echo "Claude Code would use the API key over the subscription in -p mode,"
+            echo "billing every call. Delete that secret."
+            exit 1
+          fi
+          echo "No ANTHROPIC_API_KEY — will use the subscription token."
+
+      - uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+
+      - name: Install Python deps
+        run: uv sync --all-extras
+
+      - name: Install Claude Code CLI
+        # The LLM backend shells out to this binary.
+        run: |
+          curl -fsSL https://claude.ai/install.sh | bash -s stable
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+
+      - name: Verify CLI and auth
+        run: |
+          claude --version
+          if [ -z "$CLAUDE_CODE_OAUTH_TOKEN" ]; then
+            echo "::error::CLAUDE_CODE_OAUTH_TOKEN is not set."
+            echo "Run 'claude setup-token' locally and add it as a repository secret."
+            exit 1
+          fi
+          echo "OAuth token present (${#CLAUDE_CODE_OAUTH_TOKEN} chars)."
+
+      - name: Run tests
+        # A broken parser should not send a wrong digest. Fixtures only, no network.
+        run: uv run pytest -q
+
+      - name: Refresh state from origin
+        # actions/checkout pins `github.sha` as resolved when the run was QUEUED, not when
+        # it starts. The concurrency group serializes runs but does not refresh their
+        # checkout, so a run that sat in the queue reads data/state.json from before the
+        # run ahead of it committed: it sees last_digest_sent as yesterday, decides it is
+        # due, and sends a second copy of the same digest. Observed 2026-11-24 -- two runs
+        # dispatched two minutes apart, the second checked out state from before the first
+        # had sent, and had to be cancelled by hand mid-run.
+        #
+        # Take only the data files from the branch tip. The code stays at the pinned SHA,
+        # so a run still executes exactly what it was dispatched with.
+        run: |
+          git fetch --quiet origin "${GITHUB_REF_NAME}"
+          for f in data/state.json data/boards.json; do
+            if git cat-file -e "origin/${GITHUB_REF_NAME}:$f" 2>/dev/null; then
+              git checkout "origin/${GITHUB_REF_NAME}" -- "$f"
+              echo "refreshed $f from origin/${GITHUB_REF_NAME}"
+            fi
+          done
+
+      - name: Run the digest
+        run: |
+          ARGS="--quiet"
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            ARGS="$ARGS --only-if-due"
+          elif [ "${{ inputs.force }}" != "true" ]; then
+            ARGS="$ARGS --only-if-due"
+          fi
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            ARGS="$ARGS --dry-run"
+          fi
+          echo "jobradar run $ARGS"
+          uv run jobradar run $ARGS
+
+      - name: Commit state back
+        # data/state.json and data/boards.json are committed on purpose (SPEC §7): the
+        # screen cache, LLM usage counters and job statuses have to survive between runs.
+        run: |
+          git config user.name "jobradar-bot"
+          git config user.email "jobradar-bot@users.noreply.github.com"
+          git add data/state.json data/boards.json 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "No state changes to commit."
+          else
+            git commit -m "chore: update job radar state [skip ci]"
+            # Rebase in case a manual run landed first.
+            git pull --rebase --autostash origin "${GITHUB_REF_NAME}" || true
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+            echo "State committed."
+          fi
+
+      - name: Upload digest artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: digest-${{ github.run_number }}
+          path: |
+            output/digest.html
+            output/digest.txt
+          if-no-files-found: ignore
+          retention-days: 14

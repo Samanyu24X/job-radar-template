@@ -1,0 +1,347 @@
+{
+ "status": "OK",
+ "request_id": "doc-derived-fixture",
+ "parameters": {
+  "query": "new grad software engineer",
+  "date_posted": "week"
+ },
+ "data": [
+  {
+   "job_id": "abc123",
+   "job_title": "Software Engineer, New Grad",
+   "employer_name": "Google",
+   "employer_logo": "https://example.com/logo.png",
+   "employer_website": "https://google.com",
+   "job_publisher": "LinkedIn",
+   "job_employment_type": "Full-time",
+   "job_employment_types": [
+    "FULLTIME"
+   ],
+   "job_apply_link": "https://careers.google.com/jobs/results/123",
+   "job_apply_is_direct": true,
+   "apply_options": [
+    {
+     "publisher": "LinkedIn",
+     "apply_link": "https://linkedin.com/jobs/123",
+     "is_direct": false
+    }
+   ],
+   "job_description": "We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. ",
+   "job_is_remote": false,
+   "job_posted_at": "2 days ago",
+   "job_posted_at_timestamp": 1795939200,
+   "job_posted_at_datetime_utc": "2026-11-18T00:00:00.000Z",
+   "job_location": "Mountain View, CA",
+   "job_city": "Mountain View",
+   "job_state": "California",
+   "job_country": "US",
+   "job_latitude": 37.386,
+   "job_longitude": -122.084,
+   "job_benefits": null,
+   "job_google_link": "https://google.com/search?q=job",
+   "job_salary": null,
+   "job_min_salary": null,
+   "job_max_salary": null,
+   "job_salary_period": null,
+   "job_highlights": {
+    "Qualifications": [
+     "BS or MS in CS"
+    ],
+    "Responsibilities": [
+     "Write software"
+    ]
+   },
+   "job_onet_soc": "15113200",
+   "job_onet_job_zone": "4"
+  },
+  {
+   "job_id": "salary1",
+   "job_title": "Machine Learning Engineer, University Grad",
+   "employer_name": "NVIDIA",
+   "employer_logo": "https://example.com/logo.png",
+   "employer_website": "https://google.com",
+   "job_publisher": "LinkedIn",
+   "job_employment_type": "Full-time",
+   "job_employment_types": [
+    "FULLTIME"
+   ],
+   "job_apply_link": "https://careers.google.com/jobs/results/123",
+   "job_apply_is_direct": true,
+   "apply_options": [
+    {
+     "publisher": "LinkedIn",
+     "apply_link": "https://linkedin.com/jobs/123",
+     "is_direct": false
+    }
+   ],
+   "job_description": "We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. ",
+   "job_is_remote": false,
+   "job_posted_at": "2 days ago",
+   "job_posted_at_timestamp": 1795939200,
+   "job_posted_at_datetime_utc": "2026-11-18T00:00:00.000Z",
+   "job_location": "Santa Clara, CA",
+   "job_city": "Santa Clara",
+   "job_state": "California",
+   "job_country": "US",
+   "job_latitude": 37.386,
+   "job_longitude": -122.084,
+   "job_benefits": null,
+   "job_google_link": "https://google.com/search?q=job",
+   "job_salary": null,
+   "job_min_salary": 148000,
+   "job_max_salary": 218000,
+   "job_salary_period": "YEAR",
+   "job_highlights": {
+    "Qualifications": [
+     "BS or MS in CS"
+    ],
+    "Responsibilities": [
+     "Write software"
+    ]
+   },
+   "job_onet_soc": "15113200",
+   "job_onet_job_zone": "4"
+  },
+  {
+   "job_id": "hourly1",
+   "job_title": "Software Engineer I",
+   "employer_name": "Kaiser Permanente",
+   "employer_logo": "https://example.com/logo.png",
+   "employer_website": "https://google.com",
+   "job_publisher": "LinkedIn",
+   "job_employment_type": "Full-time",
+   "job_employment_types": [
+    "FULLTIME"
+   ],
+   "job_apply_link": "https://careers.google.com/jobs/results/123",
+   "job_apply_is_direct": true,
+   "apply_options": [
+    {
+     "publisher": "LinkedIn",
+     "apply_link": "https://linkedin.com/jobs/123",
+     "is_direct": false
+    }
+   ],
+   "job_description": "We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. ",
+   "job_is_remote": false,
+   "job_posted_at": "2 days ago",
+   "job_posted_at_timestamp": 1795939200,
+   "job_posted_at_datetime_utc": "2026-11-18T00:00:00.000Z",
+   "job_location": "Oakland, CA",
+   "job_city": "Oakland",
+   "job_state": "California",
+   "job_country": "US",
+   "job_latitude": 37.386,
+   "job_longitude": -122.084,
+   "job_benefits": null,
+   "job_google_link": "https://google.com/search?q=job",
+   "job_salary": null,
+   "job_min_salary": 55,
+   "job_max_salary": 70,
+   "job_salary_period": "HOUR",
+   "job_highlights": {
+    "Qualifications": [
+     "BS or MS in CS"
+    ],
+    "Responsibilities": [
+     "Write software"
+    ]
+   },
+   "job_onet_soc": "15113200",
+   "job_onet_job_zone": "4"
+  },
+  {
+   "job_id": "remote1",
+   "job_title": "AI Engineer, Early Career",
+   "employer_name": "Microsoft",
+   "employer_logo": "https://example.com/logo.png",
+   "employer_website": "https://google.com",
+   "job_publisher": "LinkedIn",
+   "job_employment_type": "Full-time",
+   "job_employment_types": [
+    "FULLTIME"
+   ],
+   "job_apply_link": "https://careers.google.com/jobs/results/123",
+   "job_apply_is_direct": true,
+   "apply_options": [
+    {
+     "publisher": "LinkedIn",
+     "apply_link": "https://linkedin.com/jobs/123",
+     "is_direct": false
+    }
+   ],
+   "job_description": "We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. ",
+   "job_is_remote": true,
+   "job_posted_at": "2 days ago",
+   "job_posted_at_timestamp": 1795939200,
+   "job_posted_at_datetime_utc": "2026-11-18T00:00:00.000Z",
+   "job_location": null,
+   "job_city": null,
+   "job_state": null,
+   "job_country": "US",
+   "job_latitude": 37.386,
+   "job_longitude": -122.084,
+   "job_benefits": null,
+   "job_google_link": "https://google.com/search?q=job",
+   "job_salary": null,
+   "job_min_salary": null,
+   "job_max_salary": null,
+   "job_salary_period": null,
+   "job_highlights": {
+    "Qualifications": [
+     "BS or MS in CS"
+    ],
+    "Responsibilities": [
+     "Write software"
+    ]
+   },
+   "job_onet_soc": "15113200",
+   "job_onet_job_zone": "4"
+  },
+  {
+   "job_id": "nonus1",
+   "job_title": "Software Engineer, New Grad",
+   "employer_name": "Google",
+   "employer_logo": "https://example.com/logo.png",
+   "employer_website": "https://google.com",
+   "job_publisher": "LinkedIn",
+   "job_employment_type": "Full-time",
+   "job_employment_types": [
+    "FULLTIME"
+   ],
+   "job_apply_link": "https://careers.google.com/jobs/results/123",
+   "job_apply_is_direct": true,
+   "apply_options": [
+    {
+     "publisher": "LinkedIn",
+     "apply_link": "https://linkedin.com/jobs/123",
+     "is_direct": false
+    }
+   ],
+   "job_description": "We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. ",
+   "job_is_remote": false,
+   "job_posted_at": "2 days ago",
+   "job_posted_at_timestamp": 1795939200,
+   "job_posted_at_datetime_utc": "2026-11-18T00:00:00.000Z",
+   "job_location": "Bengaluru, India",
+   "job_city": "Bengaluru",
+   "job_state": "Karnataka",
+   "job_country": "IN",
+   "job_latitude": 37.386,
+   "job_longitude": -122.084,
+   "job_benefits": null,
+   "job_google_link": "https://google.com/search?q=job",
+   "job_salary": null,
+   "job_min_salary": null,
+   "job_max_salary": null,
+   "job_salary_period": null,
+   "job_highlights": {
+    "Qualifications": [
+     "BS or MS in CS"
+    ],
+    "Responsibilities": [
+     "Write software"
+    ]
+   },
+   "job_onet_soc": "15113200",
+   "job_onet_job_zone": "4"
+  },
+  {
+   "job_id": "nodate1",
+   "job_title": "Software Engineer, New Grad",
+   "employer_name": "Apple",
+   "employer_logo": "https://example.com/logo.png",
+   "employer_website": "https://google.com",
+   "job_publisher": "LinkedIn",
+   "job_employment_type": "Full-time",
+   "job_employment_types": [
+    "FULLTIME"
+   ],
+   "job_apply_link": "https://careers.google.com/jobs/results/123",
+   "job_apply_is_direct": true,
+   "apply_options": [
+    {
+     "publisher": "LinkedIn",
+     "apply_link": "https://linkedin.com/jobs/123",
+     "is_direct": false
+    }
+   ],
+   "job_description": "We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. ",
+   "job_is_remote": false,
+   "job_posted_at": "recently",
+   "job_posted_at_timestamp": null,
+   "job_posted_at_datetime_utc": null,
+   "job_location": "Cupertino, CA",
+   "job_city": "Cupertino",
+   "job_state": "California",
+   "job_country": "US",
+   "job_latitude": 37.386,
+   "job_longitude": -122.084,
+   "job_benefits": null,
+   "job_google_link": "https://google.com/search?q=job",
+   "job_salary": null,
+   "job_min_salary": null,
+   "job_max_salary": null,
+   "job_salary_period": null,
+   "job_highlights": {
+    "Qualifications": [
+     "BS or MS in CS"
+    ],
+    "Responsibilities": [
+     "Write software"
+    ]
+   },
+   "job_onet_soc": "15113200",
+   "job_onet_job_zone": "4"
+  },
+  {
+   "job_id": "dupe-abridge",
+   "job_title": "Member of Technical Staff, Machine Learning",
+   "employer_name": "Abridge",
+   "employer_logo": "https://example.com/logo.png",
+   "employer_website": "https://google.com",
+   "job_publisher": "LinkedIn",
+   "job_employment_type": "Full-time",
+   "job_employment_types": [
+    "FULLTIME"
+   ],
+   "job_apply_link": "https://careers.google.com/jobs/results/123",
+   "job_apply_is_direct": true,
+   "apply_options": [
+    {
+     "publisher": "LinkedIn",
+     "apply_link": "https://linkedin.com/jobs/123",
+     "is_direct": false
+    }
+   ],
+   "job_description": "We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. ",
+   "job_is_remote": false,
+   "job_posted_at": "2 days ago",
+   "job_posted_at_timestamp": 1795766400,
+   "job_posted_at_datetime_utc": "2026-11-20T00:00:00.000Z",
+   "job_location": "San Francisco, CA",
+   "job_city": "San Francisco",
+   "job_state": "California",
+   "job_country": "US",
+   "job_latitude": 37.386,
+   "job_longitude": -122.084,
+   "job_benefits": null,
+   "job_google_link": "https://google.com/search?q=job",
+   "job_salary": null,
+   "job_min_salary": null,
+   "job_max_salary": null,
+   "job_salary_period": null,
+   "job_highlights": {
+    "Qualifications": [
+     "BS or MS in CS"
+    ],
+    "Responsibilities": [
+     "Write software"
+    ]
+   },
+   "job_onet_soc": "15113200",
+   "job_onet_job_zone": "4"
+  }
+ ],
+ "cursor": "next-page-cursor"
+}

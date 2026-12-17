@@ -1,0 +1,688 @@
+{
+  "boards": [
+    {
+      "ats": "ashby",
+      "company": "1X Technologies",
+      "confidence": "ambiguous",
+      "evidence": [
+        "Staff Manufacturing Design Engineer - Automation \u2014 San Carlos, CA",
+        "Staff Systems Engineer - Network \u2014 San Carlos, CA",
+        "Senior DevOps Engineer  \u2014 San Carlos, CA"
+      ],
+      "job_count": 138,
+      "note": "matched on guessed slug '1x'; confirm this is really 1X Technologies",
+      "slug": "1x",
+      "verified_by_user": false
+    },
+    {
+      "ats": "ashby",
+      "company": "Abridge",
+      "confidence": "confident",
+      "evidence": [
+        "Member of Technical Staff, Machine Learning \u2014 SF Office",
+        "Member of Data Science Staff \u2014 SF Office",
+        "Member of Design Staff, New Bets \u2014 SF Office"
+      ],
+      "job_count": 36,
+      "note": "",
+      "slug": "abridge",
+      "verified_by_user": false
+    },
+    {
+      "ats": "greenhouse",
+      "company": "Agility Robotics",
+      "confidence": "confident",
+      "evidence": [
+        "AI Research Engineer III \u2014 Hybrid- Any Office (Fremont, CA, Salem, OR, or Pittsburgh, PA)",
+        "Configuration Management Specialist \u2014 Onsite- Salem, OR",
+        "Cost Engineer \u2014 Hybrid- Fremont, CA"
+      ],
+      "job_count": 59,
+      "note": "",
+      "slug": "agilityrobotics",
+      "verified_by_user": false
+    },
+    {
+      "ats": "ashby",
+      "company": "Akasa",
+      "confidence": "confident",
+      "evidence": [
+        "Sr. Product Manager \u2014 San Francisco, CA, USA",
+        "Sr. Software Engineer, Backend \u2014 San Francisco, CA, USA",
+        "Software Engineer, Applied AI \u2014 San Francisco, CA, USA"
+      ],
+      "job_count": 10,
+      "note": "",
+      "slug": "akasa",
+      "verified_by_user": false
+    },
+    {
+      "ats": "ashby",
+      "company": "Ambience Healthcare",
+      "confidence": "confident",
+      "evidence": [
+        "Staff Software Engineer, Product \u2014 San Francisco",
+        "Senior Software Engineer, Product \u2014 San Francisco",
+        "Strategic Growth Executive \u2014 Remote - US"
+      ],
+      "job_count": 19,
+      "note": "",
+      "slug": "ambiencehealthcare",
+      "verified_by_user": false
+    },
+    {
+      "ats": "greenhouse",
+      "company": "Anthropic",
+      "confidence": "confident",
+      "evidence": [
+        "Account Executive, AI Native \u2014 New York City, NY; San Francisco, CA | New York City, NY",
+        "Account Executive, Beneficial Deployments  \u2014 London, UK",
+        "Account Executive, Beneficial Deployments - India \u2014 Bangalore, India"
+      ],
+      "job_count": 721,
+      "note": "",
+      "slug": "anthropic",
+      "verified_by_user": false
+    },
+    {
+      "ats": "ashby",
+      "company": "Applied Intuition",
+      "confidence": "ambiguous",
+      "evidence": [
+        "System Designer \u2014 Sunnyvale",
+        "Intercompany Operations and Controls Manager \u2014 Sunnyvale",
+        "Senior Recruiter, G&A  \u2014 Sunnyvale"
+      ],
+      "job_count": 243,
+      "note": "matched on guessed slug 'applied'; confirm this is really Applied Intuition",
+      "slug": "applied",
+      "verified_by_user": false
+    },
+    {
+      "ats": "greenhouse",
+      "company": "Arc Institute",
+      "confidence": "confident",
+      "evidence": [
+        "Director, Machine Learning, Virtual Cell Initiative \u2014 Palo Alto, CA",
+        "EH&S Lead \u2014 Palo Alto, CA",
+        "General Counsel \u2014 Palo Alto, CA"
+      ],
+      "job_count": 20,
+      "note": "",
+      "slug": "arcinstitute",
+      "verified_by_user": false
+    },
+    {
+      "ats": "ashby",
+      "company": "Baseten",
+      "confidence": "confident",
+      "evidence": [
+        "Software Engineer - Dedicated Inference \u2014 San Francisco",
+        "Account Executive - AI Native \u2014 San Francisco",
+        "Forward Deployed Engineer \u2014 San Francisco"
+      ],
+      "job_count": 111,
+      "note": "",
+      "slug": "baseten",
+      "verified_by_user": false
+    },
+    {
+      "ats": "ashby",
+      "company": "Benchling",
+      "confidence": "confident",
+      "evidence": [
+        "Technical Solution Architect \u2014 San Francisco, CA",
+        "Software Engineer, Full Stack (Enterprise Lifecycle) (High Seniority) \u2014 San Francisco, CA",
+        "Global Partner Lead \u2014 Chicago, IL"
+      ],
+      "job_count": 57,
+      "note": "",
+      "slug": "benchling",
+      "verified_by_user": false
+    },
+    {
+      "ats": "ashby",
+      "company": "Chai Discovery",
+      "confidence": "confident",
+      "evidence": [
+        "Research Scientist, Pre-training Research \u2014 San Francisco office",
+        "Opportunistic \u2014 San Francisco office",
+        "Business Operations \u2014 San Francisco office"
+      ],
+      "job_count": 24,
+      "note": "",
+      "slug": "chaidiscovery",
+      "verified_by_user": false
+    },
+    {
+      "ats": "ashby",
+      "company": "Character.AI",
+      "confidence": "ambiguous",
+      "evidence": [
+        "Machine Learning Infrastructure Engineer \u2014 Redwood City, CA",
+        "Research Engineer, Post-Training (All Industry Levels) \u2014 Redwood City or New York City",
+        "Software Engineer, Core Product \u2014 Redwood City, CA"
+      ],
+      "job_count": 10,
+      "note": "matched on guessed slug 'character'; confirm this is really Character.AI",
+      "slug": "character",
+      "verified_by_user": false
+    },
+    {
+      "ats": "ashby",
+      "company": "Cognition",
+      "confidence": "confident",
+      "evidence": [
+        "Technical Recruiter - Japan \u2014 Tokyo",
+        "General Application - Cognition \u2014 San Francisco",
+        "Talent Operations Coordinator - APJ \u2014 Singapore"
+      ],
+      "job_count": 175,
+      "note": "",
+      "slug": "cognition",
+      "verified_by_user": false
+    },
+    {
+      "ats": "ashby",
+      "company": "Collaborative Robotics",
+      "confidence": "confident",
+      "evidence": [
+        "General Interest \u2014 Santa Clara",
+        "AI Research Engineer \u2014 Seattle",
+        "Robotics Assistant \u2014 Santa Clara"
+      ],
+      "job_count": 22,
+      "note": "",
+      "slug": "Cobot",
+      "verified_by_user": false
+    },
+    {
+      "ats": "ashby",
+      "company": "Color Health",
+      "confidence": "confident",
+      "evidence": [
+        "Medical Oncologist, Clinical Care Lead \u2014 Remote, USA",
+        "RVP, Health Plan Sales \u2014 Remote, USA",
+        "Sales Director, Mid-Market - Central (WI, MI, OH, IN, KY, TN) \u2014 Remote, USA"
+      ],
+      "job_count": 15,
+      "note": "",
+      "slug": "color-health",
+      "verified_by_user": false
+    },
+    {
+      "ats": "ashby",
+      "company": "Commure",
+      "confidence": "confident",
+      "evidence": [
+        "SDR Manager \u2014 Lehi, UT",
+        "Sales Enablement Onboarding Specialist \u2014 Lehi, UT",
+        "Accountant, Accounts Receivable (Bangladesh) \u2014 Dhaka, Bangladesh"
+      ],
+      "job_count": 71,
+      "note": "",
+      "slug": "commure",
+      "verified_by_user": false
+    },
+    {
+      "ats": "greenhouse",
+      "company": "Databricks",
+      "confidence": "confident",
+      "evidence": [
+        "\u30c7\u30ea\u30d0\u30ea\u30fc\u30bd\u30ea\u30e5\u30fc\u30b7\u30e7\u30f3\u30a2\u30fc\u30ad\u30c6\u30af\u30c8 \u2014 Tokyo, Japan",
+        "Account Executive  \u2014 Bengaluru, India; Mumbai, India",
+        "Account Executive - Digital Native \u2014 Seoul, South Korea"
+      ],
+      "job_count": 774,
+      "note": "",
+      "slug": "databricks",
+      "verified_by_user": false
+    },
+    {
+      "ats": "ashby",
+      "company": "Decagon",
+      "confidence": "confident",
+      "evidence": [
+        "Enterprise Account Executive  \u2014 San Francisco",
+        "Director of Sales, Enterprise \u2014 San Francisco",
+        "Senior Research Engineer \u2014 San Francisco"
+      ],
+      "job_count": 89,
+      "note": "",
+      "slug": "decagon",
+      "verified_by_user": false
+    },
+    {
+      "ats": "lever",
+      "company": "Dexterity",
+      "confidence": "confident",
+      "evidence": [
+        "Electrical Engineer III - Robotics Hardware \u2014 Redwood City, CA",
+        "Lead Functional Safety Engineer \u2014 Redwood City, CA",
+        "Sr. Electrical Engineer - Robotics Hardware \u2014 Redwood City, CA"
+      ],
+      "job_count": 6,
+      "note": "",
+      "slug": "dexterity",
+      "verified_by_user": false
+    },
+    {
+      "ats": "ashby",
+      "company": "Dyna Robotics",
+      "confidence": "confident",
+      "evidence": [
+        "Software Engineer, Data Infra \u2014 Redwood City, CA",
+        "Research Scientist \u2014 Redwood City, CA",
+        "Recruiting Coordinator \u2014 Redwood City, CA"
+      ],
+      "job_count": 27,
+      "note": "",
+      "slug": "dyna-robotics",
+      "verified_by_user": false
+    },
+    {
+      "ats": "lever",
+      "company": "Field AI",
+      "confidence": "confident",
+      "evidence": [
+        "Agentic AI/ML Engineer, Multimodal \u2014 Irvine, CA",
+        "Data Platform Engineer, Infrastructure \u2014 Irvine, CA",
+        "Data Scientist, Autonomy \u2014 Irvine, CA"
+      ],
+      "job_count": 69,
+      "note": "",
+      "slug": "field-ai",
+      "verified_by_user": false
+    },
+    {
+      "ats": "greenhouse",
+      "company": "Figure AI",
+      "confidence": "confident",
+      "evidence": [
+        "Accounts Payable Specialist \u2014 Brazil, CDMX",
+        "AI Electrical Engineer \u2014 San Jose, CA",
+        "Business Development, Field Partnerships (SP) \u2014 S\u00e3o Paulo, Brazil"
+      ],
+      "job_count": 117,
+      "note": "",
+      "slug": "figureai",
+      "verified_by_user": false
+    },
+    {
+      "ats": "ashby",
+      "company": "Fireworks AI",
+      "confidence": "ambiguous",
+      "evidence": [
+        "Senior Manager, Customer Marketing \u2014 United States, Remote",
+        "Member of Technical Staff, Nexus \u2014 San Mateo",
+        "GRC Specialist \u2014 San Mateo"
+      ],
+      "job_count": 104,
+      "note": "matched on guessed slug 'fireworks'; confirm this is really Fireworks AI",
+      "slug": "fireworks",
+      "verified_by_user": false
+    },
+    {
+      "ats": "greenhouse",
+      "company": "Freenome",
+      "confidence": "confident",
+      "evidence": [
+        "Associate Director, Marketing Operations \u2014 Remote",
+        "Clinical Science Liaison \u2014 Remote",
+        "Computational Biologist \u2014 Remote"
+      ],
+      "job_count": 28,
+      "note": "",
+      "slug": "freenome",
+      "verified_by_user": false
+    },
+    {
+      "ats": "greenhouse",
+      "company": "Glean",
+      "confidence": "confident",
+      "evidence": [
+        "Accounting Apprentice (4PM to 1AM IST Shift) \u2014 Bangalore, India",
+        "AI Data Analyst \u2014 Bangalore, India",
+        "AI Engineer - Data and Evals \u2014 San Francisco Bay Area"
+      ],
+      "job_count": 108,
+      "note": "",
+      "slug": "gleanwork",
+      "verified_by_user": false
+    },
+    {
+      "ats": "ashby",
+      "company": "Harvey",
+      "confidence": "confident",
+      "evidence": [
+        "Customer Success Manager, Mid Market, EMEA \u2014 London",
+        "Enterprise Customer Success Manager \u2014 New York",
+        "Legal Product Architect \u2014 San Francisco"
+      ],
+      "job_count": 319,
+      "note": "",
+      "slug": "harvey",
+      "verified_by_user": false
+    },
+    {
+      "ats": "ashby",
+      "company": "Insitro",
+      "confidence": "confident",
+      "evidence": [
+        "Full Stack Software Engineer, Lab Platform (LIMS) \u2014 South San Francisco, CA",
+        "Senior Director, Project & Portfolio Management \u2014 South San Francisco, CA",
+        "Senior Machine Learning Scientist, Imaging \u2014 South San Francisco, CA"
+      ],
+      "job_count": 16,
+      "note": "",
+      "slug": "insitro",
+      "verified_by_user": false
+    },
+    {
+      "ats": "ashby",
+      "company": "LangChain",
+      "confidence": "confident",
+      "evidence": [
+        "Web Lead \u2014 San Francisco, CA",
+        "Software Engineering Manager, Enterprise Readiness & Identity \u2014 New York, NY",
+        "Enterprise Account Executive (San Francisco Bay Area) \u2014 San Francisco, CA"
+      ],
+      "job_count": 103,
+      "note": "",
+      "slug": "langchain",
+      "verified_by_user": false
+    },
+    {
+      "ats": "ashby",
+      "company": "Modal",
+      "confidence": "confident",
+      "evidence": [
+        "Member of Technical Staff - Systems \u2014 New York",
+        "Forward Deployed Engineer - ML \u2014 New York",
+        "Business Operations Manager \u2014 New York"
+      ],
+      "job_count": 65,
+      "note": "",
+      "slug": "modal",
+      "verified_by_user": false
+    },
+    {
+      "ats": "greenhouse",
+      "company": "Neuralink",
+      "confidence": "confident",
+      "evidence": [
+        "Analog and Mixed-Signal IC Design Engineer Intern  \u2014 South San Francisco, California, United States",
+        "Analog IC Layout Engineer \u2014 South San Francisco, California, United States",
+        "Associate General Counsel, Product \u2014 Austin, Texas, United States"
+      ],
+      "job_count": 80,
+      "note": "",
+      "slug": "neuralink",
+      "verified_by_user": false
+    },
+    {
+      "ats": "ashby",
+      "company": "Notable",
+      "confidence": "confident",
+      "evidence": [
+        "Staff Fullstack Software Engineer \u2014 San Mateo, CA",
+        "Senior Software Engineer \u2014 San Mateo, CA",
+        "Senior AI Product Manager \u2014 San Mateo, CA"
+      ],
+      "job_count": 8,
+      "note": "",
+      "slug": "notable",
+      "verified_by_user": false
+    },
+    {
+      "ats": "greenhouse",
+      "company": "Nuro",
+      "confidence": "confident",
+      "evidence": [
+        "Assistant General Counsel, Employment \u2014 Mountain View, California (HQ)",
+        "Autonomous Driving System Safety Lead \u2014 Mountain View, California (HQ)",
+        "Autonomous Vehicle Operator \u2014 California - SF"
+      ],
+      "job_count": 90,
+      "note": "",
+      "slug": "nuro",
+      "verified_by_user": false
+    },
+    {
+      "ats": "ashby",
+      "company": "OpenAI",
+      "confidence": "confident",
+      "evidence": [
+        "Technical Program Manager, Compute Infrastructure \u2014 San Francisco",
+        "Research Engineer \u2014 San Francisco",
+        "Researcher, Safety Training \u2014 San Francisco"
+      ],
+      "job_count": 887,
+      "note": "",
+      "slug": "openai",
+      "verified_by_user": false
+    },
+    {
+      "ats": "ashby",
+      "company": "OpenEvidence",
+      "confidence": "confident",
+      "evidence": [],
+      "job_count": 0,
+      "note": "board is empty right now",
+      "slug": "openevidence",
+      "verified_by_user": false
+    },
+    {
+      "ats": "ashby",
+      "company": "Perplexity",
+      "confidence": "confident",
+      "evidence": [
+        "Product Marketing Manager, Partnerships \u2014 San Francisco",
+        "Member of Technical Staff (Software Engineer, Monetization) \u2014 San Francisco",
+        "Associate Product Marketing Manager \u2014 San Francisco"
+      ],
+      "job_count": 146,
+      "note": "",
+      "slug": "perplexity",
+      "verified_by_user": false
+    },
+    {
+      "ats": "ashby",
+      "company": "Physical Intelligence",
+      "confidence": "confident",
+      "evidence": [
+        "Manufacturing Engineer \u2014 Fremont",
+        "Robot Operator \u2014 San Francisco",
+        "Robotics Software Engineer \u2014 San Francisco"
+      ],
+      "job_count": 40,
+      "note": "",
+      "slug": "physicalintelligence",
+      "verified_by_user": false
+    },
+    {
+      "ats": "ashby",
+      "company": "Pinecone",
+      "confidence": "confident",
+      "evidence": [
+        "Senior/Staff Software Engineer, Database Team \u2014 New York City",
+        "Staff Developer Advocate  \u2014 San Francisco",
+        "Senior/Staff Software Engineer, Search & Retrieval Infrastructure \u2014 US Remote"
+      ],
+      "job_count": 9,
+      "note": "",
+      "slug": "pinecone",
+      "verified_by_user": false
+    },
+    {
+      "ats": "ashby",
+      "company": "Replit",
+      "confidence": "confident",
+      "evidence": [
+        "Senior Software Engineer, Compute Platform \u2014 Foster City, CA",
+        "Senior/Product Marketing Manager \u2014 Foster City, CA",
+        "Cloud Security Architect \u2014 Foster City, CA"
+      ],
+      "job_count": 33,
+      "note": "",
+      "slug": "replit",
+      "verified_by_user": false
+    },
+    {
+      "ats": "greenhouse",
+      "company": "Roblox",
+      "confidence": "confident",
+      "evidence": [
+        "[2027] Applied Scientist - PhD Intern \u2014 San Mateo, CA, United States",
+        "[2027] Data Scientist - PhD Early Career - Economy \u2014 San Mateo, CA, United States",
+        "[2027] Data Scientist - PhD Early Career - Safety \u2014 San Mateo, CA, United States"
+      ],
+      "job_count": 250,
+      "note": "",
+      "slug": "roblox",
+      "verified_by_user": false
+    },
+    {
+      "ats": "greenhouse",
+      "company": "Scale AI",
+      "confidence": "confident",
+      "evidence": [
+        "Account Executive, Air Force \u2014 Colorado Springs, CO; Dayton, OH; Tampa, FL; Washington, DC",
+        "Account Executive, Army \u2014 Detroit, MI; Huntsville, AL",
+        "Account Executive, Defense Intelligence Agency (DIA) \u2014 Washington, DC"
+      ],
+      "job_count": 156,
+      "note": "",
+      "slug": "scaleai",
+      "verified_by_user": false
+    },
+    {
+      "ats": "ashby",
+      "company": "Sierra",
+      "confidence": "confident",
+      "evidence": [
+        "Enterprise Sales Engineer \u2014 San Francisco, CA",
+        "High Growth Enterprise Account Executive \u2014 San Francisco, CA",
+        "Enterprise Sales Director - Majors \u2014 US - Remote"
+      ],
+      "job_count": 197,
+      "note": "",
+      "slug": "sierra",
+      "verified_by_user": false
+    },
+    {
+      "ats": "greenhouse",
+      "company": "Snorkel AI",
+      "confidence": "confident",
+      "evidence": [
+        "Accounting Manager, General Ledger \u2014 New York City, NY (Hybrid); San Francisco, CA (Hybrid)",
+        "Corporate FP&A Manager \u2014 San Francisco, CA (Hybrid)",
+        "Director, Coding Fellows \u2014 New York City, NY (Hybrid); San Francisco, CA (Hybrid); United States (Remote)"
+      ],
+      "job_count": 40,
+      "note": "",
+      "slug": "snorkelai",
+      "verified_by_user": false
+    },
+    {
+      "ats": "ashby",
+      "company": "Snowflake",
+      "confidence": "confident",
+      "evidence": [
+        "Staff Software Engineer - Compiler & Spark Runtime  \u2014 US-CA-Menlo Park",
+        "Senior Technical Account Manager \u2014 US-CA-Dublin",
+        "Software Engineer - Database Engineering \u2014 US-CA-Menlo Park"
+      ],
+      "job_count": 405,
+      "note": "",
+      "slug": "snowflake",
+      "verified_by_user": false
+    },
+    {
+      "ats": "greenhouse",
+      "company": "Suki AI",
+      "confidence": "confident",
+      "evidence": [
+        "Director, Growth Marketing \u2014 Redwood City, CA",
+        "Enterprise Customer Success Manager (EST/CST Remote) \u2014 Remote ",
+        "Security Engineer III - Cloud & AI \u2014 Bangalore"
+      ],
+      "job_count": 7,
+      "note": "",
+      "slug": "suki",
+      "verified_by_user": false
+    },
+    {
+      "ats": "ashby",
+      "company": "The Bot Company",
+      "confidence": "confident",
+      "evidence": [
+        "Mechanical \u2014 San Francisco",
+        "Something Else \u2014 San Francisco",
+        "ML Infra - Data Infrastructure \u2014 San Francisco"
+      ],
+      "job_count": 8,
+      "note": "",
+      "slug": "thebotcompany",
+      "verified_by_user": false
+    },
+    {
+      "ats": "greenhouse",
+      "company": "Together AI",
+      "confidence": "confident",
+      "evidence": [
+        "AI Infrastructure System Engineer \u2014 Bangalore, India",
+        "AI Infrastructure Systems Engineer \u2014 Amsterdam ",
+        "AI Infrastructure Systems Engineer \u2014 San Francisco"
+      ],
+      "job_count": 81,
+      "note": "",
+      "slug": "togetherai",
+      "verified_by_user": false
+    },
+    {
+      "ats": "greenhouse",
+      "company": "Waymo",
+      "confidence": "confident",
+      "evidence": [
+        "2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation \u2014 Mountain View, California, United States",
+        "2027 Summer Intern, BS/MS, Machine Learning Engineer \u2014 Mountain View, California",
+        "2027 Summer Intern, BS/MS/PhD, Software Engineer, Eval Data Infra \u2014 Mountain View, CA, USA"
+      ],
+      "job_count": 324,
+      "note": "",
+      "slug": "waymo",
+      "verified_by_user": false
+    },
+    {
+      "ats": "greenhouse",
+      "company": "Xaira Therapeutics",
+      "confidence": "confident",
+      "evidence": [
+        "AI Scientist, Computational Protein Design \u2014 South San Francisco, California, United States",
+        "Principal Scientist, Target Discovery & Portfolio Strategy \u2014 South San Francisco, California, United States",
+        "Research Associate II, Protein Engineering \u2014 South San Francisco, California, United States"
+      ],
+      "job_count": 8,
+      "note": "",
+      "slug": "xairatherapeutics",
+      "verified_by_user": false
+    },
+    {
+      "ats": "lever",
+      "company": "Zoox",
+      "confidence": "confident",
+      "evidence": [
+        "AI Engineering Intern, Operational Safety [Summer 2027] \u2014 Foster City, CA",
+        "Automation Engineer - Compute Software Performance \u2014 Foster City, CA",
+        "Body Structures Engineer \u2014 Foster City, CA"
+      ],
+      "job_count": 274,
+      "note": "",
+      "slug": "zoox",
+      "verified_by_user": false
+    }
+  ],
+  "generated_at": "2026-12-17T21:19:21.562388+00:00",
+  "not_found": []
+}

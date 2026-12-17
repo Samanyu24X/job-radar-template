@@ -1,0 +1,324 @@
+# Job Radar settings. Defaults are sensible starting points — tune after a week of emails.
+
+run:
+  timezone: America/Los_Angeles
+  send_time_local: "12:00"         # target local send time; the LaunchAgent fires at
+                                   # 12:00 and the crons are aimed to arrive near it
+  # The rule is one digest per local calendar date, whenever a run happens to execute.
+  # The workflow fires several crons because GitHub Actions cron is UTC-only and
+  # routinely late (ours fired ~6h behind on the first scheduled day, and skipped a day
+  # entirely); the first firing of a new local date sends, the rest skip.
+  #
+  # This value is only a guard for the midnight edge: a send at 23:50 followed by a
+  # firing at 00:30 is a new date but minutes later. Keep it SMALL — a large gap drops
+  # days when one firing runs late and the next runs early.
+  min_hours_between_digests: 6
+
+  # Never send before this local hour. Two jobs:
+  #
+  #   1. GitHub's scheduler runs 6-11h behind on this repo, so an entry meant for
+  #      yesterday afternoon can land after local midnight, start a new calendar date,
+  #      and send "today's" digest at 00:37 — before any of today's jobs are posted.
+  #      That happened on 2026-12-01.
+  #   2. It keeps an early firing from pre-empting the midday send. Without it a cron
+  #      drifting into the morning would claim the day and leave the 12:00 LaunchAgent
+  #      with nothing to do, which is the same failure one notch later.
+  #
+  # Keep it at or below the hour in send_time_local. If it ever rises above, every run
+  # skips and no digest is sent at all — the one way this guard fails quietly, so
+  # TestScheduleGuard asserts the two don't cross. `--force` bypasses it as always.
+  earliest_send_hour_local: 11
+  lookback_days: 3                 # only consider postings first seen / posted in this window
+  max_jobs_to_screen: 150          # cost cap for stage 1 per run
+  top_n_deep: 0                    # 0 = no deep analysis in the daily run. The email is
+                                   # a finder; analysis is on demand via
+                                   # `jobradar deep <id>`.
+  worth_a_look_n: 5                # extra one-line entries below the top picks
+  min_score_for_email: 55          # don't pad the email with weak matches
+  dry_run: false                   # true = write output/digest.html, don't send email
+
+models:
+  screen: claude-haiku-5-5         # cheap, fast — scores every job that passes the hard filters
+  deep: claude-sonnet-5-5          # full resume / bullet analysis for the top N only
+
+# Your resumes. Add as many as you keep, or just one — `key` becomes the value the model
+# returns in `recommended_resume`, `file` is read from config/resumes/, `label` is what the
+# digest prints, and `when` is the rule the model uses to choose between them.
+#
+# With a single resume the screener always recommends it and `when` can be left out. The
+# first entry is the fallback if a model response ever omits the field.
+resumes:
+  - key: ai_ml
+    file: ai_ml.md
+    label: "AI/ML"
+    when: "the role's core is ML, LLM or AI work"
+  - key: swe
+    file: swe.md
+    label: "SWE"
+    when: "it is general software engineering where AI is one tool among many"
+
+llm:
+  # The only backend: shells out to the Claude Code CLI, authenticated with your
+  # Claude subscription. There is no per-token billing and no API key.
+  backend: claude_cli
+
+  claude_cli:
+    command: claude               # must be on PATH locally AND on the Actions runner
+    timeout_seconds: 600
+    max_budget_usd_per_call: 2.0  # --max-budget-usd runaway guard; spend CAN pass it
+    # Must be >= 2. --json-schema spends a second turn emitting the validated JSON; at 1
+    # the run trips the turn limit and exits non-zero even though it succeeded.
+    max_turns: 3
+    effort: ""                    # "" | low | medium | high | xhigh | max
+    extra_args: []
+    # Leave this false. With ANTHROPIC_API_KEY set, Claude Code's credential precedence
+    # uses the key over your subscription in -p mode with no prompt, so every call would
+    # be billed to the API. The backend refuses to start rather than let that happen.
+    allow_api_key_env: false
+
+  # Bump this after changing prompts/screen.md, the scoring inputs, or anything else
+  # that would make a stored screen result stale. Every cached result is tagged with the
+  # version that produced it, so a bump re-screens everything exactly once.
+  # Starts at 1 in this template. Bump it whenever you change prompts/screen.md, the
+  # `interest_bonus.domains` flag vocabulary, or anything else that would make a stored
+  # screen result stale.
+  screen_version: 1
+
+  usage:
+    # PRIMARY BUDGET. Set this to your monthly spend limit from claude.ai →
+    # Settings → Usage → Usage credits (the CLI's `/usage-credits` opens that page).
+    # Cumulative total_cost_usd is tracked per month in data/state.json and measured
+    # against it: the digest footer warns at warn_at_fraction, and the LLM stages stop
+    # at stop_at_fraction so the rest stays available for your manual re-runs.
+    #
+    # Caveats the docs are explicit about: total_cost_usd is "a client-side estimate,
+    # not authoritative billing data" and can drift from the real charge, and there is
+    # no documented way to read a Pro/Max balance programmatically. So this is a
+    # self-imposed ceiling on our own accumulated estimate, which is why the stop is at
+    # 80% rather than 100%.
+    #
+    # 0 = unknown: the dollar budget is inactive and only the call caps below apply.
+    monthly_credit_usd: 0.0       # TODO: fill in from Settings → Usage
+    warn_at_fraction: 0.50
+    stop_at_fraction: 0.80
+
+    # Secondary guard, in calls. Measured: a 150-job run is 7 screen + 5 deep = 12 calls,
+    # so 16/run leaves room for retries, and 550/month covers 31 daily runs plus manual
+    # re-runs.
+    max_calls_per_run: 16
+    max_calls_per_month: 550
+    screen_batch_size: 22         # jobs per stage-1 call; the main lever on call count
+    max_retries_per_call: 1
+    # MEASURED over 3 consecutive deep calls with a warm cache: $0.0275/deep call mean
+    # (range $0.0249-$0.0304, ~11.6K tokens, ~12s) — not the $0.0756 the first cold
+    # one-off suggested. A 22-job screen batch is ~$0.0158. So a run of 7 screen +
+    # 3 deep is ~$0.19, or ~$5.80/month over 31 days. This threshold is ~2x that.
+    warn_estimated_usd_per_run: 0.40
+
+freshness:                         # fresh postings win — see SPEC.md 3.1
+  stale_after_days: 7              # default; overridden by the two below per job kind
+  # New-grad reqs stay open far longer than ordinary ones — they hire on a cycle. One
+  # shared threshold marked three-week-old 2027 postings stale and buried them.
+  # 120 days: new-grad reqs for an April-Sept 2027 start go up in autumn 2026 and stay
+  # open for months — that's the hiring cycle, not staleness. At 21 days every one of
+  # the 22 live new-grad roles was marked stale (31-108 days old) and NOTHING cleared a
+  # deep slot. 120 keeps those live while still catching a 395-day-old posting.
+  stale_after_days_new_grad: 120
+  stale_after_days_other: 7
+  stale_penalty: 12                # points subtracted from the weighted total when stale
+  show_age_on_every_entry: true    # "posted N days ago" on top cards AND worth-a-look lines
+  tiebreak_by_recency: true        # equal scores -> newer posted_at first; exact dates before fuzzy
+  date_trust:                      # which source's posting date to believe on a cross-source dupe
+    greenhouse: exact
+    lever: exact
+    ashby: exact
+    jsearch: fuzzy
+    simplify: fuzzy
+  prefer_exact_date_source: true   # a board record is canonical over a fuzzy-dated duplicate
+  fuzzy_date_strategy: earliest    # with only fuzzy dates, assume the oldest plausible date
+
+filters:                           # code-level filters run BEFORE any LLM call
+  title_include_any: [engineer, developer, "machine learning", ml, ai, "applied scientist",
+    swe, software, robotics, perception, autonomy, "member of technical staff"]
+  # Seniority / non-target levels
+  title_exclude_any: [senior, sr., staff, principal, lead, manager, director, head of, iii,
+    intern, internship, qa, "quality assurance", "test engineer", sales,
+    "solutions engineer", "support engineer", recruiter,
+    # Non-engineering and non-software disciplines. The multi-word entries are phrases
+    # on purpose: bare "hardware" would drop "Hardware Integration Engineer - New Grad",
+    # bare "design" would drop "Research Engineer, Chip Design RL", bare "mechanical"
+    # would drop "Infrastructure Engineer, Mechanical Tooling", and bare "field" would
+    # drop "Field Safety Engineer".
+    architect, analyst, gtm, firmware, technician, marketing,
+    "mechanical engineer", "electrical engineer", "hardware engineer", "design engineer",
+    "account engineer", "field engineer"]
+  # Phrases stripped from a title BEFORE the exclusions above are tested.
+  # "Member of Technical Staff" is the normal entry-to-mid IC title at AI labs, but the
+  # `staff` rule (which exists to catch "Staff Engineer") was dropping all 113 of them
+  # across Perplexity, Fireworks AI, Modal, Abridge and OpenEvidence. Stripping the
+  # phrase first keeps both rules working: "Senior Member of Technical Staff" and
+  # "Member of Technical Staff, Intern" are still dropped on `senior` / `intern`.
+  # Note this does NOT rescue "Member of Product/Design/Clinical Staff" — those are
+  # non-engineering roles and should stay out.
+  title_exclude_exceptions: ["member of technical staff"]
+  # Deliberately NOT excluded: `scientist` (your title_include_any wants "applied
+  # scientist", and it would drop "AI Research Scientist, New Grad"), `security`
+  # (security engineering is real SWE here), `partner` (would drop Baseten's
+  # "Software Engineer - Partner Platform"), `associate` (some firms use it for new
+  # grads), `ii` (too ambiguous).
+  level_hints_boost: ["new grad", "new graduate", "early career", "university grad", "entry level", "2027", "0-2 years", "recent graduate"]
+  max_required_years: 2
+  comp_floor_usd: 100000           # base salary; postings with no comp listed are NOT filtered out
+  locations:
+    # Cities you would happily work in, including the metro's own name if postings use
+    # it ("Bay Area", "Greater Boston"). Matching is whole-word and case-insensitive, so
+    # list the forms that actually appear in job postings. Replace this list with yours.
+    preferred: ["Seattle", "Bellevue", "Redmond", "Kirkland"]
+    accept_remote_us: true
+    accept_other_us: true          # allowed, but scored lower
+
+# Timing fit is computed in CODE, not scored by the model (see jobradar/timing.py).
+# Haiku returned 5-7 for every job in the first live batch — no signal at all on a
+# dimension worth 10%. Timing against a known date is arithmetic. The model keeps only
+# the `already_started` disqualification, which needs reading comprehension.
+timing:
+  # The earliest date you could realistically start full-time. For a student that is
+  # usually a few weeks after coursework ends, not the graduation date. Everything else
+  # in this block is relative to it, so this is the one value you must set.
+  available_from: 2027-06-01
+  labeled_score: 10              # new-grad / early-career / 2027-labeled, or a stated
+                                 # start on or after available_from
+  unlabeled_floor: 2             # an ordinary req now: filled long before April 2027
+  unlabeled_ceiling: 8           # what an ordinary req reaches once you're available
+  ramp_weeks: 10                 # ramp floor -> ceiling over the 10 weeks before
+                                 # available_from (so from ~2027-01-20)
+
+scoring_weights:                   # weighted total computed in code from the 0–10 scores -> 0–100
+  # Must sum to 100 — the score is documented as 0–100 and validation enforces it.
+  skills_experience: 35
+  level_fit: 25
+  domain_interest: 10               # was 15
+  timing: 10                        # computed in code, see `timing` above
+  location: 20                      # Raised from 10 after real digests: at 10, an
+                                    # out-of-region role lost only 5-7 points, so a job
+                                    # across the country outranked one down the road
+                                    # while the model's own summary called it far away.
+  compensation: 0                   # Zero on purpose. Over half of postings list no
+                                    # comp, which the prompt scores a flat 5, so any
+                                    # weight here is near-constant noise rather than
+                                    # signal. Comp is still shown on every digest line.
+                                    # To weight it, take the points from level_fit.
+  company_signal: 0                 # Zero for the same reason: near-constant 10/10 for
+                                    # every well-known company, so it only added noise.
+
+# Added to the model's domain_interest score before weighting, so a role in a field you
+# care about edges out an equivalent one you don't.
+#
+# Add, remove or rename these freely — the `flag` values become the vocabulary the
+# screening model is allowed to return, so a domain you add here is one it will look for.
+# `description` is what teaches it to recognise the domain, so write a real one; a bare
+# name is not enough. `company_tags` lets a tag from companies.yaml trigger the same bonus
+# for a company whose postings don't say what they are.
+#
+# Rough scale: 2 = a real preference, 1 = a tiebreaker, 0 = don't care (or just delete it).
+#
+# Bump `llm.screen_version` after changing this block: the flags are part of what the
+# screener was asked for, so stored results predate the new vocabulary.
+interest_bonus:
+  domains:
+    - flag: ai_core
+      points: 2
+      description: "the role itself builds AI/ML systems — training, evaluation, inference
+                    infrastructure — rather than merely using an AI product"
+      company_tags: [ai]
+      emoji: "🧠"
+    - flag: robotics
+      points: 2
+      description: "robotics, autonomy, embodied AI, perception or control for physical systems"
+      company_tags: [robotics]
+      emoji: "🤖"
+    - flag: health_tech
+      points: 1.5
+      description: "healthcare, clinical workflows, biotech, medical devices or health data"
+      company_tags: [health_tech]
+      emoji: "🩺"
+  # Cap on the TOTAL bonus, and worth keeping. Without it a role matching all three
+  # collected +5.5, pinning domain_interest at 10 and letting a job with a skills score
+  # of 1-3 outrank a genuine fit. An interest bonus should tilt a close call, never
+  # overrule the skills judgment.
+  max_total: 2
+
+# The daily email is a finder, not an analyst: what to look at today, one line each.
+digest:
+  max_posting_age_days: 14         # hard ceiling, new grads included. Tighten to 7 later.
+  top_n: 10                        # described jobs listed
+  min_skills_for_top: 5            # the first `reserved_slots` entries must clear this
+  reserved_slots: 5
+  title_only_skills_cap: 5         # nothing to judge skills against, so cap it
+  show_title_only: true            # separate section, below the described jobs
+  title_only_max: 8
+  max_out_of_region: 3             # at most 3 of the 10 slots may be out-of-region
+                                   # (not Bay Area, not remote-US); the rest go to the
+                                   # backlog only
+
+backlog:
+  max_posting_age_days: 30         # older than this is noise, not a lead
+
+jsearch:
+  # Which provider profile below to use. Both host the same JSearch API.
+  provider: openwebninja           # or: rapidapi
+
+  # VERIFY THESE BEFORE THE FIRST LIVE RUN: `jobradar jsearch-check`.
+  # `search_path` and the query parameters are from the published JSearch docs. The
+  # base_url and auth_header could NOT be verified — OpenWeb Ninja's API reference is
+  # behind an account login and the RapidAPI page renders client-side — so they are
+  # best guesses here. `jsearch-check` confirms them with ONE request and tells you
+  # exactly what to change. Set `verified: true` once it passes.
+  providers:
+    openwebninja:
+      base_url: "https://api.openwebninja.com/jsearch"
+      search_path: "/search-v2"
+      auth_header: "x-api-key"
+      jobs_path: ""                # "" = auto-detect the jobs array in the envelope
+      verified: false
+    rapidapi:
+      base_url: "https://jsearch.p.rapidapi.com"
+      search_path: "/search-v2"
+      auth_header: "X-RapidAPI-Key"
+      extra_headers:
+        X-RapidAPI-Host: "jsearch.p.rapidapi.com"
+      jobs_path: ""
+      verified: false
+
+  date_posted: week                # all | today | 3days | week | month
+  country: us
+  queries:                         # generic keyword searches; only `generic_queries_per_run`
+    - "new grad software engineer"  # of these run on any given day, rotated like the rest
+    - "new grad machine learning engineer"
+    - "entry level AI engineer"
+    - "early career software engineer 2027"
+    - "new grad robotics software engineer"
+    - "machine learning engineer health tech new grad"
+  location: "San Francisco Bay Area, CA"
+  employer_queries_from_companies: true   # "<company> new grad software engineer" for ats: other
+
+  # Budget. The free tier is 200 requests/MONTH, so a daily run must stay tiny:
+  # 5/run x 31 days = 155, inside the 180 cap with headroom for manual runs.
+  # Every request — generic, employer and enrichment alike — counts against both caps.
+  max_requests_per_month: 180      # HARD cap. At this point JSearch stops for the month.
+  max_requests_per_run: 5
+  # With a 5/run budget and 2 reserved for enrichment, only 3 source requests remain.
+  # 1 generic + 2 employer cycles all 6 queries every 6 days and all 22 `ats: other`
+  # companies every 11 days. Going to 2 generic would halve employer coverage to a
+  # 22-day cycle, which is too slow to catch a new-grad posting while it's fresh.
+  generic_queries_per_run: 1       # of the `queries` above, least-recently-used first
+  employer_queries_per_run: 2      # rotated across `ats: other` companies, oldest first
+  max_enrichment_per_run: 2        # description lookups for title-only (Simplify) jobs;
+                                   # reserved out of max_requests_per_run, not added to it
+
+email:
+  # Where the digest is sent, and who it is sent as. Usually the same address.
+  # `from` must be the Gmail account that owns GMAIL_APP_PASSWORD in your .env.
+  to: "you@example.com"
+  from: "you@example.com"
+  subject_template: "Job Radar — {date}: {count} new matches"

@@ -1,0 +1,80 @@
+{% import '_macros.html' as m %}<!doctype html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Job Radar backlog — {{ entries|length }} jobs</title></head>
+<body style="margin:0;padding:0;background:#f3f4f6;">
+<table cellpadding="0" cellspacing="0" border="0" style="width:100%;background:#f3f4f6;"><tr><td align="center" style="padding:16px 8px;">
+<table cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:760px;background:#ffffff;border-radius:6px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;">
+
+  <tr><td style="padding:18px 20px 12px 20px;border-bottom:1px solid #e5e7eb;">
+    <div style="font-size:20px;font-weight:700;color:#111827;">Job Radar &mdash; backlog</div>
+    <div style="font-size:13px;color:#6b7280;margin-top:3px;">
+      {{ entries|length }} screened {{ 'job' if entries|length == 1 else 'jobs' }} scoring
+      {{ min_score }} or better, posted within {{ max_age }} days, not yet emailed or
+      shown &middot; generated {{ generated_at }}
+    </div>
+    <div style="font-size:12px;color:#6b7280;margin-top:6px;">
+      No LLM calls were made: every score here comes from the cached screening results.
+      {% if marked_shown %}These are now marked <strong>shown</strong> and won't repeat in the daily digest.
+      {% else %}They are <strong>not</strong> marked shown, so they will still appear in the daily digest.
+      Re-run with <code>--mark-shown</code> to suppress them.{% endif %}
+    </div>
+    {% if new_grad_count %}
+    <div style="font-size:12px;color:#065f46;margin-top:6px;">
+      {{ new_grad_count }} of these are new-grad labeled.
+    </div>
+    {% endif %}
+  </td></tr>
+
+  {% for scored in entries %}
+  <tr><td style="padding:14px 20px;border-bottom:1px solid #f3f4f6;">
+    <table cellpadding="0" cellspacing="0" border="0" style="width:100%;"><tr>
+      <td style="vertical-align:top;">
+        <div style="margin-bottom:4px;">{{ m.tag_badges(badges(scored)) }}</div>
+        <div style="font-size:15px;font-weight:700;color:#111827;">{{ scored.job.company }}</div>
+        <div style="font-size:14px;color:#111827;">{{ scored.job.title }}</div>
+      </td>
+      <td align="right" style="vertical-align:top;width:54px;">{{ m.score_badge(scored.score) }}</td>
+    </tr></table>
+
+    {{ m.meta_line(scored, ages[scored.job.id]) }}
+
+    <div style="font-size:13px;color:#374151;margin:8px 0 0 0;">{{ scored.screen.one_line }}</div>
+
+    <div style="font-size:12px;color:#4b5563;margin:8px 0 0 0;">
+      Suggested resume: <strong>{{ resume_labels.get(scored.screen.recommended_resume, scored.screen.recommended_resume) }}</strong>
+      {%- if scored.timing %} &middot; timing: {{ scored.timing.reason }}{% endif -%}
+    </div>
+
+    {{ m.breakdown(scored) }}
+    {{ m.apply_button(scored.job) }}
+    <div style="font-size:11px;color:#9ca3af;margin:8px 0 0 0;">
+      id {{ scored.job.id }} &middot;
+      <code>jobradar deep {{ scored.job.id[:8] }}</code> for the full analysis &middot;
+      <code>jobradar mark {{ scored.job.id[:8] }} skipped</code> to drop it
+    </div>
+  </td></tr>
+  {% endfor %}
+
+  {% if not entries %}
+  <tr><td style="padding:22px 20px;">
+    <div style="font-size:15px;color:#111827;">Nothing in the backlog.</div>
+    <div style="font-size:13px;color:#6b7280;margin-top:5px;">
+      No cached screening result scores {{ min_score }} or better while still unseen.
+      {% if not cache_size %}The screen cache is empty &mdash; run
+      <code>jobradar run --no-llm=false</code> once to populate it.{% endif %}
+    </div>
+  </td></tr>
+  {% endif %}
+
+  <tr><td style="padding:14px 20px;background:#f9fafb;border-radius:0 0 6px 6px;">
+    <div style="font-size:11px;color:#6b7280;line-height:1.6;">
+      Screen cache: {{ cache_size }} entries &middot; {{ skipped_low }} below the score floor
+      &middot; {{ skipped_seen }} already emailed or shown
+      &middot; {{ skipped_old }} older than {{ max_age }} days.<br>
+      Scores use the current weights, so they reflect any weight change since screening.
+      Re-screening only happens when a posting's text changes or
+      <code>llm.screen_version</code> is bumped.
+    </div>
+  </td></tr>
+
+</table></td></tr></table></body></html>

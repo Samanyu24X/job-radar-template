@@ -1,0 +1,57 @@
+{
+ "queryDetails": {
+  "query": "new grad software engineer"
+ },
+ "dataResults": {
+  "jobs": [
+   {
+    "job_id": "alt-envelope-1",
+    "job_title": "Software Engineer, New Grad",
+    "employer_name": "Google",
+    "employer_logo": "https://example.com/logo.png",
+    "employer_website": "https://google.com",
+    "job_publisher": "LinkedIn",
+    "job_employment_type": "Full-time",
+    "job_employment_types": [
+     "FULLTIME"
+    ],
+    "job_apply_link": "https://careers.google.com/jobs/results/123",
+    "job_apply_is_direct": true,
+    "apply_options": [
+     {
+      "publisher": "LinkedIn",
+      "apply_link": "https://linkedin.com/jobs/123",
+      "is_direct": false
+     }
+    ],
+    "job_description": "We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. We are hiring new grads. ",
+    "job_is_remote": false,
+    "job_posted_at": "2 days ago",
+    "job_posted_at_timestamp": 1795939200,
+    "job_posted_at_datetime_utc": "2026-11-18T00:00:00.000Z",
+    "job_location": "Mountain View, CA",
+    "job_city": "Mountain View",
+    "job_state": "California",
+    "job_country": "US",
+    "job_latitude": 37.386,
+    "job_longitude": -122.084,
+    "job_benefits": null,
+    "job_google_link": "https://google.com/search?q=job",
+    "job_salary": null,
+    "job_min_salary": null,
+    "job_max_salary": null,
+    "job_salary_period": null,
+    "job_highlights": {
+     "Qualifications": [
+      "BS or MS in CS"
+     ],
+     "Responsibilities": [
+      "Write software"
+     ]
+    },
+    "job_onet_soc": "15113200",
+    "job_onet_job_zone": "4"
+   }
+  ]
+ }
+}

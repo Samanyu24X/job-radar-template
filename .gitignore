@@ -1,0 +1,40 @@
+# Secrets — never commit
+.env
+.env.local
+
+# Your own profile and resumes. The templates live in config/examples/ and are
+# committed; what you generate from them is yours and stays out of git. This is what
+# makes the repo safe to fork publicly.
+config/profile.md
+config/resumes/
+
+# Generated output (digests, cover letters)
+output/
+
+# Caches and temp files under data/.
+# NOTE: data/state.json and data/boards.json ARE committed on purpose —
+# the GitHub Actions workflow commits them back after each run (SPEC §7).
+data/cache/
+data/*.tmp
+data/*.bak
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+
+# Tooling
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# macOS / editors
+.DS_Store
+.idea/
+*.swp

@@ -1,0 +1,1064 @@
+{
+ "jobs": [
+  {
+   "id": "a759d51ad3dfe80f",
+   "source": "ashby",
+   "source_id": "e46d48b8-57c7-401c-be33-f56774dc072d",
+   "fingerprint": "9b055d7e70261f3e",
+   "company": "Harvey",
+   "company_tags": [
+    "ai"
+   ],
+   "title": "Creative AI Engineer",
+   "location_raw": "San Francisco",
+   "locations": [
+    "San Francisco"
+   ],
+   "is_remote": true,
+   "is_us": true,
+   "posted_at": "2026-11-21T17:44:35.163000Z",
+   "posted_at_source": "publishedAt",
+   "date_trust": "exact",
+   "first_seen_at": "2026-11-22T06:34:55.910035Z",
+   "comp_min": 168400.0,
+   "comp_max": 252600.0,
+   "comp_text": "$168,400 \u2013 $252,600",
+   "url": "https://jobs.ashbyhq.com/harvey/e46d48b8-57c7-401c-be33-f56774dc072d",
+   "apply_url": "https://jobs.ashbyhq.com/harvey/e46d48b8-57c7-401c-be33-f56774dc072d/application",
+   "description_text": "WHY HARVEY\n\nAt Harvey, we\u2019re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we\u2019re reshaping how critical knowledge work gets done for decades to come.\n\nThis is a rare chance to help build a generational company at a true inflection point. We have strong product-market fit and world-class investor support. We\u2019re scaling fast and defining a new category in real time. The work is ambitious, the bar is high, and the opportunity for growth \u2014 personal, professional, and financial \u2014 is unmatched.\n\nOur team moves fast, takes ownership, and is deeply committed to the mission \u2014 operating with intensity, staying close to our customers, and pushing each other for excellence. We live by three values: Decisiveness, Simplicity, and Job's Not Finished. We act quickly on clear judgment over perfect information, we believe simplicity is what scales, and we're never satisfied with where we are. If you want to do the best work of your career alongside people who share that drive, we'd love to build with you.\n\nAt Harvey, the future of professional services is being written today \u2014 and we\u2019re just getting started.\n\n\n\n\nROLE OVERVIEW\n\nHarvey's brand team has built a creative agent that makes on-brand work on request: ads, social posts, decks, product films, and tailored demo videos for prospects. It reads our brand guidelines and design system live, works in the same tools our designers use, and hands back files a designer can open and keep editing.\n\nWe're hiring a senior engineer to own it. You'll spend most of your time building the agent and some of it making real work with it, because shipping with it is the fastest way to find what's broken. You'll report to our Creative Director and work closely with the designers, marketers, and sales teams who use the agent every day.\n\nBy the end of your first year, account executives and marketers make the work they need, on brand, without waiting on a designer.\n\n\n\n\nWHAT YOU'LL DO\n\n - Own the creative agent end to end: its skills, templates, tool connections, and the quality of what it makes\n\n - Turn how our designers work into reusable recipes, so a request for an ad or a demo video comes back as work a Creative Director would approve\n\n - Build and run the media pipelines behind our films and ads, including rendering, video and audio processing, voiceover, music, and generated imagery\n\n - Write evals that catch off-brand copy, layout, and numbers before anyone sees them\n\n - Make the agent dependable for people who aren't designers, with clear questions when something is missing and recovery when a tool fails\n\n - Ship creative work with the agent every week, and feed what you learn back into it\n\n - Decide with the Creative Director what to build next, based on how people use it\n\n\n\n\nWHAT YOU HAVE\n\n - A designer's eye. You notice when a layout, a line, or an edit is off, and you fix it. Show us through a portfolio, side projects, or tools you've built.\n\n - Experience running LLM agents in production: tool use, MCP, prompt and skill design, evals, and the failures that only show up with real users\n\n - Experience building media pipelines with tools like ffmpeg, rendering engines, or generative image and video models\n\n - Five or more years as a software engineer. You are comfortable with the traditional full stack tool chain. You build with agents every day now, and you still have the fundamentals to review their code, debug it, and design systems that hold up.\n\n - Clear writing, for engineers and designers alike\n\nNice to Have\n\n - Experience with the Figma Plugin API or building on other design tools\n\n - A background in design, motion, film, or advertising\n\n - Internal tools you've built that people outside engineering chose to use\n\n\n\n\nCOMPENSATION\n\n$168,400 - $252,600 USD\n\n\n\n\nDEPENDING ON YOUR LOCATION, AN APPLICANT PRIVACY NOTICE MAY APPLY TO YOU. YOU CAN FIND ALL OF OUR APPLICANT PRIVACY NOTICES HERE https://harveyai.notion.site/Harvey-Candidate-Privacy-Notices-319ac3fcdd7a803bb807d5094f249922?pvs=74.\n\n\n\n#LI-BG1\n\n\n\nWe are an AI company and we use AI to improve all of our processes, including in the recruitment process. While we do use AI to help improve efficiency in our recruitment process, we do not rely on AI to make any automated decisions and ensure that a human reviews AI output.\n\nHarvey is an equal opportunity employer and does not discriminate on the basis of race, gender, sexual orientation, gender identity/expression, national origin, disability, age, genetic information, veteran status, marital status, pregnancy or related condition, or any other basis protected by law.\n\nWe are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made by emailing accommodations@harvey.ai",
+   "also_seen_in": [],
+   "board_slug": "harvey"
+  },
+  {
+   "id": "378c6a77b95d533b",
+   "source": "greenhouse",
+   "source_id": "5489567008",
+   "fingerprint": "7c19f4f24913d8c1",
+   "company": "Anthropic",
+   "company_tags": [
+    "ai"
+   ],
+   "title": "Research Engineer, Finetuning",
+   "location_raw": "San Francisco, CA | New York City, NY | Seattle, WA",
+   "locations": [
+    "San Francisco, CA",
+    "New York City, NY",
+    "Seattle, WA"
+   ],
+   "is_remote": false,
+   "is_us": true,
+   "posted_at": "2026-11-21T07:52:27-05:00",
+   "posted_at_source": "first_published",
+   "date_trust": "exact",
+   "first_seen_at": "2026-11-22T06:34:45.550079Z",
+   "comp_min": 500000.0,
+   "comp_max": 850000.0,
+   "comp_text": "$500,000 \u2013 $850,000",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5489567008",
+   "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5489567008#app",
+   "description_text": "About Anthropic\n\nAnthropic\u2019s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.\n\nAbout the role\n\nWe're looking for a Research Engineer to help make Claude more capable, reliable and useful on complex, real-world work. You'll work across research and engineering, from early ideas and experiments through to improvements in our models.\n\nThis is an early-stage team working on open-ended problems. Priorities will change as we learn, and you'll have a lot of ownership over what you work on. We're looking for someone who's excited about that, and who enjoys working closely with both research and product.\n\nKey responsibilities\n\n\u2022\nDesign and run experiments to improve model capabilities\n\n\u2022\nBuild reinforcement learning environments and evaluations\n\n\u2022\nDevelop the tools and infrastructure needed to support this research\n\n\u2022\nCollaborate with teams across research, engineering and product\n\n\u2022\nHelp shape the direction of a new area of research\n\nMinimum qualifications\n\n\u2022\nStrong software engineering skills, including proficiency in Python\n\n\u2022\nExperience training, fine-tuning or evaluating machine learning models\n\n\u2022\nA track record of owning ambiguous technical projects end to end\n\n\u2022\nStrong communication skills and a collaborative working style\n\n\u2022\nCare about the societal impacts and safety of your work\n\nPreferred qualifications\n\n\u2022\nExperience with reinforcement learning, particularly in long-horizon or sparse-reward settings\n\n\u2022\nExperience building reinforcement learning environments, simulation systems or large-scale ML infrastructure\n\n\u2022\nExperience building evaluations or benchmarks for agentic systems\n\n\u2022\nExperience working closely with product teams to drive model improvements\n\nRepresentative projects\n\n\u2022\nBuild a simulation where decisions made early on have consequences much later, and use it to train a model\n\n\u2022\nDesign an evaluation for work that takes a long time and has no single right answer\n\n\u2022\nInvestigate where a model's independence breaks down on long projects, and run experiments to improve it\n\n\u2022\nDevelop a way for people to oversee a large amount of work without reviewing every step\n\nThe annual compensation range for this role is listed below.\n\nFor sales roles, the range provided is the role\u2019s On Target Earnings (\"OTE\") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role.\n\nAnnual Salary:\n$500,000 \u2014 $850,000 USD\n\nLogistics\n\nMinimum education: Bachelor\u2019s degree or an equivalent combination of education, training, and/or experience\n\nRequired field of study:\u00a0 A field relevant to the role as demonstrated through coursework, training, or professional experience\n\nMinimum years of experience: Years of experience required will correlate with the internal job level requirements for the position\n\nLocation-based hybrid policy: Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.\n\nVisa sponsorship: \u00a0We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this.\n\nFor roles performing work in California: We will consider for employment all qualified applicants, including those with arrest or conviction records or criminal histories, in a manner consistent with the requirements of applicable state and local laws, including the San Francisco Fair Chance Ordinance, the City of Los Angeles\u2019 Fair Chance Initiative for Hiring Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act.\n\nWe encourage you to apply even if you do not believe you meet every single qualification. Not all strong candidates will meet every single qualification as listed.\u00a0 Research shows that people who identify as being from underrepresented groups are more prone to experiencing imposter syndrome and doubting the strength of their candidacy, so we urge you not to exclude yourself prematurely and to submit an application if you're interested in this work. We think AI systems like the ones we're building have enormous social and ethical implications. We think this makes representation even more important, and we strive to include a range of diverse perspectives on our team.\n\nYour safety matters to us. To protect yourself from potential scams, remember that Anthropic recruiters only contact you from\u00a0@anthropic.com\u00a0email addresses. In some cases, we may partner with vetted recruiting agencies who will identify themselves as working on behalf of Anthropic. Be cautious of emails from other domains. Legitimate Anthropic recruiters will never ask for money, fees, or banking information before your first day. If you're ever unsure about a communication, don't click any links\u2014visit\u00a0 anthropic.com/careers \u00a0directly for confirmed position openings.\n\nHow we're different\n\nWe believe that the highest-impact AI research will be big science. At Anthropic we work as a single cohesive team on just a few large-scale research efforts. And we value impact \u2014 advancing our long-term goals of steerable, trustworthy AI \u2014 rather than work on smaller and more specific puzzles. We view AI research as an empirical science, which has as much in common with physics and biology as with traditional efforts in computer science. We're an extremely collaborative group, and we host frequent research discussions to ensure that we are pursuing the highest-impact work at any given time. As such, we greatly value communication skills.\n\nThe easiest way to understand our research directions is to read our recent research. This research continues many of the directions our team worked on prior to Anthropic, including: GPT-3, Circuit-Based Interpretability, Multimodal Neurons, Scaling Laws, AI & Compute, Concrete Problems in AI Safety, and Learning from Human Preferences.\n\nCome work with us!\n\nAnthropic is a public benefit corporation headquartered in San Francisco. We offer competitive compensation and benefits, optional equity donation matching, generous vacation and parental leave, flexible working hours, and a lovely office space in which to collaborate with colleagues. Guidance on Candidates' AI Usage: \u00a0Learn about\u00a0 our policy for using AI in our application process.",
+   "also_seen_in": [],
+   "board_slug": "anthropic"
+  },
+  {
+   "id": "8883a607fb10c82b",
+   "source": "greenhouse",
+   "source_id": "5485188008",
+   "fingerprint": "9e4b1c4f8e444d81",
+   "company": "Anthropic",
+   "company_tags": [
+    "ai"
+   ],
+   "title": "Research Engineer, Beneficial Deployments",
+   "location_raw": "San Francisco, CA",
+   "locations": [
+    "San Francisco, CA"
+   ],
+   "is_remote": false,
+   "is_us": true,
+   "posted_at": "2026-11-20T11:38:57-05:00",
+   "posted_at_source": "first_published",
+   "date_trust": "exact",
+   "first_seen_at": "2026-11-21T07:19:56.058809Z",
+   "comp_min": 500000.0,
+   "comp_max": 850000.0,
+   "comp_text": "$500,000 \u2013 $850,000",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5485188008",
+   "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5485188008#app",
+   "description_text": "About Anthropic\n\nAnthropic\u2019s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.\n\nAbout the role\n\nBeneficial Deployments ensures AI reaches and benefits the communities that need it most. We partner with nonprofits, foundations, and mission-driven organizations to deploy Claude in education, global health, economic mobility, and life sciences \u2014 focusing on raising the floor for those who need it most.\n\nWe're looking for a Research Engineer to make Claude better at the real-world work that matters most to Beneficial Deployments. You'll identify where our models fall short, build the environments and reward signals used to train them, run experiments, and measure whether new capabilities generalize beyond the training data. You'll also work closely with the Beneficial Deployments team, helping shape its roadmap based on where AI capabilities are heading.\n\nKey responsibilities\n\n\u2022 Identify capability gaps in our models and turn them into a research agenda\n\n\u2022 Own the end-to-end process of creating RL environments, from task sourcing and reward design through training, using both real-world and synthetic data\n\n\u2022 Collaborate with domain experts to design data pipelines\n\n\u2022 Develop and improve QA frameworks to catch reward hacking and ensure env quality\n\n\u2022 Run generalization experiments to measure how data strategy changes improve model capabilities\n\n\u2022 Partner with other RL research teams and product teams to align on capability goals\n\nMinimum qualifications\n\n\u2022 Have experience with fine-tuning large language models for specific domains or real-world use cases\n\n\u2022 Have experience with reinforcement learning, reward design, or training data curation for LLMs\n\n\u2022 Have a track record of setting your own direction and delivering on ambiguous, high-stakes work with little oversight, such as by running your own team, research program, or company\n\n\u2022 Can turn deep technical understanding into clear strategic recommendations that influence senior, non-technical leaders\n\n\u2022 Think rigorously about how quickly AI capabilities are advancing and are ready to plan around the possibility that transformative AI arrives soon\n\n\u2022 Find value in reading through datasets to understand them and spot issues\n\n\u2022 Are excited about a role that combines hands-on applied research with strategy and influence\n\nPreferred qualifications\n\n\u2022 Have experience training production ML systems\n\n\u2022 Have experience designing evals or benchmarks for LLMs\n\n\u2022 Have domain expertise in healthcare, global health, or philanthropy\n\n\u2022 Have experience with multilingual models or low-resource languages\n\n\u2022 Have worked with NGOs, ministries of health, funders, or other partners in low- and middle-income countries\n\nThe annual compensation range for this role is listed below.\n\nFor sales roles, the range provided is the role\u2019s On Target Earnings (\"OTE\") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role.\n\nAnnual Salary:\n$500,000 \u2014 $850,000 USD\n\nLogistics\n\nMinimum education: Bachelor\u2019s degree or an equivalent combination of education, training, and/or experience\n\nRequired field of study:\u00a0 A field relevant to the role as demonstrated through coursework, training, or professional experience\n\nMinimum years of experience: Years of experience required will correlate with the internal job level requirements for the position\n\nLocation-based hybrid policy: Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.\n\nVisa sponsorship: \u00a0We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this.\n\nFor roles performing work in California: We will consider for employment all qualified applicants, including those with arrest or conviction records or criminal histories, in a manner consistent with the requirements of applicable state and local laws, including the San Francisco Fair Chance Ordinance, the City of Los Angeles\u2019 Fair Chance Initiative for Hiring Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act.\n\nWe encourage you to apply even if you do not believe you meet every single qualification. Not all strong candidates will meet every single qualification as listed.\u00a0 Research shows that people who identify as being from underrepresented groups are more prone to experiencing imposter syndrome and doubting the strength of their candidacy, so we urge you not to exclude yourself prematurely and to submit an application if you're interested in this work. We think AI systems like the ones we're building have enormous social and ethical implications. We think this makes representation even more important, and we strive to include a range of diverse perspectives on our team.\n\nYour safety matters to us. To protect yourself from potential scams, remember that Anthropic recruiters only contact you from\u00a0@anthropic.com\u00a0email addresses. In some cases, we may partner with vetted recruiting agencies who will identify themselves as working on behalf of Anthropic. Be cautious of emails from other domains. Legitimate Anthropic recruiters will never ask for money, fees, or banking information before your first day. If you're ever unsure about a communication, don't click any links\u2014visit\u00a0 anthropic.com/careers \u00a0directly for confirmed position openings.\n\nHow we're different\n\nWe believe that the highest-impact AI research will be big science. At Anthropic we work as a single cohesive team on just a few large-scale research efforts. And we value impact \u2014 advancing our long-term goals of steerable, trustworthy AI \u2014 rather than work on smaller and more specific puzzles. We view AI research as an empirical science, which has as much in common with physics and biology as with traditional efforts in computer science. We're an extremely collaborative group, and we host frequent research discussions to ensure that we are pursuing the highest-impact work at any given time. As such, we greatly value communication skills.\n\nThe easiest way to understand our research directions is to read our recent research. This research continues many of the directions our team worked on prior to Anthropic, including: GPT-3, Circuit-Based Interpretability, Multimodal Neurons, Scaling Laws, AI & Compute, Concrete Problems in AI Safety, and Learning from Human Preferences.\n\nCome work with us!\n\nAnthropic is a public benefit corporation headquartered in San Francisco. We offer competitive compensation and benefits, optional equity donation matching, generous vacation and parental leave, flexible working hours, and a lovely office space in which to collaborate with colleagues. Guidance on Candidates' AI Usage: \u00a0Learn about\u00a0 our policy for using AI in our application process.",
+   "also_seen_in": [],
+   "board_slug": "anthropic"
+  },
+  {
+   "id": "8607e4c2cf748d76",
+   "source": "ashby",
+   "source_id": "13ade8a3-701f-4449-85f7-62319ce0f3ec",
+   "fingerprint": "bf8659de6d3a11f8",
+   "company": "OpenAI",
+   "company_tags": [
+    "ai"
+   ],
+   "title": "Protection Scientist Engineer, Integrity",
+   "location_raw": "San Francisco",
+   "locations": [
+    "San Francisco"
+   ],
+   "is_remote": true,
+   "is_us": true,
+   "posted_at": "2026-11-20T14:11:21.123000Z",
+   "posted_at_source": "publishedAt",
+   "date_trust": "exact",
+   "first_seen_at": "2026-11-21T07:20:12.603540Z",
+   "comp_min": 220000.0,
+   "comp_max": 425000.0,
+   "comp_text": "$220,000 \u2013 $425,000",
+   "url": "https://jobs.ashbyhq.com/openai/13ade8a3-701f-4449-85f7-62319ce0f3ec",
+   "apply_url": "https://jobs.ashbyhq.com/openai/13ade8a3-701f-4449-85f7-62319ce0f3ec/application",
+   "description_text": "About the Team\n\nThe Integrity team is responsible for the scaled systems that help identify and respond to bad actors and harm on OpenAI\u2019s platforms. We protect users and the wider world by developing responses to complex harms and building the harm protections needed for new product and model launches. Integrity\u2019s work spans not only across frontier harms like biological weapons and cybersecurity, but also high severity abuses such as child safety, nation-state misuse, and violence.\n\nAbout the Role\n\nProtection Scientists within Integrity design, orchestrate, and mature systems of defence against usage harms enabled by OpenAI's products. We are systems thinkers that combine deep harm domain expertise with breadth across investigation, data science, machine learning, policy and operations. Our distinctive strength is understanding how these disciplines fit together and translating between them to design and build effective systems of defence.\n\nIn San Francisco, we are hiring for protection work focused on sextortion, trafficking, national security (including nation-state misuse), and jailbreaks. Depending on your domain expertise, your work could include identifying AI-enabled coercion and exploitation, detecting misuse that supports trafficking, uncovering coordinated activity by state-linked actors, or investigating attempts to circumvent model safeguards. You will translate these evolving threats into detection systems and interventions that reduce harm.\n\nYour core hands-on technical responsibility is harm detection. You will design, build, evaluate and maintain production detection systems, drawing on investigative expertise, data and shared engineering platforms. You will develop signals and classifiers that identify abusive behaviour and patterns across accounts and activity, and adapt them as adversaries change tactics.\n\nYou will also own the strategy and cross-functional delivery of protection work for a harm area or product launch. Working closely with investigators and other domain experts, you will ground the design in a deep understanding of how the harm occurs and translate that understanding into a system of defence. You will connect detection with policy, review, interventions, enforcement and measurement, continually calibrating the system against real cases and expert judgement as it scales.\n\nYou will identify what needs to be built or changed and make it happen. Success requires setting clear priorities, aligning partners, resolving dependencies and communicating evidence, decisions and trade-offs crisply. It also requires a willingness to jump in and work directly on whatever is blocking system effectiveness, using your breadth of skills.\n\nThis role is based in our San Francisco office and includes participation in an on-call rotation that may involve resolving urgent escalations outside normal working hours. Some investigations may involve sensitive content, including sexual, violent or otherwise disturbing material.\n\nIn this role, you will:\n\n - Define and drive protection strategy for a harm area or launch. Translate ambiguous risks into goals, priorities and roadmaps, and make trade-offs based on evidence, risk and available capacity.\n\n - Directly build and maintain harm detection. Develop production signals, classifiers and pipelines using SQL, Python, machine learning and language models, integrating with shared engineering platforms.\n\n - Lead cross-functional execution. Translate between specialist roles, establish shared understanding and ownership, resolve technical and organisational dependencies, and communicate recommendations and specific asks clearly.\n\n - Investigate exploitation and national security threats within your area of focus. Work with domain experts to understand actor behaviour, recognise patterns of coercion, exploitation or coordinated misuse, and turn case findings into detection criteria.\n\n - Connect detection to effective action. Partner with Policy and Operations to develop review and escalation protocols, distinguish abusive activity from legitimate use, and improve interventions as new cases reveal gaps.\n\n - Evaluate and improve the complete system of defence. Measure remaining harm, detection quality and intervention effectiveness and collaborate with Data Science on more sophisticated metrics. Use expert feedback and operational outcomes to guide improvements.\n\n - Protect product and model launches. Define data, detection and review requirements; establish monitoring; investigate gaps and critical escalations; and drive improvements informed by post-launch findings.\n\n - Scale effective approaches with language models, agents and reusable tools. Choose where automation and human judgement are needed, and build documentation and processes that improve reliability and help others extend the work.\n\nYou might thrive in this role if you:\n\n - Think in systems. You have enough breadth across technical, analytical, investigative and operational disciplines to understand how they fit together, recognise gaps and translate between specialist perspectives.\n\n - Bring deep expertise in at least one of sextortion, trafficking, national security, jailbreaks or a closely related harm domain. Relevant backgrounds may include trust and safety investigations, counter-exploitation, threat intelligence, investigations of state-linked actors, or adversarial testing of AI safeguards. You do not need expertise across all of these areas.\n\n - Have experience investigating adversarial behaviour and translating incomplete, evolving evidence into actionable signals. You can connect individual cases to broader patterns while being explicit about uncertainty and the risk of misidentifying legitimate activity.\n\n - Are proficient in SQL and Python and have experience writing reliable and efficient production code for detection and data processing. Additional ML or SWE experience is a plus.\n\n - Can apply quantitative analysis and machine-learning methods to measure risks and evaluate system effectiveness. You understand the limitations of your data and can reason about missed harms, false positives and appropriate interventions. Additional DS/measurement background is a plus.\n\n - Have experience setting strategy and delivering complex, cross-functional technical projects. You can turn an ambiguous problem into a plan, align people with different priorities and drive work through to completion.\n\n - Communicate clearly and concisely in writing and conversation. You can explain technical findings, make actionable recommendations and surface uncertainty and trade-offs to different audiences.\n\n - Can use language models and other automation to scale analytical, investigative or operational work, with evaluation and human oversight appropriate to the problem.\n\n\n\nAbout OpenAI\n\nOpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity.\u00a0\n\nWe are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic. \n\nFor additional information, please see OpenAI\u2019s Affirmative Action and Equal Employment Opportunity Policy Statement https://cdn.openai.com/policies/eeo-policy-statement.pdf.\n\nBackground checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates. For unincorporated Los Angeles County workers: we reasonably believe that criminal history may have a direct, adverse and negative relationship with the following job duties, potentially resulting in the withdrawal of a conditional offer of employment: protect computer hardware entrusted to you from theft, loss or damage; return all computer hardware in your possession (including the data contained therein) upon termination of employment or end of assignment; and maintain the confidentiality of proprietary, confidential, and non-public information. In addition, job duties require access to secure and protected information technology systems and related data security obligations.\n\nTo notify OpenAI that you believe this job posting is non-compliant, please submit a report through this form https://form.asana.com/?d=57018692298241&k=5MqR40fZd7jlxVUh5J-UeA. No response will be provided to inquiries unrelated to job posting compliance.\n\nWe are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this link https://form.asana.com/?k=bQ7w9h3iexRlicUdWRiwvg&d=57018692298241.\n\nOpenAI Global Applicant Privacy Policy https://cdn.openai.com/policies/global-employee-and-contractor-privacy-policy.pdf\n\nAt OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.",
+   "also_seen_in": [],
+   "board_slug": "openai"
+  },
+  {
+   "id": "169d1ce81e272043",
+   "source": "greenhouse",
+   "source_id": "5489564008",
+   "fingerprint": "93ff26ff74dd7d6d",
+   "company": "Anthropic",
+   "company_tags": [
+    "ai"
+   ],
+   "title": "Corporate Network Engineer",
+   "location_raw": "Remote-Friendly (Travel Required) | San Francisco, CA",
+   "locations": [
+    "Remote-Friendly (Travel Required)",
+    "San Francisco, CA"
+   ],
+   "is_remote": true,
+   "is_us": true,
+   "posted_at": "2026-11-19T20:57:48-05:00",
+   "posted_at_source": "first_published",
+   "date_trust": "exact",
+   "first_seen_at": "2026-11-21T07:19:56.047493Z",
+   "comp_min": 325000.0,
+   "comp_max": 360000.0,
+   "comp_text": "$325,000 \u2013 $360,000",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5489564008",
+   "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5489564008#app",
+   "description_text": "About Anthropic\n\nAnthropic\u2019s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.\n\nAbout the role\n\nCorporate Network Engineering designs, builds, and operates the networks in Anthropic's offices around the world: campus switching, Wi-Fi, and edge. We think a good office network is no more complicated than its requirements demand, fast and reliable enough that users never think about it, secure by default, and tolerant of failures to enable a lean team to operate a global portfolio of offices.\n\nAnthropic is growing quickly, and our team is small and runs with high autonomy, so we care a great deal about how the work gets done: configuration kept in version control and shipped through review and staged rollouts, problems that happen more than once fixed at the source, and incidents closed only once the cause is fixed. We use Claude heavily in this work and expect you to as well.\n\nWe're hiring an experienced network engineer who works this way already: someone who has designed, built, and operated campus networks at scale, wired and wireless, and has also built the code and tooling to run them. As a network engineer here you'll work across all of it: network design and standards, new office buildouts, infrastructure as code, monitoring and incident response, and network security, where Corporate Security and Detection & Response are close partners. This is a hands-on individual contributor role.\n\nResponsibilities\n\n\u2022 Design, build, and operate campus networks for offices of every size: switching, Wi-Fi, edge, carrier, and out-of-band connectivity\n\n\u2022 Contribute to the technical design standards\n\n\u2022 Build and maintain network infrastructure as code (source of truth, generated configuration, review, CI, staged rollout), and automate recurring manual work away\n\n\u2022 Build monitoring and alerting that catches network problems early, respond to network events, and run incidents through to a fix for the cause\n\n\u2022 Help establish the team's engineering practices, including change management, incident response, and post-incident review\n\n\u2022 Partner with Corporate Security, Detection & Response, and Endpoint on network authentication, segmentation, and the network as a detection source\n\n\u2022 Deliver the network for new offices end to end, from landlord and contractor requirements through carriers, cabling, staging, and cutover, alongside Buildouts, Workplace, and integrators\n\n\u2022 Share the team's on-call rotation and travel to sites for buildouts, cutovers, and incidents (up to 25%)\n\nYou may be a good fit if you\n\n\u2022 Have 8+ years designing, building, and operating enterprise campus networks, wired and wireless, for corporate offices across many sites\n\n\u2022 Have deployed and operated Wi-Fi at scale that users never had to think about, including high-density spaces, and can trace a user complaint to its cause\n\n\u2022 Treat network configuration as code, have written a substantial part of the pipeline that ships it, and have operated a network from it\n\n\u2022 Write code well (Python or similar), build automation and tooling as a normal part of the job, and make a habit of automating yourself out of work\n\n\u2022 Have built monitoring for a network, carried the pager for it, run incidents through to the fix, and helped a team adopt change management and post-incident review as a peer\n\n\u2022 Have delivered the network for new offices end to end, with real estate, construction, carriers, and integrators\n\n\u2022 Prefer the simplest design that meets the requirement, know what you gave up to get it, and write it down clearly enough for others to build from\n\n\u2022 Hold a high bar for security, and have designed or deployed 802.1X/EAP-TLS and segmentation in partnership with a security team\n\n\u2022 Already use AI tools as a core part of how you work, and know which work to hand to a model and which to keep\n\nStrong candidates may also\n\n\u2022 Have served as incident commander for incidents that spanned several teams, or built a team's on-call and incident process\n\n\u2022 Have migrated a network between platforms or vendors across live sites\n\n\u2022 Have designed segmentation for devices that cannot run an agent, such as AV, IoT, and physical security systems\n\nTechnical skills\n\n\u2022 Campus switching and high-density Wi-Fi: L2/L3 design, Wi-Fi design for dense spaces, 6 GHz, roaming\n\n\u2022 Access control and edge: 802.1X/EAP-TLS, RADIUS, segmentation, firewalls, multi-carrier BGP, out-of-band access\n\n\u2022 Automation: Python, Ansible or Nornir, Terraform, vendor APIs, GitOps and CI\n\n\u2022 Observability: streaming telemetry, flow and log pipelines, alerting\n\n\u2022 Buildout infrastructure: MDF/IDF design, structured cabling, power and cooling, carrier diversity\n\n\u2022 Any vendor: Arista, Cisco, Juniper, Aruba, Palo Alto, Fortinet, or equivalent\n\nDeadline to apply: None. Applications will be received on a rolling basis.\nThe annual compensation range for this role is listed below.\n\nFor sales roles, the range provided is the role\u2019s On Target Earnings (\"OTE\") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role.\n\nAnnual Salary:\n$325,000 \u2014 $360,000 USD\n\nLogistics\n\nMinimum education: Bachelor\u2019s degree or an equivalent combination of education, training, and/or experience\n\nRequired field of study:\u00a0 A field relevant to the role as demonstrated through coursework, training, or professional experience\n\nMinimum years of experience: Years of experience required will correlate with the internal job level requirements for the position\n\nLocation-based hybrid policy: Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.\n\nVisa sponsorship: \u00a0We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this.\n\nFor roles performing work in California: We will consider for employment all qualified applicants, including those with arrest or conviction records or criminal histories, in a manner consistent with the requirements of applicable state and local laws, including the San Francisco Fair Chance Ordinance, the City of Los Angeles\u2019 Fair Chance Initiative for Hiring Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act.\n\nWe encourage you to apply even if you do not believe you meet every single qualification. Not all strong candidates will meet every single qualification as listed.\u00a0 Research shows that people who identify as being from underrepresented groups are more prone to experiencing imposter syndrome and doubting the strength of their candidacy, so we urge you not to exclude yourself prematurely and to submit an application if you're interested in this work. We think AI systems like the ones we're building have enormous social and ethical implications. We think this makes representation even more important, and we strive to include a range of diverse perspectives on our team.\n\nYour safety matters to us. To protect yourself from potential scams, remember that Anthropic recruiters only contact you from\u00a0@anthropic.com\u00a0email addresses. In some cases, we may partner with vetted recruiting agencies who will identify themselves as working on behalf of Anthropic. Be cautious of emails from other domains. Legitimate Anthropic recruiters will never ask for money, fees, or banking information before your first day. If you're ever unsure about a communication, don't click any links\u2014visit\u00a0 anthropic.com/careers \u00a0directly for confirmed position openings.\n\nHow we're different\n\nWe believe that the highest-impact AI research will be big science. At Anthropic we work as a single cohesive team on just a few large-scale research efforts. And we value impact \u2014 advancing our long-term goals of steerable, trustworthy AI \u2014 rather than work on smaller and more specific puzzles. We view AI research as an empirical science, which has as much in common with physics and biology as with traditional efforts in computer science. We're an extremely collaborative group, and we host frequent research discussions to ensure that we are pursuing the highest-impact work at any given time. As such, we greatly value communication skills.\n\nThe easiest way to understand our research directions is to read our recent research. This research continues many of the directions our team worked on prior to Anthropic, including: GPT-3, Circuit-Based Interpretability, Multimodal Neurons, Scaling Laws, AI & Compute, Concrete Problems in AI Safety, and Learning from Human Preferences.\n\nCome work with us!\n\nAnthropic is a public benefit corporation headquartered in San Francisco. We offer competitive compensation and benefits, optional equity donation matching, generous vacation and parental leave, flexible working hours, and a lovely office space in which to collaborate with colleagues. Guidance on Candidates' AI Usage: \u00a0Learn about\u00a0 our policy for using AI in our application process.",
+   "also_seen_in": [],
+   "board_slug": "anthropic"
+  },
+  {
+   "id": "2f776d510caa961a",
+   "source": "ashby",
+   "source_id": "efed424b-e025-400f-8ac3-73e962b85751",
+   "fingerprint": "203fd67ed8cf47a1",
+   "company": "OpenAI",
+   "company_tags": [
+    "ai"
+   ],
+   "title": "Operating Systems Engineer | Consumer Devices",
+   "location_raw": "San Francisco",
+   "locations": [
+    "San Francisco"
+   ],
+   "is_remote": false,
+   "is_us": true,
+   "posted_at": "2026-11-19T23:45:47.316000Z",
+   "posted_at_source": "publishedAt",
+   "date_trust": "exact",
+   "first_seen_at": "2026-11-21T07:20:12.600263Z",
+   "comp_min": 230000.0,
+   "comp_max": 342000.0,
+   "comp_text": "$230,000 \u2013 $342,000",
+   "url": "https://jobs.ashbyhq.com/openai/efed424b-e025-400f-8ac3-73e962b85751",
+   "apply_url": "https://jobs.ashbyhq.com/openai/efed424b-e025-400f-8ac3-73e962b85751/application",
+   "description_text": "ABOUT THE TEAM\n\nThe Consumer Devices team at OpenAI builds end-to-end hardware and software systems that bring AI into the physical world. We work at the intersection of custom silicon, embedded systems, operating systems, and cloud services to deliver reliable, production-ready devices at scale.\n\n\n\n\nABOUT THE ROLE\n\nWe are looking for an Operating Systems Engineer to build and harden the OS foundations for OpenAI products. We are especially interested in experienced, passionate, and innovative operating systems developers who thrive on building foundational platform software and solving hard problems in security, privacy, performance, power, and reliability. You will work across the OS kernel, core OS services, security and privacy primitives, performance and power, and the frameworks that connect applications and UI to the system. This role emphasizes deep debugging and systems ownership from development through production.\n\nYou will collaborate closely with embedded, firmware, hardware, application, and product engineering teams. Experience with hardware bring-up is a plus, but not required.\n\n\n\n\nWHAT YOU WILL DO\n\n - Work on end-to-end OS capabilities spanning the OS kernel, userspace services, application frameworks, UI toolkits, and application-facing APIs.\n\n - Develop, integrate, and maintain OS components, both kernel-bound and in userspace, including scheduling, memory management, filesystems, drivers, IPC/RPC mechanisms, and security-relevant subsystems.\n\n - Build and maintain core OS services and daemons (init, service management, device discovery, networking primitives, time, logging, update hooks, crash handling, and so on).\n\n - Design and implement security and privacy mechanisms:\n   \n   - Secure boot and measured boot integration points (where applicable).\n   \n   - Mandatory access control and sandboxing.\n   \n   - Secrets management, secure storage, key handling, and least-privilege service design.\n   \n   - Privacy-preserving telemetry, data minimization, and user-consent oriented system behaviors.\n\n - Establish a performance and power discipline:\n   \n   - Instrumentation, profiling, and regression detection for boot time, latency, throughput, and memory.\n   \n   - Power measurement workflows, battery and thermal aware tuning, and energy regression prevention.\n\n - Build first-class debugging and observability for the OS:\n   \n   - Tracing and profiling using tools such as ftrace, perf, eBPF, BPFtrace, LTTng, systemtap, flamegraphs.\n     \n     - Crash triage and root cause analysis across kernel and userspace, including postmortem tooling and symbolication.\n\n - Provide stable, well-documented platform interfaces for application frameworks and UI frameworks:\n   \n   - Windowing/compositing primitives (e.g., Wayland), input pipelines, graphics stack integration (e.g., DRM/KMS), and UI performance.\n   \n   - System APIs for permissions, notifications, background execution, storage, device access, and lifecycle management.\n\n - Contribute to reliability and release readiness:\n   \n   - Production hardening, incident response participation, and cross-team debugging.\n   \n   - Test strategy across unit, integration, and hardware-in-the-loop environments; improve coverage and reduce flakiness.\n     \n\n\nREQUIRED QUALIFICATIONS\n\n - Strong experience with systems programming (such as with Linux, BSD, etc), including meaningful work in the kernel (drivers, core subsystems, or platform enablement) and operating systems.\n   \n\n - Professional proficiency in C, C++ for low-level systems development.\n   \n\n - Experience building or maintaining core OS services and platform software (system services, daemons, init/service management, device management, logging/telemetry pipelines).\n   \n\n - Track record of debugging complex issues across kernel/userspace boundaries using tracing, profiling, and structured root cause analysis.\n   \n\n - Familiarity with security fundamentals in OS design: isolation boundaries, privilege separation, secure IPC, attack surface reduction, and vulnerability mitigation practices.\n   \n\n\nSTRONGLY PREFERRED\n\n - Production experience with Rust in systems contexts (kernel-adjacent tooling, userspace services, security-sensitive components, or performance-critical libraries).\n   \n\n - Experience with OS security hardening: SELinux/AppArmor policy, sandboxing, seccomp, namespaces/cgroups, secure boot chains, exploit mitigations.\n   \n\n - Experience setting up and operationalizing observability: eBPF-based tooling, perf pipelines, automated regression detection.\n   \n\n - Performance and power optimization experience, including measurement methodology (power rails, battery instrumentation, thermal constraints) and closed-loop tuning.\n   \n\n - Experience supporting application or UI frameworks at the OS boundary (Wayland/compositors, graphics pipeline performance, input latency, lifecycle/permission models).\n   \n\n\nNICE TO HAVE\n\n - Hardware bring-up exposure (bootloader/early boot debugging, device tree/ACPI, board revisions, peripheral enablement), even if not your primary background.\n   \n\n - Experience with OTA/update systems, partitioning strategies, rollback/health checks, and update security (signing, provenance).\n   \n\n - Experience contributing to upstream open source projects (Linux kernel, system components) and managing long-lived downstream patches responsibly.\n   \n\n\nWHAT SUCCESS LOOKS LIKE\n\n - The OS is secure by default, privacy-preserving, and designed for least privilege.\n   \n\n - Performance and power characteristics are measurable, repeatable, and continuously improved with low regression rates.\n   \n\n - Debugging is fast: tracing, logs, crash artifacts, and metrics make issues diagnosable in development and in the field.\n   \n\n - Application and UI teams have stable, well-documented system interfaces that enable high-quality product experiences.\n   \n\n\nWORKING STYLE\n\n - You take ownership across boundaries: kernel, services, tooling, and the interfaces that applications rely on.\n   \n\n - You are comfortable making careful tradeoffs between security, privacy, performance, power, and developer velocity.\n   \n\n - You communicate clearly with partner teams and can translate low-level findings into actionable changes.\n\n\n\nAbout OpenAI\n\nOpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity.\u00a0\n\nWe are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic. \n\nFor additional information, please see OpenAI\u2019s Affirmative Action and Equal Employment Opportunity Policy Statement https://cdn.openai.com/policies/eeo-policy-statement.pdf.\n\nBackground checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates. For unincorporated Los Angeles County workers: we reasonably believe that criminal history may have a direct, adverse and negative relationship with the following job duties, potentially resulting in the withdrawal of a conditional offer of employment: protect computer hardware entrusted to you from theft, loss or damage; return all computer hardware in your possession (including the data contained therein) upon termination of employment or end of assignment; and maintain the confidentiality of proprietary, confidential, and non-public information. In addition, job duties require access to secure and protected information technology systems and related data security obligations.\n\nTo notify OpenAI that you believe this job posting is non-compliant, please submit a report through this form https://form.asana.com/?d=57018692298241&k=5MqR40fZd7jlxVUh5J-UeA. No response will be provided to inquiries unrelated to job posting compliance.\n\nWe are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this link https://form.asana.com/?k=bQ7w9h3iexRlicUdWRiwvg&d=57018692298241.\n\nOpenAI Global Applicant Privacy Policy https://cdn.openai.com/policies/global-employee-and-contractor-privacy-policy.pdf\n\nAt OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.",
+   "also_seen_in": [],
+   "board_slug": "openai"
+  },
+  {
+   "id": "d1493413c37d3d79",
+   "source": "ashby",
+   "source_id": "f0529a1d-fb6a-4229-a590-8caff1785bb3",
+   "fingerprint": "0e6f1201532cd107",
+   "company": "OpenAI",
+   "company_tags": [
+    "ai"
+   ],
+   "title": "Operating Systems Engineer, Linux Kernel | Consumer Devices",
+   "location_raw": "San Francisco",
+   "locations": [
+    "San Francisco"
+   ],
+   "is_remote": false,
+   "is_us": true,
+   "posted_at": "2026-11-19T23:45:21.916000Z",
+   "posted_at_source": "publishedAt",
+   "date_trust": "exact",
+   "first_seen_at": "2026-11-21T07:20:12.600302Z",
+   "comp_min": 230000.0,
+   "comp_max": 385000.0,
+   "comp_text": "$230,000 \u2013 $385,000",
+   "url": "https://jobs.ashbyhq.com/openai/f0529a1d-fb6a-4229-a590-8caff1785bb3",
+   "apply_url": "https://jobs.ashbyhq.com/openai/f0529a1d-fb6a-4229-a590-8caff1785bb3/application",
+   "description_text": "ABOUT THE TEAM\n\nOpenAI Consumer Devices is building the next generation of products that bring powerful AI into people\u2019s everyday lives. Guided by OpenAI\u2019s mission to ensure AGI benefits all of humanity, our team combines world-class researchers, engineers, designers, and operators who care deeply about creating useful, intuitive, and responsible technology. You\u2019ll have the opportunity to work alongside exceptional people on ambitious, zero-to-one challenges at the intersection of hardware, software, and AI. This is a chance to help define an entirely new category of products\u2014and shape how people experience AI in the future.\n\nOur team works across custom silicon, embedded systems, operating systems, and cloud services to build reliable consumer devices and the platforms behind them. We connect kernel development with the broader software stack to deliver complete product capabilities.\n\n\n\n\nABOUT THE ROLE\n\nAs an Operating Systems Engineer focused on the Linux kernel, you will design, develop, and maintain the kernel capabilities that underpin OpenAI\u2019s consumer devices. You\u2019ll bring deep expertise in one or more Linux kernel subsystems and carry solutions through the higher-level software stack.\n\nYour ownership will extend into the userspace services, libraries, tools, and interfaces needed to deliver complete product features. You\u2019ll shape the boundaries between kernel and userspace, make design decisions across the stack, and see your work through development, integration, and production.\n\n\n\n\nIN THIS ROLE, YOU WILL:\n\n - Build kernel capabilities: Design, implement, and maintain Linux kernel subsystem changes that support device capabilities and product requirements.\n\n - Own features across the stack: Choose appropriate kernel and userspace boundaries, and build the interfaces and supporting components needed to deliver reliable features in shipped products.\n\n - Debug complex system behavior: Use tracing, profiling, instrumentation, and diagnostic tools to resolve correctness, concurrency, performance, power, and reliability issues in development and production.\n\n - Measure and validate improvements: Develop tests and representative workloads to demonstrate repeatable performance, power, and reliability gains and detect regressions across kernel and userspace.\n\n - Partner across disciplines: Work with hardware, firmware, platform, and application engineers to turn system requirements into understandable, maintainable solutions.\n\n - Contribute sustainable kernel changes: Prepare reviewable patches, incorporate feedback, and contribute fixes and improvements upstream where appropriate. Maintain product-specific changes responsibly as the kernel evolves.\n\n\n\n\nMINIMUM QUALIFICATIONS\n\n - Substantial hands-on experience designing, developing, and debugging one or more Linux kernel subsystems, such as memory management, storage, networking, high-speed peripherals, power management, scheduling, or virtualization.\n\n - Proficiency in C for kernel and low-level systems development.\n\n - Strong understanding of kernel concurrency, synchronization, memory ownership, and resource lifetimes.\n\n - Experience delivering systems capabilities across kernel and userspace, including designing interfaces and diagnosing problems that cross that boundary.\n\n - Understanding of Linux kernel development principles and practices: maintainable designs, appropriate abstractions, reviewable patches, compatibility awareness, and careful validation to prevent regressions.\n\n\n\n\nYOU MIGHT THRIVE IN THIS ROLE IF YOU:\n\n - Are proficient in Rust for systems programming, with experience developing Linux kernel code in Rust alongside C.\n\n - Participate in the Linux community through patches, code review, testing, bug reports, technical discussions, or collaboration with subsystem maintainers.\n\n - Take ownership of complete solutions and follow problems across system boundaries.\n\n - Make careful tradeoffs among functionality, security, performance, power, and maintainability, and explain your decisions with evidence.\n\n - Work constructively through technical review and communicate clearly with teammates across disciplines.\n\n\n\nAbout OpenAI\n\nOpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity.\u00a0\n\nWe are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic. \n\nFor additional information, please see OpenAI\u2019s Affirmative Action and Equal Employment Opportunity Policy Statement https://cdn.openai.com/policies/eeo-policy-statement.pdf.\n\nBackground checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates. For unincorporated Los Angeles County workers: we reasonably believe that criminal history may have a direct, adverse and negative relationship with the following job duties, potentially resulting in the withdrawal of a conditional offer of employment: protect computer hardware entrusted to you from theft, loss or damage; return all computer hardware in your possession (including the data contained therein) upon termination of employment or end of assignment; and maintain the confidentiality of proprietary, confidential, and non-public information. In addition, job duties require access to secure and protected information technology systems and related data security obligations.\n\nTo notify OpenAI that you believe this job posting is non-compliant, please submit a report through this form https://form.asana.com/?d=57018692298241&k=5MqR40fZd7jlxVUh5J-UeA. No response will be provided to inquiries unrelated to job posting compliance.\n\nWe are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this link https://form.asana.com/?k=bQ7w9h3iexRlicUdWRiwvg&d=57018692298241.\n\nOpenAI Global Applicant Privacy Policy https://cdn.openai.com/policies/global-employee-and-contractor-privacy-policy.pdf\n\nAt OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.",
+   "also_seen_in": [],
+   "board_slug": "openai"
+  },
+  {
+   "id": "3d62bcbe13d61b07",
+   "source": "ashby",
+   "source_id": "fddec35f-9dbc-4344-b1df-b8ff6e05472a",
+   "fingerprint": "4cdb5ded5946a73f",
+   "company": "Baseten",
+   "company_tags": [
+    "ai"
+   ],
+   "title": "Software Engineer - Inference Product",
+   "location_raw": "San Francisco | New York",
+   "locations": [
+    "San Francisco",
+    "New York"
+   ],
+   "is_remote": true,
+   "is_us": true,
+   "posted_at": "2026-11-19T15:54:23.481000Z",
+   "posted_at_source": "publishedAt",
+   "date_trust": "exact",
+   "first_seen_at": "2026-11-21T07:19:57.555371Z",
+   "comp_min": 200000.0,
+   "comp_max": 400000.0,
+   "comp_text": "$200,000 \u2013 $400,000",
+   "url": "https://jobs.ashbyhq.com/baseten/fddec35f-9dbc-4344-b1df-b8ff6e05472a",
+   "apply_url": "https://jobs.ashbyhq.com/baseten/fddec35f-9dbc-4344-b1df-b8ff6e05472a/application",
+   "description_text": "ABOUT BASETEN\n\nBaseten powers mission-critical inference for the world's most dynamic AI companies, like Cursor, Notion, OpenEvidence, Abridge, Clay, Gamma, and Writer. By uniting applied AI research, flexible infrastructure, and seamless developer tooling, we enable companies operating at the frontier of AI to bring cutting-edge models into production. We're growing quickly and recently raised our $1.5B Series F https://www.baseten.co/blog/announcing-our-series-f/, led by Altimeter Capital, Conviction Partners, and Spark Capital. Join us and help build the platform engineers turn to ship AI products.\n\n\n\nTHE ROLE\n\nWe're looking for product-minded backend and distributed systems engineers to build the API layer that powers Model APIs, Baseten's hosted endpoints for the latest open-source models. Every request to Model APIs passes through the systems this team owns: authentication, rate limiting, routing, metering and billing. You'll make that layer fast, reliable and easy to build on, and use it to ship new products that change how developers use models at scale. You'll work where infrastructure meets product. The systems you build decide how customers experience performance, how capacity is shared across a global GPU fleet, and how inference is packaged and sold. You'll join a small, high-impact team that partners closely with inference, and product, and you'll own your work from design through production. This role is ideal for engineers who like owning high-scale production systems, care about developer experience, and want their work to directly shape how AI infrastructure is priced, packaged and delivered.\n\n\u00a0\n\nEXAMPLE INITIATIVES\n\nYou'll get to work on these types of projects on our Inference Platform:\n\n - Introducing Baseten Grid https://www.baseten.co/blog/introducing-baseten-grid/\n\n - Introducing Baseten Hosted Tools https://www.baseten.co/blog/introducing-baseten-hosted-tools/\n\n - Frontier Gateway https://www.baseten.co/blog/introducing-baseten-frontier-gateway/\n\n\nRESPONSIBILITIES\n\n - Build and operate the API layer behind Model APIs: request handling, authentication, rate limiting and routing, with high availability and low added latency.\n\n - Own usage metering and billing infrastructure: accurate, real-time accounting for every request, and the flexibility to support new pricing and packaging models.\n\n - Build the rate-limiting and capacity systems that balance customer throughput against fleet utilization, at scale and in real time.\n\n - Ship new products at the API layer that change how developers use models, from routing across models to features that make building on Model APIs easier.\n\n - Turn platform capabilities into a strong product experience: usage visibility, self-serve controls, and clear, predictable API behavior.\n\n - Instrument the edge with deep observability and alerting, so issues are caught and fixed before customers notice.\n\n - Partner with the Model APIs, inference, and product teams to get new capabilities to customers quickly and safely.\n\n - Own projects end to end, from design through deployment, on-call and iteration on customer feedback.\n\n\u00a0\n\nREQUIREMENTS\n\n - Bachelor's, Master's, or Ph.D. in Computer Science, Engineering, or a related field, or equivalent practical experience.\n\n - 3+ years building and operating distributed systems, backend infrastructure, or large-scale APIs where reliability, latency, and scale are first-class concerns.\n\n - A proven track record of owning low-latency, reliable backend services, including rate limiting, auth, quotas, metering, and migrations.\n\n - Infrastructure instincts with a feel for performance: profiling, tracing, capacity planning, and SLO management.\n\n - Comfort debugging performance and reliability issues across multiple layers of the stack, from application behavior down to runtime and infrastructure internals.\n\n - A strong sense of developer experience. You think about how systems are used, not just how they work.\n\n - Eagerness to learn new languages, frameworks, and systems, and a real interest in inference engineering. Prior ML or LLM experience isn't required, though experience with model serving or inference systems is a plus.\n\n - Excellent written communication and collaboration skills, including writing clear design docs and working across functions.\n\n\n\nNICE TO HAVE\n\n - Deep Kubernetes experience, including operators and custom resources, plus familiarity with service meshes or API gateways.\n\n - Experience with distributed scheduling, autoscaling, or service orchestration.\n\n - A background in developer-facing infrastructure or APIs, or contributions to open-source infrastructure or ML systems.\n\n - Familiarity with observability tooling, CI/CD systems, or release automation.\n\n\n\nBENEFITS\n\n - Competitive compensation, including meaningful equity\n\n - (U.S. only) 100% coverage of medical, dental, and vision insurance for employee and dependents\n\n - Flexible PTO policy\n\n - Paid parental leave\n\n - Fertility and family-building stipend through Carrot\n\n - (U.S. only) Company-facilitated 401(k)\n\n - Exposure to a variety of ML startups, offering unparalleled learning and networking opportunities.\n\nApply now to embark on a rewarding journey in shaping the future of AI! If you are a motivated individual with a passion for machine learning and a desire to be part of a collaborative and forward-thinking team, we would love to hear from you.\n\nAt Baseten, we are committed to fostering a diverse and inclusive workplace. We provide equal employment opportunities to all employees and applicants without regard to race, color, religion, gender, sexual orientation, gender identity or expression, national origin, age, genetic information, disability, or veteran status.\n\nWe are an Equal Opportunity Employer and will consider qualified applicants with criminal histories in a manner consistent with applicable law (by example, the requirements of the San Francisco Fair Chance Ordinance, where applicable).",
+   "also_seen_in": [],
+   "board_slug": "baseten"
+  },
+  {
+   "id": "9776ba497aecf18c",
+   "source": "ashby",
+   "source_id": "28d8f916-882c-4f3a-aa57-f54b901f5e39",
+   "fingerprint": "b181fa20e0f28f63",
+   "company": "Applied Intuition",
+   "company_tags": [
+    "robotics",
+    "ai"
+   ],
+   "title": "System Integration Engineer, Build",
+   "location_raw": "Sunnyvale",
+   "locations": [
+    "Sunnyvale"
+   ],
+   "is_remote": false,
+   "is_us": true,
+   "posted_at": "2026-11-19T14:54:35.163000Z",
+   "posted_at_source": "publishedAt",
+   "date_trust": "exact",
+   "first_seen_at": "2026-11-21T07:19:56.666817Z",
+   "comp_min": 120000.0,
+   "comp_max": 160000.0,
+   "comp_text": "$120,000 \u2013 $160,000",
+   "url": "https://jobs.ashbyhq.com/applied/28d8f916-882c-4f3a-aa57-f54b901f5e39",
+   "apply_url": "https://jobs.ashbyhq.com/applied/28d8f916-882c-4f3a-aa57-f54b901f5e39/application",
+   "description_text": "Applied Intuition, Inc. is powering the future of physical AI. Founded in 2017 and now valued at $15 billion, the Silicon Valley company is creating the digital infrastructure needed to bring intelligence to every moving machine on the planet. Applied Intuition services the automotive, defense, trucking, construction, mining and agriculture industries in three core areas: tools and infrastructure, operating systems, and autonomy. Eighteen of the top 20 global automakers, as well as the United States military and its allies, trust the company\u2019s solutions to deliver physical intelligence. Applied Intuition is headquartered in Sunnyvale, California, with offices in Washington, D.C.; San Diego; Ft. Walton Beach, Florida; Ann Arbor, Michigan; London; Stuttgart; Munich; Stockholm; Bangalore; Seoul; and Tokyo. Learn more at applied.co http://applied.co.\n\nWe are an in-office company, and our expectation is that full-time employees primarily work from their Applied Intuition office 5 days a week. However, we also recognize the importance of flexibility and trust our employees to manage their schedules responsibly. This may include occasional remote work, starting the day with morning meetings from home before heading to the office, or leaving earlier when needed to accommodate family commitments. This in-office expectation does not apply to contractor positions\n\n\nABOUT THE ROLE\n\nYou will make sure every vehicle we build is built correctly with respect to the software architecture we want to deploy. You will lead and direct build technicians on hardware provisioning and software setup. This includes ensuring provisioning, flashing and configuring our hardware with the correct software to match the system architecture we intend to deploy. This role sits at the intersection of software and build, and you will own and oversee the technicians responsible for vehicle bring-up and provisioning from engineering prototype to a repeatable production process.\n\nYou will act as technical program manager (TPM) for vehicle builds on everything software and system configuration. You will help the Software Integration team shape the software architecture road readiness. You will work with the Triage team to learn what is and isn't working in the field, and see the development process through from architecture to verification and validation (V&V). On the floor, you will turn prototype work and early documentation into scalable, technician-ready workflows, so every build ships ready to run autonomy software.\n\n\nAT APPLIED INTUITION, YOU WILL\n\nOwn bring-up, provisioning and configuration\n\n - Own vehicle bring-up and provisioning end to end, and improve the process with each build. In the beginning, you will spend the majority of your time on the manufacturing floor until processes are implemented and validated.\n\n - Make sure the build team flashes and provisions every ECU, compute platform, sensor and network device with the correct software versions, firmware and configurations.\n\n - Define the configuration baseline for each build (software release, firmware, calibrations, network and sensor configs) and verify the as-built vehicle matches it before autonomy software is deployed.\n\n - Be the main point of contact for system configuration and bring-up issues on the build floor.\n\nAct as TPM for software and system configuration\n\n - Serve as TPM for vehicle builds on software and system configuration: set readiness gates, track software and config dependencies, and drive them to closure on schedule.\n\n - Keep the as-built system aligned with the target system architecture across multiple programs and vehicle variants.\n\n - Coordinate release timing with Software Integration so the right builds and configs are ready ahead of each vehicle build.\n\nShape the architecture and close the loop\n\n - Partner with Software Integration Engineering on the creation of the software and system architecture, bringing build and provisioning constraints into the design early.\n\n - Work with the Triage team to understand what is and isn't working on vehicles, trace issues back to configuration, provisioning or architecture, and feed fixes into the next build.\n\n - See the development process through from architecture and build to verification and validation (V&V).\n\nBuild the playbook and automate\n\n - Turn prototype procedures and engineering notes into clear, repeatable, technician-ready workflows and checklists.\n\n - Own and maintain the build playbook and its documentation.\n\n - Automate provisioning, flashing, configuration and validation steps to cut manual effort and errors.\n\n - Work with Software Integration on tooling and process, acting as the link between engineering and technicians.\n\n - Partner with technicians on the floor so hardware is provisioned and configured correctly to deploy and run autonomous systems.\n\n\nWE'RE LOOKING FOR SOMEONE WHO HAS\n\n - Bachelor's degree in Computer, Electrical, Mechatronics or Systems Engineering, Computer Science, or equivalent experience.\n\n - 5+ years of experience with bring-up or integration of complex systems, such as vehicles, robotics, or embedded and compute platforms.\n\n - Experience acting as TPM or technical lead for builds, releases or integration programs, coordinating schedules and dependencies across teams.\n\n - Understanding of system and software architecture for multi-ECU or distributed systems, and how configuration choices affect deployed behavior.\n\n - Experience flashing and provisioning ECUs, embedded targets or compute platforms, and managing software and configuration versions.\n\n - Python and shell scripting to automate provisioning, configuration and validation steps.\n\n - Proficiency with Linux: SSH, networking basics (IP addressing, switches, VLANs), systemd services and reading logs.\n\n - Hands-on electrical and vehicle hardware skills: reading schematics and harness drawings, using a multimeter, and debugging power, grounding and connectors on a vehicle.\n\n - Experience turning engineering procedures into clear, repeatable documentation and checklists for technicians.\n\n - Strong cross-functional communication: coordinating engineering, software integration, triage and technicians, and driving issues to closure.\n\n\nNICE TO HAVE\n\n - Experience with autonomous vehicle, ADAS or robotics platforms, including sensor (lidar, radar, camera, GNSS/IMU) and compute integration.\n\n - Familiarity with vehicle networks and tools: CAN/CAN FD, automotive Ethernet, UDS/DoIP flashing, Vector CANoe/CANalyzer.\n\n - Experience with configuration management and automation tools (Ansible, Git, CI/CD pipelines, containers).\n\n - Experience supporting triage, fleet operations or V&V testing for vehicle software.\n\n - Experience scaling a process from prototype builds to production or fleet deployment.\n\nDon\u2019t meet every single requirement? If you\u2019re excited about this role but your past experience doesn\u2019t align perfectly with every qualification in the job description, we encourage you to apply anyway. You may be just the right candidate for this or other roles.\n\nApplied Intuition is an equal opportunity employer and federal contractor or subcontractor. Consequently, the parties agree that, as applicable, they will abide by the requirements of 41 CFR 60-1.4(a), 41 CFR 60-300.5(a) and 41 CFR 60-741.5(a) and that these laws are incorporated herein by reference. These regulations prohibit discrimination against qualified individuals based on their status as protected veterans or individuals with disabilities, and prohibit discrimination against all individuals based on their race, color, religion, sex, sexual orientation, gender identity or national origin. These regulations require that covered prime contractors and subcontractors take affirmative action to employ and advance in employment individuals without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, protected veteran status or disability. The parties also agree that, as applicable, they will abide by the requirements of Executive Order 13496 (29 CFR Part 471, Appendix A to Subpart A), relating to the notice of employee rights under federal labor laws.\n\nFOR US-BASED ROLES: Applied Intuition is committed to providing an accessible and inclusive application and interview experience to applicants who are disabled veterans and other applicants with disabilities or medical conditions. Reasonable accommodations are available, requesting an accommodation will not affect your candidacy in any way, and you are not required to disclose the nature of your disability or medical condition in order to make a request. If you require an accommodation please contact careers@applied.co. We will work with you!",
+   "also_seen_in": [],
+   "board_slug": "applied"
+  },
+  {
+   "id": "050bf1575003d13a",
+   "source": "ashby",
+   "source_id": "1ff4c3fe-e7a2-47fe-b7c1-7ab42bc16bfb",
+   "fingerprint": "81c95541e7536427",
+   "company": "Applied Intuition",
+   "company_tags": [
+    "robotics",
+    "ai"
+   ],
+   "title": "Hardware Integration Engineer, Build",
+   "location_raw": "Sunnyvale",
+   "locations": [
+    "Sunnyvale"
+   ],
+   "is_remote": false,
+   "is_us": true,
+   "posted_at": "2026-11-19T14:53:35.605000Z",
+   "posted_at_source": "publishedAt",
+   "date_trust": "exact",
+   "first_seen_at": "2026-11-21T07:19:56.666752Z",
+   "comp_min": 120000.0,
+   "comp_max": 160000.0,
+   "comp_text": "$120,000 \u2013 $160,000",
+   "url": "https://jobs.ashbyhq.com/applied/1ff4c3fe-e7a2-47fe-b7c1-7ab42bc16bfb",
+   "apply_url": "https://jobs.ashbyhq.com/applied/1ff4c3fe-e7a2-47fe-b7c1-7ab42bc16bfb/application",
+   "description_text": "Applied Intuition, Inc. is powering the future of physical AI. Founded in 2017 and now valued at $15 billion, the Silicon Valley company is creating the digital infrastructure needed to bring intelligence to every moving machine on the planet. Applied Intuition services the automotive, defense, trucking, construction, mining and agriculture industries in three core areas: tools and infrastructure, operating systems, and autonomy. Eighteen of the top 20 global automakers, as well as the United States military and its allies, trust the company\u2019s solutions to deliver physical intelligence. Applied Intuition is headquartered in Sunnyvale, California, with offices in Washington, D.C.; San Diego; Ft. Walton Beach, Florida; Ann Arbor, Michigan; London; Stuttgart; Munich; Stockholm; Bangalore; Seoul; and Tokyo. Learn more at applied.co http://applied.co.\n\nWe are an in-office company, and our expectation is that full-time employees primarily work from their Applied Intuition office 5 days a week. However, we also recognize the importance of flexibility and trust our employees to manage their schedules responsibly. This may include occasional remote work, starting the day with morning meetings from home before heading to the office, or leaving earlier when needed to accommodate family commitments. This in-office expectation does not apply to contractor positions\n\n\nABOUT THE ROLE\n\nYou will own the manufacturing BOM and see that every vehicle and hardware build starts on time with the right parts, the right documentation and a team ready to build it correctly. This role sits at the intersection of hardware engineering, procurement and manufacturing.\n\nYou will work with mechanical, electrical and systems engineers to make the manufacturing BOM complete and accurate, review CAD and wiring harness designs and give actionable feedback before release. Acting as technical program manager for BOM procurement, you will set the procurement and manufacturing gates across multiple programs, direct procurement teams to hit them, and lead the technician team that builds the hardware. Your goal is faster, more efficient and higher-quality builds, from prototype through production.\n\n\nAT APPLIED INTUITION, YOU WILL\n\nOwn the manufacturing BOM and build readiness\n\n - Own the manufacturing BOM for each vehicle and hardware program; make sure it is complete, accurate and released in PLM ahead of every build.\n\n - Know each build down to the detail: the exact count of harnesses and mechanical parts, and what each one does on each vehicle.\n\n - Create harness schematics and drawings, and review mechanical CAD and electrical designs, giving engineers clear, actionable feedback before release.\n\n - Use first-principles thinking to resolve fit, function and integration issues before they reach the build floor.\n\n - Drive DFM/DFA and design-for-serviceability (DFS) reviews with Mechanical, Electrical and Systems Engineering.\n\nSet procurement and manufacturing gates\n\n - Serve as technical program manager for BOM procurement across multiple programs.\n\n - Define and run procurement and manufacturing gates (Proto, EVT, DVT, PVT), including design-freeze, BOM-release, clear-to-build (CTB) and build-readiness criteria.\n\n - Forecast procurement from manufacturing schedules and manage build schedules and CTB tracking across contract manufacturers (CMs), joint-development partners (JDMs) and internal teams.\n\n - Lead procurement and sourcing teams to deliver parts on time: set priorities, track open POs and shortages, and escalate risks early.\n\n - Manage BOM risk: identify single-source components, long-lead industrial parts and availability risks early in design.\n\n - Partner with Strategic Sourcing to track COGS, manage tooling NRE budgets and execute cost-reduction roadmaps.\n\n - Balance the speed of consumer-tech development with the safety, compliance and field-durability demands of industrial and heavy-vehicle deployments.\n\nLead the technician team and build quality\n\n - Lead a team of engineering technicians who build vehicles, harnesses, HIL rigs and test benches; assign work, run standups and develop the team's skills.\n\n - Make sure hardware is built correctly to drawings, work instructions and workmanship standards; review and sign off builds before hand-off.\n\n - Lead factory line bring-ups, build-yield tracking and line-stop escalations, domestically and internationally.\n\n - Enforce quality standards and direct root-cause analysis for build and early field-test failures.\n\n - Manage Engineering Change Orders (ECOs) and running changes to minimize scrap, rework and field disruption.\n\n\nWE'RE LOOKING FOR SOMEONE WHO HAS\n\n - Bachelor's degree in Mechanical, Electrical, Mechatronics or Industrial Engineering.\n\n - 10+ years in hardware operations, manufacturing engineering or technical program management.\n\n - A track record of delivering products in consumer electronics or a complex physical industry (automotive/autonomous vehicles, heavy trucking, defense, construction, mining or agricultural robotics/equipment).\n\n - Hands-on ability to create wiring harness schematics and drawings and to review mechanical CAD (e.g. SolidWorks, CATIA, NX) and electrical designs (e.g. Zuken E3, Capital, AutoCAD Electrical).\n\n - Proven ownership of manufacturing BOMs and of procurement and build gates across multiple programs.\n\n - Experience leading technicians or Build teams and holding them to workmanship and quality standards.\n\n - Direct experience with EVT/DVT/PVT validation, high-reliability electronics assembly (PCBA) and system-level integration of heavy mechanical or electromechanical assemblies.\n\n - Hands-on experience managing Tier-1 industrial suppliers and global contract manufacturers.\n\n - Proficiency in PLM (Agile, Arena, Windchill), ERP (SAP, NetSuite) and project tracking tools (Jira, MS Project).\n\n\nNICE TO HAVE\n\n - Startup experience taking products from blank sheet through in-house and/or contract manufacturing.\n\n - Deep knowledge of environmental standards for automotive and rugged applications (MIL-STD-810, IP ratings, thermal shock, high vibration).\n\n - IPC/WHMA-A-620 certification or hands-on harness build experience.\n\n - Experience with autonomous vehicle sensor, compute and power integration.\n\nDon\u2019t meet every single requirement? If you\u2019re excited about this role but your past experience doesn\u2019t align perfectly with every qualification in the job description, we encourage you to apply anyway. You may be just the right candidate for this or other roles.\n\nApplied Intuition is an equal opportunity employer and federal contractor or subcontractor. Consequently, the parties agree that, as applicable, they will abide by the requirements of 41 CFR 60-1.4(a), 41 CFR 60-300.5(a) and 41 CFR 60-741.5(a) and that these laws are incorporated herein by reference. These regulations prohibit discrimination against qualified individuals based on their status as protected veterans or individuals with disabilities, and prohibit discrimination against all individuals based on their race, color, religion, sex, sexual orientation, gender identity or national origin. These regulations require that covered prime contractors and subcontractors take affirmative action to employ and advance in employment individuals without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, protected veteran status or disability. The parties also agree that, as applicable, they will abide by the requirements of Executive Order 13496 (29 CFR Part 471, Appendix A to Subpart A), relating to the notice of employee rights under federal labor laws.\n\nFOR US-BASED ROLES: Applied Intuition is committed to providing an accessible and inclusive application and interview experience to applicants who are disabled veterans and other applicants with disabilities or medical conditions. Reasonable accommodations are available, requesting an accommodation will not affect your candidacy in any way, and you are not required to disclose the nature of your disability or medical condition in order to make a request. If you require an accommodation please contact careers@applied.co. We will work with you!",
+   "also_seen_in": [],
+   "board_slug": "applied"
+  },
+  {
+   "id": "5bcc30f845ea518d",
+   "source": "lever",
+   "source_id": "7e395094-feb1-49c1-bc74-009a2074d686",
+   "fingerprint": "af731e0ced1618d9",
+   "company": "Zoox",
+   "company_tags": [
+    "robotics",
+    "ai"
+   ],
+   "title": "Calibration, Localization and Mapping System Safety Engineer",
+   "location_raw": "Foster City, CA",
+   "locations": [
+    "Foster City, CA"
+   ],
+   "is_remote": false,
+   "is_us": true,
+   "posted_at": "2026-11-18T18:29:09.816000Z",
+   "posted_at_source": "createdAt",
+   "date_trust": "exact",
+   "first_seen_at": "2026-11-21T07:20:32.043151Z",
+   "comp_min": 170000.0,
+   "comp_max": 267000.0,
+   "comp_text": "$170,000 \u2013 $267,000",
+   "url": "https://jobs.lever.co/zoox/7e395094-feb1-49c1-bc74-009a2074d686",
+   "apply_url": "https://jobs.lever.co/zoox/7e395094-feb1-49c1-bc74-009a2074d686/apply",
+   "description_text": "Zoox is on an ambitious journey to develop a full-stack autonomous mobility solution for cities and deploy such a robotaxi solution safely and reliably. The System Design and Mission Assurance (SDMA) team plays a foundational role in the company's success, responsible for constructing the safety case and fail-operational design for our autonomous driving robots before public road deployment. We are seeking a System Safety Engineer to perform safety analyses of complex hardware and software systems, specifically calibration, localization and mapping Systems. You will work across hardware and software domains to develop comprehensive system safety requirements and metrics that ensure safe, fail operational and reliable calibration, localization and mapping capabilities for our autonomous vehicle platform. This work is critical for scaling autonomous driving in a safe and reliable way. We are looking for engineers who are ambitious and excited about helping Zoox deliver on its goals to deliver autonomous mobility.\n\nAbout Zoox\nZoox is developing the first ground-up, fully autonomous vehicle fleet and the supporting ecosystem required to bring this technology to market. Sitting at the intersection of robotics, machine learning, and design, Zoox aims to provide the next generation of mobility-as-a-service in urban environments. We\u2019re looking for top talent that shares our passion and wants to be part of a fast-moving and highly execution-oriented team.\n\nFollow us on LinkedIn\n\nAccommodations\nIf you need an accommodation to participate in the application or interview process please reach out to accommodations@zoox.com or your assigned recruiter.\n\nA Final Note:\nYou do not need to match every listed expectation to apply for this position. Here at Zoox, we know that diverse perspectives foster the innovation we need to be successful, and we are committed to building a team that encompasses a variety of backgrounds, experiences, and skills.",
+   "also_seen_in": [],
+   "board_slug": "zoox"
+  },
+  {
+   "id": "78fa8d2614ed3829",
+   "source": "ashby",
+   "source_id": "a9a5a979-06a5-49af-95f3-7c537e3105c0",
+   "fingerprint": "25f6e9bd49d90ddf",
+   "company": "OpenAI",
+   "company_tags": [
+    "ai"
+   ],
+   "title": "Software Engineer, Agent Identity",
+   "location_raw": "San Francisco | Mountain View",
+   "locations": [
+    "San Francisco",
+    "Mountain View"
+   ],
+   "is_remote": true,
+   "is_us": true,
+   "posted_at": "2026-11-18T18:27:36.342000Z",
+   "posted_at_source": "publishedAt",
+   "date_trust": "exact",
+   "first_seen_at": "2026-11-21T07:20:12.610308Z",
+   "comp_min": 350000.0,
+   "comp_max": 405000.0,
+   "comp_text": "$350,000 \u2013 $405,000",
+   "url": "https://jobs.ashbyhq.com/openai/a9a5a979-06a5-49af-95f3-7c537e3105c0",
+   "apply_url": "https://jobs.ashbyhq.com/openai/a9a5a979-06a5-49af-95f3-7c537e3105c0/application",
+   "description_text": "About the Team\n\nThe Agent Identity team builds the foundational identity infrastructure that enables AI agents to securely act on behalf of users and organizations. We develop the systems that allow agents to establish their identity, demonstrate whose authority they are operating under, and securely access resources across applications and environments.\n\nOur team owns agent identity and delegation, authentication and authorization, credential lifecycle management, revocation, and integrations with external platforms. We also build Sign in with ChatGPT, enabling OpenAI to serve as an identity provider across a growing ecosystem of applications.\n\nAs AI agents become increasingly autonomous, our work is foundational to how users, organizations, and developers establish trust in agentic systems.\n\nAbout the Role\n\nWe are looking for experienced software engineers to design and build the identity infrastructure powering the next generation of AI agents across OpenAI\u2019s products, including ChatGPT and Codex.\n\nYou will tackle complex, largely unsolved engineering challenges at the intersection of identity, security, distributed systems, and agent infrastructure. You\u2019ll help define how agents authenticate across environments, how users securely delegate authority to agents, and how agents interact with external applications and services.\n\nThis is an opportunity to shape foundational technical primitives at OpenAI while helping influence how the broader industry approaches identity in an increasingly agent-driven world.\n\nIn this role, you will:\n\n - Design and build foundational agent identity primitives, including agent authentication, delegated authorization, and credential lifecycle management.\n\n - Develop secure mechanisms that enable agents to act on behalf of users and organizations across internal and external systems.\n\n - Architect authentication and authorization flows for connectors, third-party applications, and cloud-based agent execution environments.\n\n - Build and evolve Sign in with ChatGPT, enabling secure identity federation and interoperability across the broader application ecosystem.\n\n - Design highly scalable, reliable, and secure distributed systems that support credential issuance, rotation, revocation, and access enforcement.\n\n - Partner closely with engineering, product, security, and external platform teams to solve emerging identity challenges and help shape industry standards.\n\n - Drive technical direction and own complex initiatives from initial architecture through production deployment.\n\nYou might thrive in this role if you:\n\n - Have experience designing, building, and operating large-scale distributed systems or business-critical backend infrastructure.\n\n - Have deep technical experience in identity and access management, workload identity, identity providers, authentication, authorization, or credential lifecycle management.\n\n - Alternatively, have experience building cloud-based AI agents, agent execution environments, browser-based automation, or connector infrastructure, with firsthand exposure to identity and authentication challenges.\n\n - Have familiarity with identity and authorization protocols such as OAuth 2.0, OpenID Connect, or related emerging standards.\n\n - Bring a security-first mindset and proactively consider trust boundaries, failure modes, and potential abuse when designing systems.\n\n - Thrive in ambiguous problem spaces where established technical patterns may not yet exist, and enjoy defining solutions from first principles.\n\n - Have a track record of driving complex technical initiatives, influencing architectural decisions, and collaborating effectively across engineering teams.\n\n - Are excited about defining how identity, trust, and delegated authority will work in a world where AI agents increasingly act on our behalf.\n\n\n\nAbout OpenAI\n\nOpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity.\u00a0\n\nWe are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic. \n\nFor additional information, please see OpenAI\u2019s Affirmative Action and Equal Employment Opportunity Policy Statement https://cdn.openai.com/policies/eeo-policy-statement.pdf.\n\nBackground checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates. For unincorporated Los Angeles County workers: we reasonably believe that criminal history may have a direct, adverse and negative relationship with the following job duties, potentially resulting in the withdrawal of a conditional offer of employment: protect computer hardware entrusted to you from theft, loss or damage; return all computer hardware in your possession (including the data contained therein) upon termination of employment or end of assignment; and maintain the confidentiality of proprietary, confidential, and non-public information. In addition, job duties require access to secure and protected information technology systems and related data security obligations.\n\nTo notify OpenAI that you believe this job posting is non-compliant, please submit a report through this form https://form.asana.com/?d=57018692298241&k=5MqR40fZd7jlxVUh5J-UeA. No response will be provided to inquiries unrelated to job posting compliance.\n\nWe are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this link https://form.asana.com/?k=bQ7w9h3iexRlicUdWRiwvg&d=57018692298241.\n\nOpenAI Global Applicant Privacy Policy https://cdn.openai.com/policies/global-employee-and-contractor-privacy-policy.pdf\n\nAt OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.",
+   "also_seen_in": [],
+   "board_slug": "openai"
+  },
+  {
+   "id": "a2d283f0a8fed2d2",
+   "source": "greenhouse",
+   "source_id": "8208457003",
+   "fingerprint": "ad663cbfdf9e1ddf",
+   "company": "Neuralink",
+   "company_tags": [
+    "health_tech",
+    "robotics"
+   ],
+   "title": "Equipment Engineer",
+   "location_raw": "Fremont, California, United States",
+   "locations": [
+    "Fremont, California, United States"
+   ],
+   "is_remote": false,
+   "is_us": true,
+   "posted_at": "2026-11-18T12:49:17-05:00",
+   "posted_at_source": "first_published",
+   "date_trust": "exact",
+   "first_seen_at": "2026-11-21T07:20:10.537798Z",
+   "comp_min": 77000.0,
+   "comp_max": 129000.0,
+   "comp_text": "$77,000 \u2013 $129,000",
+   "url": "https://boards.greenhouse.io/neuralink/jobs/8208457003?gh_jid=8208457003",
+   "apply_url": "https://boards.greenhouse.io/neuralink/jobs/8208457003?gh_jid=8208457003#app",
+   "description_text": "About Neuralink:\n\nWe are creating devices that enable a bi-directional interface with the brain. These devices allow us to restore movement to the paralyzed, restore sight to the blind, and revolutionize how humans interact with their digital world.\n\nTeam Description:\n\nOperating out of our Fremont cleanroom facility, the Microfabrication group fabricates thin-film polymer electrode arrays (termed \"threads\") integral to Neuralink implants. Our team executes the complete internal process flow, spanning photolithography, thin-film deposition, etching, polyimide processing, electroplating, metrology, and final release. Collaborating closely with process engineering, quality, and implant assembly teams, we support the ramp from initial development runs to clinical and eventually commercial manufacturing scale. The equipment engineering group directly maintains total tool availability, capability, and qualification across the cleanroom to ensure continuous high-yield array output and rapid iteration.\n\nJob Description and Responsibilities:\n\n\u2022 Maintain continuous operational readiness and uptime for microfabrication equipment, including photolithography steppers, PVD systems, PECVD, plasma etchers, track coaters, electroplating units, and metrology tools.\n\n\u2022 Perform root-cause diagnostics and repairs across electrical, mechanical, vacuum, pneumatic, RF, and control systems, implementing corrective actions to prevent recurrent failures.\n\n\u2022 Establish and execute preventive maintenance protocols, covering chamber cleans, component replacements, seasoning routines, and post-maintenance hardware requalifications.\n\n\u2022 Lead installation, facility integration, qualification (IQ/OQ/PQ), and formal release of new processing equipment, as well as deinstallations or equipment relocations.\n\n\u2022 Monitor key operational metrics such as MTBF, MTTR, tool availability, and SPC data to drive preventive maintenance strategies and inventory planning.\n\n\u2022 Oversee critical spare parts inventory, consumables, vendor service agreements, and technical interface with original equipment manufacturers.\n\n\u2022 Partner with process engineering to resolve yield excursions, optimize tool matching, and execute hardware upgrades to support process development.\n\n\u2022 Generate and maintain SOPs, PM specifications, and equipment logs in compliance with medical device quality standards and change control requirements.\n\n\u2022 Instruct cleanroom technicians and operating staff on proper tool safety protocols, operation, and initial fault diagnosis.\n\n\u2022 Collaborate with facilities management to support sub-fab infrastructure, including high-purity process gases, house vacuum, DI water, and exhaust systems.\n\nRequired Qualifications:\n\n\u2022 Bachelor\u2019s degree in mechanical engineering, electrical engineering, materials science, chemical engineering, physics, or a related field, OR equivalent practical experience.\n\n\u2022 3+ years of direct experience in cleanroom equipment maintenance or engineering for semiconductor, MEMS, or thin-film fabrication tools.\n\n\u2022 Demonstrated expertise troubleshooting vacuum subsystems, RF/plasma generators, automated robotics, and electrical controls via wiring schematics, multimeters, and safety interlocks.\n\n\u2022 Proven record of executing root-cause failure analysis and implementing permanent corrective actions to minimize tool downtime.\n\n\u2022 Experience drafting, executing, and standardizing preventive maintenance procedures alongside hardware qualification plans.\n\n\u2022 In-depth familiarity with cleanroom safety protocols, Lockout/Tagout (LOTO), high-voltage safety, and hazardous chemical or toxic gas handling.\n\n\u2022 Strong technical ownership, sense of urgency, and ability to thrive in a rapid-iteration production environment with shifting priorities.\n\nPreferred Qualifications:\n\n\u2022 Hands-on experience with specialized microfabrication hardware, including photolithography aligners/steppers (ASML, Canon, Nikon), PVD/e-beam thin-film evaporators, PECVD/ALD systems, ICP/RIE plasma etchers, polyimide coaters/ovens, electroplating equipment, or KLA/SEM inspection tools.\n\n\u2022 Background operating within regulated medical device manufacturing environments (ISO 13485 / FDA 21 CFR Part 820), spanning equipment validation, calibration protocols, and formal change control.\n\n\u2022 Proven record of participating in cleanroom ramp-up efforts or transitioning process technologies from early R&D into high-volume production.\n\n\u2022 Proficiency with scripting languages and data analytics (Python, SQL) for equipment performance monitoring, tool sensor analysis, and automated PM scheduling.\n\n\u2022 Direct experience working with computer-integrated manufacturing frameworks, including MES platforms, CMMS software, and statistical process control (SPC).\n\n\u2022 Familiarity with PLC programming, SEMI SECS/GEM communication protocols, and automated tool control software architectures.\n\n\u2022 Demonstrated background processing thin-film flexible polymer substrates or MEMS-based neural interfaces.\n\n\u2022 Track record of managing vendor service contracts, leading major equipment retrofits, and refurbishing legacy fab infrastructure.\n\nAdditional Requirements and Competencies:\n\n\u2022 Must be physically present at our Fremont cleanroom, adhering to cleanroom gowning protocols for extended durations.\n\n\u2022 Capability to lift approximately 50 pounds, with physical agility to maneuver, stand, or bend within confined equipment enclosures.\n\n\u2022 Availability for flexible shift coverage, including off-hours, weekends, and on-call rotation to address unscheduled tool downtime or scheduled maintenance.\n\n\u2022 Willingness to travel (<10%) for supplier training sessions and factory acceptance testing (FAT).\n\nExpected Compensation:\n\nThe anticipated base salary for this position is expected to be within the following range. Your actual base pay will be determined by your job-related skills, experience, and relevant education or training. We also believe in aligning our employees\u2019 success with the company's long-term growth. As such, in addition to base salary, Neuralink offers equity compensation (in the form of Restricted Stock Units (RSU)) for all full-time employees.\n\nBase Salary Range:\n$77,000 \u2014 $129,000 USD\n\nWhat We Offer:\n\nFull-time employees are eligible for the following benefits listed below.\n\n\u2022 An opportunity to change the world and work with some of the smartest and most talented experts from different fields\n\n\u2022 Growth potential; we rapidly advance team members who have an outsized impact\n\n\u2022 Excellent medical, dental, and vision insurance through a PPO plan\n\n\u2022 Paid holidays\n\n\u2022 Commuter benefits\n\n\u2022 Meals provided\n\n\u2022 Equity (RSUs) *Temporary Employees & Interns excluded\n\n\u2022 401(k) plan *Interns initially excluded until they work 1,000 hours\n\n\u2022 Parental leave *Temporary Employees & Interns excluded\n\n\u2022 Flexible time off *Temporary Employees & Interns excluded",
+   "also_seen_in": [],
+   "board_slug": "neuralink"
+  },
+  {
+   "id": "961134eeb4c6b437",
+   "source": "greenhouse",
+   "source_id": "5206870008",
+   "fingerprint": "28a0e92a5eb4e730",
+   "company": "Anthropic",
+   "company_tags": [
+    "ai"
+   ],
+   "title": "Developer Relations, Platform",
+   "location_raw": "San Francisco, CA | New York City, NY",
+   "locations": [
+    "San Francisco, CA",
+    "New York City, NY"
+   ],
+   "is_remote": false,
+   "is_us": true,
+   "posted_at": "2026-11-17T18:10:36-05:00",
+   "posted_at_source": "first_published",
+   "date_trust": "exact",
+   "first_seen_at": "2026-11-21T07:19:56.049130Z",
+   "comp_min": 365000.0,
+   "comp_max": 435000.0,
+   "comp_text": "$365,000 \u2013 $435,000",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5206870008",
+   "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5206870008#app",
+   "description_text": "About Anthropic\n\nAnthropic\u2019s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.\n\nAbout the role\n\nAs a member of Platform Developer Relations at Anthropic, you'll shape how developers discover, onboard, build, and scale applications and agents on the Claude Platform. You'll build with our APIs, teach developers how to get the most out of them, and bring what you learn back to the teams building our products.\n\nThis role sits within our platform engineering organization. You'll work across content, community, and product influence, and partner closely with product managers, engineers, communications, and marketing. Your audience ranges from independent developers working on side projects to platform teams at large enterprises.\n\nThe relationships you build between developers and our internal teams will help us advance our mission of creating reliable, interpretable AI that follows human intent.\n\nKey responsibilities\n\n\u2022 Create high-quality technical content, including demos, sample apps, tutorials, videos, and integration guides, that shows developers how to build effectively on the Claude Platform\n\n\u2022 Tailor content to individual developers and enterprise builders, choosing formats and channels that work for each\n\n\u2022 Contribute directly to the developer experience of the Claude Platform, including our docs, code samples, cookbooks, and open source skills like the Claude API skill\n\n\u2022 Make our docs, SDKs, and samples work well for both developers and the coding agents they build with, and keep them accurate as our APIs change\n\n\u2022 Partner with product and engineering on launches from early feedback through release day, with docs, samples, and migration guidance ready when we ship\n\n\u2022 Translate developer feedback into clear recommendations, and get involved early enough to influence API and product decisions\n\n\u2022 Find pain points in our APIs, SDKs, docs, and agent tooling, and work with engineering to get them fixed, including shipping directly yourself when it makes sense\n\n\u2022 Be a voice developers trust, and engage directly and thoughtfully with their questions and criticism\n\n\u2022 Build and grow developer communities online and in person through events, workshops, and the places developers already gather\n\n\u2022 Partner with communications, marketing, and GTM teams on launches, campaigns, and events, and advocate for messaging that is useful and credible to developers\n\n\u2022 Collaborate with research to translate new AI capabilities into accessible educational resources\n\n\u2022 Prioritize your work based on data, developer feedback, and business needs, and measure its impact\n\nMinimum qualifications\n\n\u2022 You have significant experience in developer relations, developer experience, or developer-facing product or engineering roles, with a track record of measurably improving how developers adopt or use a platform\n\n\u2022 You have hands-on technical abilities: you've recently built with LLM APIs, can write and explain your own demos, and know what makes a code sample reliable and easy to adapt\n\n\u2022 You have informed opinions about AI platforms and developer tooling, including what works well and what needs to improve\n\n\u2022 You've created technical content that developers use, and you can explain complex ideas to audiences ranging from individual developers to enterprise technical leaders\n\n\u2022 You've used developer feedback to influence product or engineering decisions, including ones that were difficult to advocate for\n\n\u2022 You collaborate well across engineering, product, communications, and marketing, can disagree constructively, and take ownership of communicating a decision once it's made\n\n\u2022 You're passionate about AI's potential and committed to developing it responsibly, with a genuine interest in AI safety\n\nPreferred qualifications\n\n\u2022 Experience building agents, including work with tool use, MCP, evals, or managed agent runtimes\n\n\u2022 Experience growing a developer community and building trust with skeptical audiences\n\n\u2022 Experience supporting both individual developers and enterprise platform teams\n\n\u2022 Experience using Claude or other AI tools in your own developer relations or engineering work\n\n\u2022 A scrappy, autonomous working style as a low-ego, kind, and direct collaborator with a bias toward shipping\n\n\u2022 Public speaking experience at industry conferences and events\n\nThe annual compensation range for this role is listed below.\n\nFor sales roles, the range provided is the role\u2019s On Target Earnings (\"OTE\") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role.\n\nAnnual Salary:\n$365,000 \u2014 $435,000 USD\n\nLogistics\n\nMinimum education: Bachelor\u2019s degree or an equivalent combination of education, training, and/or experience\n\nRequired field of study:\u00a0 A field relevant to the role as demonstrated through coursework, training, or professional experience\n\nMinimum years of experience: Years of experience required will correlate with the internal job level requirements for the position\n\nLocation-based hybrid policy: Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.\n\nVisa sponsorship: \u00a0We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this.\n\nFor roles performing work in California: We will consider for employment all qualified applicants, including those with arrest or conviction records or criminal histories, in a manner consistent with the requirements of applicable state and local laws, including the San Francisco Fair Chance Ordinance, the City of Los Angeles\u2019 Fair Chance Initiative for Hiring Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act.\n\nWe encourage you to apply even if you do not believe you meet every single qualification. Not all strong candidates will meet every single qualification as listed.\u00a0 Research shows that people who identify as being from underrepresented groups are more prone to experiencing imposter syndrome and doubting the strength of their candidacy, so we urge you not to exclude yourself prematurely and to submit an application if you're interested in this work. We think AI systems like the ones we're building have enormous social and ethical implications. We think this makes representation even more important, and we strive to include a range of diverse perspectives on our team.\n\nYour safety matters to us. To protect yourself from potential scams, remember that Anthropic recruiters only contact you from\u00a0@anthropic.com\u00a0email addresses. In some cases, we may partner with vetted recruiting agencies who will identify themselves as working on behalf of Anthropic. Be cautious of emails from other domains. Legitimate Anthropic recruiters will never ask for money, fees, or banking information before your first day. If you're ever unsure about a communication, don't click any links\u2014visit\u00a0 anthropic.com/careers \u00a0directly for confirmed position openings.\n\nHow we're different\n\nWe believe that the highest-impact AI research will be big science. At Anthropic we work as a single cohesive team on just a few large-scale research efforts. And we value impact \u2014 advancing our long-term goals of steerable, trustworthy AI \u2014 rather than work on smaller and more specific puzzles. We view AI research as an empirical science, which has as much in common with physics and biology as with traditional efforts in computer science. We're an extremely collaborative group, and we host frequent research discussions to ensure that we are pursuing the highest-impact work at any given time. As such, we greatly value communication skills.\n\nThe easiest way to understand our research directions is to read our recent research. This research continues many of the directions our team worked on prior to Anthropic, including: GPT-3, Circuit-Based Interpretability, Multimodal Neurons, Scaling Laws, AI & Compute, Concrete Problems in AI Safety, and Learning from Human Preferences.\n\nCome work with us!\n\nAnthropic is a public benefit corporation headquartered in San Francisco. We offer competitive compensation and benefits, optional equity donation matching, generous vacation and parental leave, flexible working hours, and a lovely office space in which to collaborate with colleagues. Guidance on Candidates' AI Usage: \u00a0Learn about\u00a0 our policy for using AI in our application process.",
+   "also_seen_in": [],
+   "board_slug": "anthropic"
+  },
+  {
+   "id": "b946f071eb65cf6f",
+   "source": "ashby",
+   "source_id": "7447dd43-9bf5-445f-bb8c-ba57756c8d04",
+   "fingerprint": "d1cae73e2a4b392a",
+   "company": "OpenAI",
+   "company_tags": [
+    "ai"
+   ],
+   "title": "Full Stack Software Engineer, Dots for Companies",
+   "location_raw": "San Francisco",
+   "locations": [
+    "San Francisco"
+   ],
+   "is_remote": true,
+   "is_us": true,
+   "posted_at": "2026-11-17T21:50:05.840000Z",
+   "posted_at_source": "publishedAt",
+   "date_trust": "exact",
+   "first_seen_at": "2026-11-21T07:20:12.612660Z",
+   "comp_min": 347000.0,
+   "comp_max": 385000.0,
+   "comp_text": "$347,000 \u2013 $385,000",
+   "url": "https://jobs.ashbyhq.com/openai/7447dd43-9bf5-445f-bb8c-ba57756c8d04",
+   "apply_url": "https://jobs.ashbyhq.com/openai/7447dd43-9bf5-445f-bb8c-ba57756c8d04/application",
+   "description_text": "About the Team\n\nDots for Companies helps organizations put AI to work. Our scope includes increasing adoption and retention in Business and Enterprise plans, exploring shared AI teammates with their own responsibilities, and building the tools people need to manage their work. We build on the broader Dots platform while developing experiences specific to companies.\n\nAbout the Role\n\nWe are looking for Senior and Staff Full Stack Software Engineers to build Dots product experiences from the interface through the services that power them. You will help define how people delegate tasks to enterprise agents, follow their progress, and collaborate with them over time. This role combines hands-on product development with the systems work needed to make persistent, asynchronous agent experiences reliable.\n\nIn this role, you will:\n\n - Build full stack experiences that help teams discover, adopt, and continue using Dots at work.\n\n - Develop workflows for shared AI teammates, including how people assign responsibilities, inspect work, and give feedback.\n\n - Build management and observability experiences that help users understand what Dots are doing and how well they are performing.\n\n - Partner on enterprise identity, permissions, and connector experiences so users understand what a Dot can access and which identity it acts under.\n\n - Turn open questions into focused experiments, ship useful increments, and use feedback and product data to guide iteration.\n\n - Own application architecture and production quality across the features you ship.\n\n - Work independently across team boundaries to resolve dependencies and keep projects moving.\n\nYou might thrive in this role if you have:\n\n - Experience shipping user facing software across frontend and application backend systems, with clear ownership of the resulting user experience.\n\n - Strong product judgment: you can explain the user problem, the tradeoffs you made, and what changed after launch.\n\n - Systems thinking that connects interface behavior, APIs, data models, integrations, and operational needs.\n\n - The ability to make progress when requirements are incomplete, seek the right input, and adjust as you learn.\n\n - Interest in AI tools that help people do work, with a willingness to experiment with unfamiliar product patterns.\n\n - A collaborative approach and clear communication about decisions, dependencies, and results.\n\n\n\nAbout OpenAI\n\nOpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity.\u00a0\n\nWe are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic. \n\nFor additional information, please see OpenAI\u2019s Affirmative Action and Equal Employment Opportunity Policy Statement https://cdn.openai.com/policies/eeo-policy-statement.pdf.\n\nBackground checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates. For unincorporated Los Angeles County workers: we reasonably believe that criminal history may have a direct, adverse and negative relationship with the following job duties, potentially resulting in the withdrawal of a conditional offer of employment: protect computer hardware entrusted to you from theft, loss or damage; return all computer hardware in your possession (including the data contained therein) upon termination of employment or end of assignment; and maintain the confidentiality of proprietary, confidential, and non-public information. In addition, job duties require access to secure and protected information technology systems and related data security obligations.\n\nTo notify OpenAI that you believe this job posting is non-compliant, please submit a report through this form https://form.asana.com/?d=57018692298241&k=5MqR40fZd7jlxVUh5J-UeA. No response will be provided to inquiries unrelated to job posting compliance.\n\nWe are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this link https://form.asana.com/?k=bQ7w9h3iexRlicUdWRiwvg&d=57018692298241.\n\nOpenAI Global Applicant Privacy Policy https://cdn.openai.com/policies/global-employee-and-contractor-privacy-policy.pdf\n\nAt OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.",
+   "also_seen_in": [],
+   "board_slug": "openai"
+  },
+  {
+   "id": "6eeb6d3097e3066f",
+   "source": "ashby",
+   "source_id": "6183438d-1ff6-4389-aff9-a0128ff3a407",
+   "fingerprint": "3c22d4849d6cbb48",
+   "company": "Benchling",
+   "company_tags": [
+    "health_tech"
+   ],
+   "title": "Software Engineer, Big Data Infrastructure",
+   "location_raw": "San Francisco, CA",
+   "locations": [
+    "San Francisco, CA"
+   ],
+   "is_remote": true,
+   "is_us": true,
+   "posted_at": "2026-11-17T19:32:51.300000Z",
+   "posted_at_source": "publishedAt",
+   "date_trust": "exact",
+   "first_seen_at": "2026-11-21T07:19:58.021128Z",
+   "comp_min": 136435.0,
+   "comp_max": 166754.0,
+   "comp_text": "$136,435 \u2013 $166,754",
+   "url": "https://jobs.ashbyhq.com/benchling/6183438d-1ff6-4389-aff9-a0128ff3a407",
+   "apply_url": "https://jobs.ashbyhq.com/benchling/6183438d-1ff6-4389-aff9-a0128ff3a407/application",
+   "description_text": "We are rebuilding biotech for the AI era.\n\nWhen a breakthrough is delayed, the world waits. Getting a molecule from discovery to patients, or a crop from lab to field, involves thousands of slow, manual, disconnected steps. AI has the potential to change this, compressing decades of R&D work into years. But that only happens when clean, structured scientific data and AI are built into how science gets done.\n\nBenchling is the AI platform for biotech R&D. Scientists use Benchling to design experiments, capture structured data, and run AI agents and models directly in their workflows. Over 200,000 scientists around the world trust Benchling to power their most important work, from academic labs to Sanofi, Moderna, and more than half of the world's top 50 biopharma.\n\nWe\u2019re building an AI scientist for our customers. We can\u2019t do that if we haven\u2019t built the muscle ourselves. AI fluency is the foundation we build on; it's core to how we work, and we're committed to helping every new hire integrate it into their day-to-day. As part of our interview process, you'll complete a brief AI-focused exercise or discussion so we can understand how you think about and use AI to drive impact in your role. Feel free to reference any tools, platforms, or workflows you use today.\n\n\n\n\n\n\nROLE OVERVIEW\n\nBenchling's mission is to unlock the power of biotechnology. The world's most innovative biotech companies use Benchling's R&D Cloud to power the development of breakthrough products and accelerate time to milestone and market. Benchling's customers generate a rich and variety of science data. To keep up our innovation, Benchling need a highly scalable and extensible data platform that can serve both its customers and internal application team.\n\nAs one of Benchling\u2019s Data Platform engineers, you\u2019ll join a rapidly growing, premier engineering team and form the foundation of our data pillar, encompassing customer-facing data products, internal analytics, and the customer-facing data warehouse. The Big Data Infrastructure team is responsible for enabling customers access to their Benchling data for analytics & AI. You will build the next generation of Data Platform services that enables ingress and egress data access so that Benchling can seamlessly integrate with customer data lakes. Benchling is growing really quickly, and you\u2019ll be setting the bar for high quality data and a metrics-driven culture as we scale. You\u2019ll serve as a key input and thought leader, and work closely with the product teams to deliver data driven capabilities to our internal and external customers.\n\n\u00a0\n\n\nRESPONSIBILITIES\n\n - Build next generation Data Platform with scalable data ingress/egress for internal and external customers\n\n - Define and design data transformations and pipelines for cross-functional datasets, while ensuring that data integrity and data privacy are first-class concerns regarded proactively, instead of reactively\n\n - Define the right Service Level Objectives for the batch & streaming pipelines, and optimize their performance\n\n - Designing and creating CI/CD pipelines for platform provisioning, full lifecycle management. Building the platform control panel to operate the fleet of systems efficiently\n\n - Work closely with the team across Application and Platform to establish best practices around usage of our data platform\n\n\u00a0\n\n\nQUALIFICATIONS\n\n\u00a0\n\n - 1+ years of professional software engineering experience\n\n - A prior software engineering internship\n\n - Strong abilities in problem solving and iterating on feedback.\n\n - A desire to have ownership over building key pieces of product and/or platform.\n\n - Build software with a product-first approach. You ship code quickly and care about the real world impact of your code.\n\n - Strong experience with scripting language (such as Python)\n\n - Experience with deployment and configuration management frameworks such as Terraform, Ansible, or Chef and container management systems such as Kubernetes or Amazon ECS\n\n - Driven by creating positive impact for our customers and Benchling's business, and ultimately accelerating the pace of research in the Life Sciences\n\n - Comfortable with complexity in the short term but can build towards simplicity in the long term\n\n - Strong communicator with both words and data - you understand what it takes to go from raw data to something a human understands\n\n - Willing to work onsite in our SF office 3 days a week\n\n - Experience with data analytics and warehouse solutions (e.g. Snowflake, Delta Lake), data processing technologies (e.g. Kafka, Spark), schema design, and SQL are a plus!\n\n\u00a0\n\n\nHOW WE WORK\n\nWe offer a flexible hybrid work arrangement that prioritizes in-office collaboration. Employees are expected to be on-site 3 days per week (Monday, Tuesday, and Thursday).\n\n\n\n\n#LI-Hybrid \n#BI-Hybrid \n\n#LI-KW1\n\nBenchling welcomes everyone.\n\nWe believe diversity enriches our team so we hire people with a wide range of identities, backgrounds, and experiences. \n\nWe are an equal opportunity employer. That means we don\u2019t discriminate on the basis of race, religion, color, national origin, gender, sexual orientation, age, marital status, veteran status, or disability status. We also consider for employment qualified applicants with arrest and conviction records, consistent with applicable federal, state and local law, including but not limited to the San Francisco Fair Chance Ordinance.",
+   "also_seen_in": [],
+   "board_slug": "benchling"
+  },
+  {
+   "id": "5459ec4769e33dd5",
+   "source": "ashby",
+   "source_id": "baa78673-4c25-4d61-8888-2eac4c63d8c5",
+   "fingerprint": "5e19e184c8e9b07c",
+   "company": "Benchling",
+   "company_tags": [
+    "health_tech"
+   ],
+   "title": "Software Engineer, CDC",
+   "location_raw": "San Francisco, CA",
+   "locations": [
+    "San Francisco, CA"
+   ],
+   "is_remote": true,
+   "is_us": true,
+   "posted_at": "2026-11-17T19:32:40.554000Z",
+   "posted_at_source": "publishedAt",
+   "date_trust": "exact",
+   "first_seen_at": "2026-11-21T07:19:58.021079Z",
+   "comp_min": 136435.0,
+   "comp_max": 166754.0,
+   "comp_text": "$136,435 \u2013 $166,754",
+   "url": "https://jobs.ashbyhq.com/benchling/baa78673-4c25-4d61-8888-2eac4c63d8c5",
+   "apply_url": "https://jobs.ashbyhq.com/benchling/baa78673-4c25-4d61-8888-2eac4c63d8c5/application",
+   "description_text": "We are rebuilding biotech for the AI era.\n\nWhen a breakthrough is delayed, the world waits. Getting a molecule from discovery to patients, or a crop from lab to field, involves thousands of slow, manual, disconnected steps. AI has the potential to change this, compressing decades of R&D work into years. But that only happens when clean, structured scientific data and AI are built into how science gets done.\n\nBenchling is the AI platform for biotech R&D. Scientists use Benchling to design experiments, capture structured data, and run AI agents and models directly in their workflows. Over 200,000 scientists around the world trust Benchling to power their most important work, from academic labs to Sanofi, Moderna, and more than half of the world's top 50 biopharma.\n\nWe\u2019re building an AI scientist for our customers. We can\u2019t do that if we haven\u2019t built the muscle ourselves. AI fluency is the foundation we build on; it's core to how we work, and we're committed to helping every new hire integrate it into their day-to-day. As part of our interview process, you'll complete a brief AI-focused exercise or discussion so we can understand how you think about and use AI to drive impact in your role. Feel free to reference any tools, platforms, or workflows you use today.\n\n\n\n\n\n\nROLE OVERVIEW\n\nAs one of Benchling's Data Platform engineers, you'll join a rapidly growing engineering team and form the foundation of our data pillar, encompassing customer-facing  products and internal-developer services/tools. You will build the next generation of our Data Platform services that enable internal developers to build multi-tenant applications/services that consume near real-time data-changes. Benchling is growing quickly, and you'll set the bar for high-quality data and a metrics-driven culture as we scale. You'll serve as a key input and thought leader and work closely with the product teams to deliver data-driven capabilities to our internal and external customers.\n\n\u00a0\n\n\nRESPONSIBILITIES\n\n - Build and maintain distributed data systems that stream, move, and transform Benchling data at scale, for both internal teams and customers\n\n - Own well-scoped features end to end, from design and implementation through testing and production rollout\n\n - Help keep our pipelines reliable by adding monitoring and alerting, investigating issues, and joining the on-call rotation\n\n - Write clean, well-tested code and take part in code and design reviews to raise the bar for quality across the team\n\n - Partner with product engineers, PMs, and customer-facing teams to understand their needs and turn them into platform improvements\n\n - Contribute to developer tools, documentation, and runbooks that make our platforms easier for other teams to use and operate\n\n - Learn and grow quickly with mentorship from senior engineers, taking on more scope and ownership over time\n\n\u00a0\n\n\nQUALIFICATIONS\n\n - 1+ years of professional software engineering experience\n\n - A prior software engineering internship\n\n - Strong abilities in problem solving and iterating on feedback.\n\n - A desire to have ownership over building key pieces of product and/or platform.\n\n - Build software with a product-first approach. You ship code quickly and care about the real world impact of your code.\u00a0\n\n\u00a0\n\n\nHOW WE WORK\n\nWe offer a flexible hybrid work arrangement that prioritizes in-office collaboration. Employees are expected to be on-site 3 days per week (Monday, Tuesday, and Thursday).\n\n\n\n\n#LI-Hybrid \n\n#BI-Hybrid \n\n#LI-KW1\n\nBenchling welcomes everyone.\n\nWe believe diversity enriches our team so we hire people with a wide range of identities, backgrounds, and experiences. \n\nWe are an equal opportunity employer. That means we don\u2019t discriminate on the basis of race, religion, color, national origin, gender, sexual orientation, age, marital status, veteran status, or disability status. We also consider for employment qualified applicants with arrest and conviction records, consistent with applicable federal, state and local law, including but not limited to the San Francisco Fair Chance Ordinance.",
+   "also_seen_in": [],
+   "board_slug": "benchling"
+  },
+  {
+   "id": "7d117a076497321b",
+   "source": "greenhouse",
+   "source_id": "8386848",
+   "fingerprint": "3ee8da3bfc79a9d1",
+   "company": "Roblox",
+   "company_tags": [
+    "big_tech"
+   ],
+   "title": "Software Engineer, Communication Safety",
+   "location_raw": "San Mateo, CA, United States",
+   "locations": [
+    "San Mateo, CA, United States"
+   ],
+   "is_remote": false,
+   "is_us": true,
+   "posted_at": "2026-11-17T12:39:36-05:00",
+   "posted_at_source": "first_published",
+   "date_trust": "exact",
+   "first_seen_at": "2026-11-21T07:20:15.229882Z",
+   "comp_min": 153120.0,
+   "comp_max": 196750.0,
+   "comp_text": "$153,120 \u2013 $196,750",
+   "url": "https://careers.roblox.com/jobs/8386848?gh_jid=8386848",
+   "apply_url": "https://careers.roblox.com/jobs/8386848?gh_jid=8386848#app",
+   "description_text": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences\u2013 all created by our global community of developers and creators.\n\nAt Roblox, we\u2019re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We\u2019re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there.\n\nA career at Roblox means you\u2019ll be working to shape the future of human interaction, solving unique technical challenges at scale, and helping to create safer, more civil shared experiences for everyone.\n\nAs a Software Engineer on our Communication Safety team, you will join a high-impact team dedicated to detecting and mitigating unsafe communication across text and voice at a massive scale in real-time. You will work at the intersection of backend infrastructure and applied machine learning, ensuring that our safety systems are not only accurate but also highly performant and reliable.\n\nThis is a unique opportunity to solve complex technical challenges in real-time moderation of unsafe communication on the platform. You will need to help drive our system\u2019s accuracy with continued low-latency execution, while supporting the massive scale of our global community.\n\nYou Will:\n\n\u2022 Design, code, and test innovative capabilities within our core Communication Safety backend systems, navigating the full development lifecycle from initial design to production deployment.\n\n\u2022 Over time, develop operational expertise while on-call to investigate issues ranging from GPU capacity, inference, speech recognition models, and model deployment reliability.\n\n\u2022 Partner closely with the Communication product engineering teams to integrate our safety systems into the product experience, while working cross-functionally across Product Management, Policy, and Safety Ops teams to maintain high execution quality and pace.\n\n\u2022 Improve the performance, reliability, and cost efficiency of our services.\n\n\u2022 Be mentored by senior engineers and actively engaged in architectural discussions and system design for our text and voice safety solutions.\n\nYou Have:\n\n\u2022 1-3 years of experience in Software Engineering/Computer Science\n\n\u2022 Strong proficiency in C# or Python, with a readiness to learn how to build and maintain scalable, high-availability backend services.\n\n\u2022 Familiarity with the lifecycle of machine learning models, specifically around model serving, experimentation, and performance monitoring.\n\n\u2022 Experience participating in production incidents, and a passion for improving observability and recovery times in distributed systems.\n\n\u2022 Experience collaborating cross-functionally with Product stakeholders to define requirements and deliver technical solutions.\n\nFor roles that are based at our headquarters in San Mateo, CA: The starting base pay for this position is as shown below. The actual base pay is dependent upon a variety of job-related factors such as professional background, training, work experience, location, business needs and market demand. Therefore, in some circumstances, the actual salary could fall outside of this expected range. This pay range is subject to change and may be modified in the future. All full-time employees are also eligible for equity compensation and for benefits as described on this page .\n\nAnnual Salary Range\n$153,120 \u2014 $196,750 USD\n\nRoles that are based in an office are onsite Tuesday, Wednesday, and Thursday, with optional presence on Monday and Friday (unless otherwise noted).\n\nRoblox provides equal employment opportunities to all employees and applicants for employment and prohibits discrimination and harassment of any type without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws. Roblox also provides reasonable accommodations to candidates with qualifying disabilities or religious beliefs during the recruiting process.\n\nFor US based roles only, please note the Company may not be able to employ candidates for this role who have United States work authorization related to certain U.S. visa categories, or support future H-1B sponsorship at this time.",
+   "also_seen_in": [],
+   "board_slug": "roblox"
+  },
+  {
+   "id": "f44465fe7c95e2d2",
+   "source": "ashby",
+   "source_id": "e81c8b57-4a6c-4d24-a166-e2c881718fdc",
+   "fingerprint": "125aafe2748273b0",
+   "company": "Physical Intelligence",
+   "company_tags": [
+    "robotics",
+    "ai"
+   ],
+   "title": "ML Infra Engineer, Compute",
+   "location_raw": "San Francisco",
+   "locations": [
+    "San Francisco"
+   ],
+   "is_remote": false,
+   "is_us": true,
+   "posted_at": "2026-11-16T21:20:13Z",
+   "posted_at_source": "publishedAt",
+   "date_trust": "exact",
+   "first_seen_at": "2026-11-21T07:20:13.680541Z",
+   "comp_min": null,
+   "comp_max": null,
+   "comp_text": null,
+   "url": "https://jobs.ashbyhq.com/physicalintelligence/e81c8b57-4a6c-4d24-a166-e2c881718fdc",
+   "apply_url": "https://jobs.ashbyhq.com/physicalintelligence/e81c8b57-4a6c-4d24-a166-e2c881718fdc/application",
+   "description_text": "WHO WE ARE\n\nPhysical Intelligence is bringing general-purpose AI into the physical world. We are a group of engineers, scientists, roboticists, and company builders developing foundation models and learning algorithms to power the robots of today and the physically-actuated devices of the future.\n\n\nTHE TEAM\n\nThe ML Infrastructure team supports and accelerates PI\u2019s core modeling efforts by building the systems that make large-scale training reliable, reproducible, and fast. You will work closely with ML Infra (training systems), data platform, and research teams to ensure compute scheduling is never the bottleneck.\n\n\nABOUT THE ROLE\n\nPhysical Intelligence builds general-purpose AI for the physical world. Training our models requires orchestrating thousands of accelerators across a heterogeneous fleet of GPU and TPU clusters \u2014 spanning different hardware generations, cloud providers, and cluster topologies.\n\nToday, researchers often need to know which cluster to target, what resources are available, and how to configure their jobs accordingly. That doesn't scale. We need a scheduling and compute layer that makes the right placement decision automatically \u2014 routing jobs to the best cluster based on availability, hardware fit, cost, and priority \u2014 so researchers can focus entirely on the science.\n\nThis role owns that problem end-to-end: the scheduling systems, the placement logic, the cluster management layer, and the operational tooling that keeps it all running.\n\nThis is not cloud DevOps. It's not about standing up clusters and walking away. It's a systems role for people who care about intelligent resource allocation, utilization, fault tolerance, and making large-scale distributed training seamless.\n\n\nIN THIS ROLE YOU WILL\n\n - Own Intelligent Job Scheduling and Placement: Design and build multi-tenant scheduling systems that automatically place training jobs on the best available cluster based on hardware requirements, topology, availability, cost, and priority. Support fair resource sharing across teams and projects with quota management, priority tiers, and preemption policies. Abstract away cluster differences so researchers submit jobs without needing to know where they will land.\n\n - Scale Multi-cluster Orchestration: Build the control plane that manages the job lifecycle across diverse clusters (mixed GPU/TPU, multi-generation hardware, on-prem/cloud) and enables seamless job migration, failover, and re-scheduling.\n\n - Optimize Accelerator Utilization and Efficiency: Monitor and optimize GPU/TPU utilization across the entire fleet. Implement priority, preemption, queueing, and fairness policies that balance research velocity with cost efficiency.\n\n - Ensure Scaling and Stability: Implement fault detection, automatic recovery, and resilience for long-running multi-node training jobs. Manage health checking, node management, and scaling to thousands of accelerators.\n\n - Support Inference and Robot Deployment: Extend scheduling and orchestration to inference workloads, including deploying models to edge devices on physical robots.\n\n - Enhance Observability and Developer Experience: Build the dashboards, alerting, SLOs, and debugging tools necessary for researchers to understand job status and for the team to ensure high scheduling quality and cluster reliability.\n\n\nWHAT WE HOPE YOU'LL BRING\n\nWe\u2019re intentionally flexible on exact background, but strong candidates usually have:\n\n - Strong software engineering fundamentals\n\n - Experience building or operating job scheduling / resource management systems at scale\n\n - Experience with large-scale compute clusters (GPU and/or TPU)\n\n - Familiarity with schedulers and orchestration systems (SLURM, Kubernetes, GKE, K3S, or internal equivalents)\n\n - Comfort reasoning about resource allocation, bin-packing, priority scheduling, and multi-tenancy\n\n - Understanding of how ML training workloads behave \u2014 long-running, multi-node, sensitive to stragglers, topology-dependent\n\n - A bias toward owning systems end-to-end, from design to operation\n\n - Enjoy working closely with researchers and unblocking fast-moving projects\n\n\nBONUS POINTS\n\n - Experience building multi-cluster or federated scheduling systems\n\n - Experience with TPU infrastructure (GCP TPU slices, Multislice, GKE)\n\n - Background in cluster resource managers (Borg, YARN, Mesos, or custom schedulers)\n\n - Linux systems engineering, networking, and infrastructure-as-code\n\n - NCCL/collective communication and topology-aware placement\n\n - Experience with capacity planning and cloud cost optimization at scale\n\n - Familiarity with JAX, PyTorch, or similar ML frameworks at the runtime/systems level\n\n\n\nPursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.",
+   "also_seen_in": [],
+   "board_slug": "physicalintelligence"
+  },
+  {
+   "id": "8703731980fcbde9",
+   "source": "greenhouse",
+   "source_id": "8205723003",
+   "fingerprint": "8cdf0829845745dc",
+   "company": "Neuralink",
+   "company_tags": [
+    "health_tech",
+    "robotics"
+   ],
+   "title": "Process Engineer",
+   "location_raw": "Fremont, California, United States",
+   "locations": [
+    "Fremont, California, United States"
+   ],
+   "is_remote": false,
+   "is_us": true,
+   "posted_at": "2026-11-16T14:33:16-05:00",
+   "posted_at_source": "first_published",
+   "date_trust": "exact",
+   "first_seen_at": "2026-11-21T07:20:10.539569Z",
+   "comp_min": 74000.0,
+   "comp_max": 123000.0,
+   "comp_text": "$74,000 \u2013 $123,000",
+   "url": "https://boards.greenhouse.io/neuralink/jobs/8205723003?gh_jid=8205723003",
+   "apply_url": "https://boards.greenhouse.io/neuralink/jobs/8205723003?gh_jid=8205723003#app",
+   "description_text": "About Neuralink:\n\nWe are creating devices that enable a bi-directional interface with the brain. These devices allow us to restore movement to the paralyzed, restore sight to the blind, and revolutionize how humans interact with their digital world.\n\nTeam Description:\n\nThe BI Microfab group is responsible for constructing and refining the flexible polymer electrode arrays essential to Neuralink's neural interface devices. Operating within our internal cleanroom facility, our group manages every step of fabrication, covering photolithography, thin-film deposition, etching, polymer integration, metrology, and quality control. We collaborate continuously across hardware design, clinical operations, and quality engineering to convert novel architectures into robust, high-yielding production workflows for human-grade implants.\n\nJob Description and Responsibilities:\n\nIn this role within the BI Microfab group, you will take ownership of specific process modules, ensuring their operational stability, capability, and ongoing enhancement. Key responsibilities include monitoring fabrication health, identifying and resolving failure modes, maximizing yield and throughput, and leading tool integration from initial setup to full production release. This position demands significant hands-on cleanroom work processing wafers, balanced with rigorous data evaluation and cross-functional hardware collaboration.\n\nThis role is open on two shifts : day shift and second shift. The second shift runs approximately 3:00pm-12:00am, Monday through Friday. Candidates will indicate a shift preference when applying.\n\nThe Process Engineer will:\n\n\u2022 Manage assigned fabrication modules (including photolithography, thin-film deposition, plasma etching, and polymer coating/curing) end-to-end, maintaining recipes, operational specs, and documentation.\n\n\u2022 Implement Statistical Process Control protocols, monitor wafer metrics, and perform in-line metrology to swiftly address out-of-control conditions.\n\n\u2022 Direct root-cause investigations for process excursions and yield drop-offs by applying first-principles analysis, deploying countermeasures, and verifying long-term resolution.\n\n\u2022 Optimize line yield, cycle times, coating uniformity, and operating costs through systematic experimental design and statistical evaluation.\n\n\u2022 Lead equipment bring-up activities, from specifying requirements and supporting vendor evaluation to executing IQ/OQ/PQ protocols and establishing production recipes.\n\n\u2022 Engineer and characterize novel microfabrication processes, seamlessly transferring mature recipes into the production workflow.\n\n\u2022 Author SOPs, manufacturing travelers, process specifications, PFMEAs, and change controls conforming to medical device quality regulations.\n\n\u2022 Instruct cleanroom technicians and partner with equipment engineering to optimize tool reliability and preventive maintenance schedules.\n\n\u2022 Partner across R&D, quality engineering, and assembly teams to translate implant performance targets into practical DFM guidelines and process criteria.\n\nRequired Qualifications:\n\n\u2022 Bachelor\u2019s degree in Materials Science, Chemical Engineering, Electrical Engineering, Mechanical Engineering, Physics, or a related technical discipline, or equivalent experience.\n\n\u2022 Proven track record of extraordinary engineering capability and practical execution across technical domains.\n\n\u2022 Minimum 2 years of direct process or manufacturing engineering background in high-complexity environments (such as semiconductor, MEMS, aerospace, or automotive), or an advanced degree (MS/PhD) supported by extensive fabrication research.\n\n\u2022 Demonstrated ability to identify microfabrication failure modes, systematically diagnose root causes, and deploy permanent corrective measures.\n\n\u2022 Experience evaluating nonconforming material and executing formal root-cause investigation methodologies (e.g., 5 Whys, Fishbone diagrams, 8D) to finalize quality actions (NCR, CAPA).\n\n\u2022 Practical mastery of Design of Experiments (DOE), Statistical Process Control (SPC), and process capability analytics (Cp/Cpk) to translate line metrics into actionable engineering decisions.\n\n\u2022 Capacity to take full ownership of process modules, manage competing operational priorities, and communicate technical findings to cross-functional teams.\n\n\u2022 Proficiency in technical documentation, including writing and revising controlled manufacturing documents (SOPs, process specifications, work instructions) per change management and Good Documentation Practices.\n\n\u2022 Strong written and verbal communication capabilities to synthesize and share complex technical data with cleanroom technicians, cross-functional engineers, and leadership.\n\n\u2022 Agile and highly adaptable engineering mindset, comfortable navigating fast-paced operational shifts and handling multi-faceted technical tasks.\n\nPreferred Qualifications:\n\n\u2022 Practical background in MEMS or micro/nanofabrication, demonstrating technical expertise across core fabrication modules including photolithography, thin-film deposition, or plasma etching.\n\n\u2022 Direct experience operating in-line metrology instrumentation (e.g., stylus profilometry, spectroscopic ellipsometry, four-point resistivity measurement).\n\n\u2022 Background in high-resolution analytical characterization and failure mode diagnostics utilizing SEM, FIB cross-sectioning, EDS, or XPS.\n\n\u2022 Working knowledge of highly regulated production environments complying with GMP standards or formal Quality Management Systems (such as FDA QMSR 21 CFR Part 820, ISO 13485, or ISO 9001).\n\n\u2022 Master\u2019s or Ph.D. in Materials Science, Microelectronics, Physics, Bioengineering, or an equivalent technical field.\n\n\u2022 Demonstrated ownership in scoping, scheduling, and independently driving parallel engineering efforts to completion while proactively communicating status, milestones, and technical risks.\n\n\u2022 Proficiency using CAD tools like SolidWorks for tooling and work-holding fixture design, alongside photomask drafting software such as KLayout or L-Edit.\n\n\u2022 Familiarity with Manufacturing Execution Systems (MES), electronic device tracking records, and controlled document management systems.\n\n\u2022 Track record of executing equipment bring-up, leading new cleanroom tools through installation, formal qualification protocols, and full release to production.\n\nAdditional Requirements and Competencies:\n\n\u2022 Ability to work either the day shift or the second shift (approximately 3:00pm-12:00am, Monday through Friday), based on team need.\n\n\u2022 Capacity to operate continuously within full cleanroom suit environments for multi-hour shifts.\n\n\u2022 Demonstrated competence in working safely with hazardous chemical reagents and process gases (e.g., solvents, acids) adhering strictly to PPE and lab protocols.\n\n\u2022 Flexibility to provide off-shift, weekend, or extended coverage during tool outages and high-priority build cycles.\n\n\u2022 Position requires 100% on-site presence.\n\n\u2022 Willingness to travel periodically for equipment qualification, vendor evaluations, or specialized training.\n\nExpected Compensation:\n\nThe anticipated base salary for this position is expected to be within the following range. Your actual base pay will be determined by your job-related skills, experience, and relevant education or training. We also believe in aligning our employees\u2019 success with the company's long-term growth. As such, in addition to base salary, Neuralink offers equity compensation (in the form of Restricted Stock Units (RSU)) for all full-time employees.\n\nBase Salary Range:\n$74,000 \u2014 $123,000 USD\n\nWhat We Offer:\n\nFull-time employees are eligible for the following benefits listed below.\n\n\u2022 An opportunity to change the world and work with some of the smartest and most talented experts from different fields\n\n\u2022 Growth potential; we rapidly advance team members who have an outsized impact\n\n\u2022 Excellent medical, dental, and vision insurance through a PPO plan\n\n\u2022 Paid holidays\n\n\u2022 Commuter benefits\n\n\u2022 Meals provided\n\n\u2022 Equity (RSUs) *Temporary Employees & Interns excluded\n\n\u2022 401(k) plan *Interns initially excluded until they work 1,000 hours\n\n\u2022 Parental leave *Temporary Employees & Interns excluded\n\n\u2022 Flexible time off *Temporary Employees & Interns excluded",
+   "also_seen_in": [],
+   "board_slug": "neuralink"
+  },
+  {
+   "id": "25d248543f943142",
+   "source": "ashby",
+   "source_id": "9635775d-18fa-47bb-9ede-9a4137618de0",
+   "fingerprint": "4079466910645bdc",
+   "company": "OpenAI",
+   "company_tags": [
+    "ai"
+   ],
+   "title": "Partner Applied AI Engineer, AWS",
+   "location_raw": "San Francisco | New York City",
+   "locations": [
+    "San Francisco",
+    "New York City"
+   ],
+   "is_remote": false,
+   "is_us": true,
+   "posted_at": "2026-11-16T17:04:53.604000Z",
+   "posted_at_source": "publishedAt",
+   "date_trust": "exact",
+   "first_seen_at": "2026-11-21T07:20:12.612096Z",
+   "comp_min": 197000.0,
+   "comp_max": 278000.0,
+   "comp_text": "$197,000 \u2013 $278,000",
+   "url": "https://jobs.ashbyhq.com/openai/9635775d-18fa-47bb-9ede-9a4137618de0",
+   "apply_url": "https://jobs.ashbyhq.com/openai/9635775d-18fa-47bb-9ede-9a4137618de0/application",
+   "description_text": "About the team\n\nThe Applied AI Engineering team ensures the safe and effective deployment of Generative AI applications for developers and enterprises. We serve as trusted technical advisors, helping customers and partners move from early experimentation to production-scale AI systems.\n\nAs a Partner Applied AI Engineer focused on AWS, you will operate at the center of one of our most strategic partnerships, driving joint customer success and enabling AWS and partner ecosystems to scale adoption of OpenAI-powered solutions.\n\n\u00a0\n\nAbout the role\n\nWe are looking for a highly experienced technical leader to serve as the primary technical counterpart to AWS field leadership (Solutions Architects, Specialists, and Partner teams).\n\nThis role goes beyond individual deal support\u2014you will shape strategy, define engagement models, and build repeatable systems that scale across AWS globally. You will work across pre- and post-sales, guiding complex enterprise customers from ideation to production while enabling AWS and partners to independently drive deployments.\n\nYou will combine deep technical expertise, strong judgment, and ecosystem leadership to maximize impact across a portfolio of high-priority opportunities.\n\n\u00a0\n\nThis preference is that this person is based in our New York, NY office but open to remote (US-East). We use a hybrid work model of 3 days in the office per week and offer relocation assistance to new employees.\n\n\u00a0\n\nIn this role, you will:\n\n\nSTRATEGIC AWS ENGAGEMENT & INFLUENCE\n\n - Serve as the senior technical counterpart to AWS field leadership, building trust and credibility across regions and teams.\n\n - Influence joint account strategy and technical direction for high-priority opportunities.\n\n - Shape how OpenAI engages with AWS by defining engagement models, prioritization frameworks, and best practices.\n\n - Proactively identify and drive net-new opportunities and high-impact use cases across the AWS ecosystem.\n\n\nCOMPLEX DEAL LEADERSHIP & EXECUTION\n\n - Lead technical strategy for large, ambiguous, and high-stakes enterprise engagements.\n\n - Guide customers from early ideation through architecture design, prototyping, and production deployment.\n\n - Act as a technical decision-maker and escalation point, de-risking complex implementations.\n\n - Apply strong judgment to prioritize opportunities and allocate limited technical resources for maximum impact.\n\n\nSOLUTION ARCHITECTURE & HANDS-ON BUILDING\n\n - Design and communicate end-to-end AI architectures leveraging OpenAI and AWS services.\n\n - Build and guide development of prototypes, POCs, and reference implementations to accelerate adoption.\n\n - Establish best practices for scalable, secure, and production-ready GenAI systems.\n\n - Ensure solutions are designed for repeatability, extensibility, and partner-led delivery.\n\n\nECOSYSTEM ENABLEMENT & SCALE\n\n - Enable AWS and partners through scalable technical motions (workshops, playbooks, reference architectures, demos).\n\n - Develop reusable solution patterns and assets that can be deployed independently by AWS teams and SIs.\n\n - Mentor and uplift partner technical teams, accelerating their path to self-sufficiency.\n\n - Scale impact by working through GSIs, RSIs, and ISVs, rather than relying solely on direct engagement.\n\n\nCROSS-FUNCTIONAL LEADERSHIP & FEEDBACK\n\n - Partner closely with Alliances, Product, Engineering, GTM, and Enablement to align on strategy and execution.\n\n - Act as a bridge between field and product, delivering high-signal insights to inform roadmap and prioritization.\n\n - Contribute to internal knowledge systems and help define standards, patterns, and playbooks for the ADE function.\n\n\nYou\u2019ll thrive in this role if you:\n\n - Have 8+ years of technical consulting (or equivalent) experience, managing C-level technical and business relationships with complex global organizations.\n\n - Operate as a technical leader and systems thinker, not just an individual contributor.\n\n - Balance hands-on building with strategic influence and scale.\n\n - Know when to go deep technically vs. enable others to execute.\n\n - Build trust quickly with engineers, architects, and executives alike.\n\n - Default to creating repeatable patterns, not one-off solutions.\n\n - Are comfortable owning ambiguous, high-visibility problem spaces.\n\n - Take a long-term, ecosystem-oriented view of impact.\n\n - Are motivated by driving customer and partner success at scale.\n\n\n\nAbout OpenAI\n\nOpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity.\u00a0\n\nWe are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic. \n\nFor additional information, please see OpenAI\u2019s Affirmative Action and Equal Employment Opportunity Policy Statement https://cdn.openai.com/policies/eeo-policy-statement.pdf.\n\nBackground checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates. For unincorporated Los Angeles County workers: we reasonably believe that criminal history may have a direct, adverse and negative relationship with the following job duties, potentially resulting in the withdrawal of a conditional offer of employment: protect computer hardware entrusted to you from theft, loss or damage; return all computer hardware in your possession (including the data contained therein) upon termination of employment or end of assignment; and maintain the confidentiality of proprietary, confidential, and non-public information. In addition, job duties require access to secure and protected information technology systems and related data security obligations.\n\nTo notify OpenAI that you believe this job posting is non-compliant, please submit a report through this form https://form.asana.com/?d=57018692298241&k=5MqR40fZd7jlxVUh5J-UeA. No response will be provided to inquiries unrelated to job posting compliance.\n\nWe are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this link https://form.asana.com/?k=bQ7w9h3iexRlicUdWRiwvg&d=57018692298241.\n\nOpenAI Global Applicant Privacy Policy https://cdn.openai.com/policies/global-employee-and-contractor-privacy-policy.pdf\n\nAt OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.",
+   "also_seen_in": [],
+   "board_slug": "openai"
+  },
+  {
+   "id": "8170f8eb2f5c5b90",
+   "source": "ashby",
+   "source_id": "a42047fc-fbd1-4e14-bf10-15207ae2d060",
+   "fingerprint": "b34a52edfd131914",
+   "company": "Harvey",
+   "company_tags": [
+    "ai"
+   ],
+   "title": "Creative AI Engineer",
+   "location_raw": "New York",
+   "locations": [
+    "New York"
+   ],
+   "is_remote": true,
+   "is_us": true,
+   "posted_at": "2026-11-21T17:44:26.219000Z",
+   "posted_at_source": "publishedAt",
+   "date_trust": "exact",
+   "first_seen_at": "2026-11-22T06:34:55.907839Z",
+   "comp_min": 168400.0,
+   "comp_max": 252600.0,
+   "comp_text": "$168,400 \u2013 $252,600",
+   "url": "https://jobs.ashbyhq.com/harvey/a42047fc-fbd1-4e14-bf10-15207ae2d060",
+   "apply_url": "https://jobs.ashbyhq.com/harvey/a42047fc-fbd1-4e14-bf10-15207ae2d060/application",
+   "description_text": "WHY HARVEY\n\nAt Harvey, we\u2019re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we\u2019re reshaping how critical knowledge work gets done for decades to come.\n\nThis is a rare chance to help build a generational company at a true inflection point. We have strong product-market fit and world-class investor support. We\u2019re scaling fast and defining a new category in real time. The work is ambitious, the bar is high, and the opportunity for growth \u2014 personal, professional, and financial \u2014 is unmatched.\n\nOur team moves fast, takes ownership, and is deeply committed to the mission \u2014 operating with intensity, staying close to our customers, and pushing each other for excellence. We live by three values: Decisiveness, Simplicity, and Job's Not Finished. We act quickly on clear judgment over perfect information, we believe simplicity is what scales, and we're never satisfied with where we are. If you want to do the best work of your career alongside people who share that drive, we'd love to build with you.\n\nAt Harvey, the future of professional services is being written today \u2014 and we\u2019re just getting started.\n\n\n\n\nROLE OVERVIEW\n\nHarvey's brand team has built a creative agent that makes on-brand work on request: ads, social posts, decks, product films, and tailored demo videos for prospects. It reads our brand guidelines and design system live, works in the same tools our designers use, and hands back files a designer can open and keep editing.\n\nWe're hiring a senior engineer to own it. You'll spend most of your time building the agent and some of it making real work with it, because shipping with it is the fastest way to find what's broken. You'll report to our Creative Director and work closely with the designers, marketers, and sales teams who use the agent every day.\n\nBy the end of your first year, account executives and marketers make the work they need, on brand, without waiting on a designer.\n\n\n\n\nWHAT YOU'LL DO\n\n - Own the creative agent end to end: its skills, templates, tool connections, and the quality of what it makes\n\n - Turn how our designers work into reusable recipes, so a request for an ad or a demo video comes back as work a Creative Director would approve\n\n - Build and run the media pipelines behind our films and ads, including rendering, video and audio processing, voiceover, music, and generated imagery\n\n - Write evals that catch off-brand copy, layout, and numbers before anyone sees them\n\n - Make the agent dependable for people who aren't designers, with clear questions when something is missing and recovery when a tool fails\n\n - Ship creative work with the agent every week, and feed what you learn back into it\n\n - Decide with the Creative Director what to build next, based on how people use it\n\n\n\n\nWHAT YOU HAVE\n\n - A designer's eye. You notice when a layout, a line, or an edit is off, and you fix it. Show us through a portfolio, side projects, or tools you've built.\n\n - Experience running LLM agents in production: tool use, MCP, prompt and skill design, evals, and the failures that only show up with real users\n\n - Experience building media pipelines with tools like ffmpeg, rendering engines, or generative image and video models\n\n - Five or more years as a software engineer. You are comfortable with the traditional full stack tool chain. You build with agents every day now, and you still have the fundamentals to review their code, debug it, and design systems that hold up.\n\n - Clear writing, for engineers and designers alike\n\nNice to Have\n\n - Experience with the Figma Plugin API or building on other design tools\n\n - A background in design, motion, film, or advertising\n\n - Internal tools you've built that people outside engineering chose to use\n\n\n\n\nCOMPENSATION\n\n$168,400 - $252,600 USD\n\n\n\n\nDEPENDING ON YOUR LOCATION, AN APPLICANT PRIVACY NOTICE MAY APPLY TO YOU. YOU CAN FIND ALL OF OUR APPLICANT PRIVACY NOTICES HERE https://harveyai.notion.site/Harvey-Candidate-Privacy-Notices-319ac3fcdd7a803bb807d5094f249922?pvs=74.\n\n\n\n#LI-BG1\n\n\n\nWe are an AI company and we use AI to improve all of our processes, including in the recruitment process. While we do use AI to help improve efficiency in our recruitment process, we do not rely on AI to make any automated decisions and ensure that a human reviews AI output.\n\nHarvey is an equal opportunity employer and does not discriminate on the basis of race, gender, sexual orientation, gender identity/expression, national origin, disability, age, genetic information, veteran status, marital status, pregnancy or related condition, or any other basis protected by law.\n\nWe are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made by emailing accommodations@harvey.ai",
+   "also_seen_in": [],
+   "board_slug": "harvey"
+  }
+ ],
+ "screens": {
+  "a759d51ad3dfe80f": {
+   "job_id": "a759d51ad3dfe80f",
+   "disqualified": true,
+   "disqualify_reason": "too_senior",
+   "scores": {
+    "skills_experience": 4,
+    "level_fit": 1,
+    "domain_interest": 7,
+    "timing": 6,
+    "location": 10,
+    "compensation": 8,
+    "company_signal": 8
+   },
+   "recommended_resume": "ai_ml",
+   "flags": [],
+   "one_line": "Requires 5+ years as a software engineer and senior ownership; well above the candidate's level."
+  },
+  "378c6a77b95d533b": {
+   "job_id": "378c6a77b95d533b",
+   "disqualified": false,
+   "disqualify_reason": null,
+   "scores": {
+    "skills_experience": 4,
+    "level_fit": 4,
+    "domain_interest": 9,
+    "timing": 6,
+    "location": 10,
+    "compensation": 10,
+    "company_signal": 10
+   },
+   "recommended_resume": "ai_ml",
+   "flags": [
+    "ai_core"
+   ],
+   "one_line": "Frontier RL/finetuning research at Anthropic, but requires hands-on model training and ambiguous end-to-end ownership the candidate lacks."
+  },
+  "8883a607fb10c82b": {
+   "job_id": "8883a607fb10c82b",
+   "disqualified": false,
+   "disqualify_reason": null,
+   "scores": {
+    "skills_experience": 3,
+    "level_fit": 3,
+    "domain_interest": 8,
+    "timing": 6,
+    "location": 10,
+    "compensation": 10,
+    "company_signal": 9
+   },
+   "recommended_resume": "ai_ml",
+   "flags": [
+    "ai_core"
+   ],
+   "one_line": "RL environments for LLMs at Anthropic, but asks for leading research programs and domain fine-tuning experience the candidate lacks."
+  },
+  "8607e4c2cf748d76": {
+   "job_id": "8607e4c2cf748d76",
+   "disqualified": false,
+   "disqualify_reason": null,
+   "scores": {
+    "skills_experience": 2,
+    "level_fit": 3,
+    "domain_interest": 4,
+    "timing": 6,
+    "location": 10,
+    "compensation": 10,
+    "company_signal": 9
+   },
+   "recommended_resume": "ai_ml",
+   "flags": [],
+   "one_line": "Trust-and-safety harm-detection role needing deep investigations expertise and on-call; weak overlap with the candidate's background."
+  },
+  "169d1ce81e272043": {
+   "job_id": "169d1ce81e272043",
+   "disqualified": true,
+   "disqualify_reason": "too_senior",
+   "scores": {
+    "skills_experience": 1,
+    "level_fit": 0,
+    "domain_interest": 0,
+    "timing": 5,
+    "location": 6,
+    "compensation": 9,
+    "company_signal": 8
+   },
+   "recommended_resume": "swe",
+   "flags": [],
+   "one_line": "Requires 8+ years of corporate network engineering with no AI component; clearly not a fit."
+  },
+  "2f776d510caa961a": {
+   "job_id": "2f776d510caa961a",
+   "disqualified": false,
+   "disqualify_reason": null,
+   "scores": {
+    "skills_experience": 1,
+    "level_fit": 3,
+    "domain_interest": 1,
+    "timing": 6,
+    "location": 10,
+    "compensation": 9,
+    "company_signal": 8
+   },
+   "recommended_resume": "swe",
+   "flags": [],
+   "one_line": "Kernel and OS platform work in C/C++ with no AI component and no kernel background on the candidate's resume."
+  },
+  "d1493413c37d3d79": {
+   "job_id": "d1493413c37d3d79",
+   "disqualified": false,
+   "disqualify_reason": null,
+   "scores": {
+    "skills_experience": 1,
+    "level_fit": 3,
+    "domain_interest": 1,
+    "timing": 6,
+    "location": 10,
+    "compensation": 9,
+    "company_signal": 8
+   },
+   "recommended_resume": "swe",
+   "flags": [],
+   "one_line": "Linux kernel subsystem engineering requiring substantial kernel experience; no AI work and no kernel background."
+  },
+  "3d62bcbe13d61b07": {
+   "job_id": "3d62bcbe13d61b07",
+   "disqualified": true,
+   "disqualify_reason": "too_senior",
+   "scores": {
+    "skills_experience": 4,
+    "level_fit": 1,
+    "domain_interest": 4,
+    "timing": 6,
+    "location": 10,
+    "compensation": 9,
+    "company_signal": 8
+   },
+   "recommended_resume": "swe",
+   "flags": [],
+   "one_line": "Requires 3+ years building distributed backend and billing systems; too senior for a new grad."
+  },
+  "9776ba497aecf18c": {
+   "job_id": "9776ba497aecf18c",
+   "disqualified": true,
+   "disqualify_reason": "too_senior",
+   "scores": {
+    "skills_experience": 1,
+    "level_fit": 1,
+    "domain_interest": 2,
+    "timing": 6,
+    "location": 10,
+    "compensation": 5,
+    "company_signal": 7
+   },
+   "recommended_resume": "swe",
+   "flags": [
+    "robotics"
+   ],
+   "one_line": "Requires 5+ years of vehicle bring-up and build-floor integration; hardware-focused with little software or AI fit."
+  },
+  "050bf1575003d13a": {
+   "job_id": "050bf1575003d13a",
+   "disqualified": true,
+   "disqualify_reason": "too_senior",
+   "scores": {
+    "skills_experience": 0,
+    "level_fit": 0,
+    "domain_interest": 1,
+    "timing": 6,
+    "location": 10,
+    "compensation": 5,
+    "company_signal": 7
+   },
+   "recommended_resume": "swe",
+   "flags": [
+    "robotics"
+   ],
+   "one_line": "Requires 10+ years in BOM, procurement and technician management; hardware operations, not engineering for this candidate."
+  },
+  "5bcc30f845ea518d": {
+   "job_id": "5bcc30f845ea518d",
+   "disqualified": false,
+   "disqualify_reason": null,
+   "scores": {
+    "skills_experience": 3,
+    "level_fit": 5,
+    "domain_interest": 4,
+    "timing": 7,
+    "location": 10,
+    "compensation": 9,
+    "company_signal": 7
+   },
+   "recommended_resume": "swe",
+   "flags": [
+    "robotics"
+   ],
+   "one_line": "Autonomous-vehicle system safety analysis in Foster City; robotics-adjacent but mostly safety engineering rather than ML."
+  },
+  "78fa8d2614ed3829": {
+   "job_id": "78fa8d2614ed3829",
+   "disqualified": false,
+   "disqualify_reason": null,
+   "scores": {
+    "skills_experience": 4,
+    "level_fit": 4,
+    "domain_interest": 6,
+    "timing": 7,
+    "location": 10,
+    "compensation": 10,
+    "company_signal": 10
+   },
+   "recommended_resume": "swe",
+   "flags": [],
+   "one_line": "Agent identity and auth infrastructure at OpenAI in Mountain View; prefers experienced engineers and distributed-identity depth the candidate lacks."
+  },
+  "a2d283f0a8fed2d2": {
+   "job_id": "a2d283f0a8fed2d2",
+   "disqualified": true,
+   "disqualify_reason": "too_senior",
+   "scores": {
+    "skills_experience": 0,
+    "level_fit": 0,
+    "domain_interest": 2,
+    "timing": 6,
+    "location": 4,
+    "compensation": 3,
+    "company_signal": 7
+   },
+   "recommended_resume": "swe",
+   "flags": [
+    "health_tech",
+    "robotics"
+   ],
+   "one_line": "Requires 3+ years of cleanroom equipment engineering in Fremont; hardware fab work, not a software fit."
+  },
+  "961134eeb4c6b437": {
+   "job_id": "961134eeb4c6b437",
+   "disqualified": true,
+   "disqualify_reason": "non_engineering",
+   "scores": {
+    "skills_experience": 3,
+    "level_fit": 2,
+    "domain_interest": 5,
+    "timing": 6,
+    "location": 10,
+    "compensation": 10,
+    "company_signal": 10
+   },
+   "recommended_resume": "ai_ml",
+   "flags": [],
+   "one_line": "Developer relations role centered on content and community, requiring significant DevRel experience rather than engineering."
+  },
+  "b946f071eb65cf6f": {
+   "job_id": "b946f071eb65cf6f",
+   "disqualified": true,
+   "disqualify_reason": "too_senior",
+   "scores": {
+    "skills_experience": 4,
+    "level_fit": 1,
+    "domain_interest": 5,
+    "timing": 6,
+    "location": 10,
+    "compensation": 10,
+    "company_signal": 10
+   },
+   "recommended_resume": "swe",
+   "flags": [],
+   "one_line": "Explicitly hiring Senior and Staff full-stack engineers; too senior for a new grad."
+  },
+  "6eeb6d3097e3066f": {
+   "job_id": "6eeb6d3097e3066f",
+   "disqualified": false,
+   "disqualify_reason": null,
+   "scores": {
+    "skills_experience": 5,
+    "level_fit": 8,
+    "domain_interest": 4,
+    "timing": 7,
+    "location": 10,
+    "compensation": 6,
+    "company_signal": 7
+   },
+   "recommended_resume": "swe",
+   "flags": [
+    "health_tech"
+   ],
+   "one_line": "New-grad-friendly big data platform role in SF at a biotech AI company; data infra rather than AI core."
+  },
+  "5459ec4769e33dd5": {
+   "job_id": "5459ec4769e33dd5",
+   "disqualified": false,
+   "disqualify_reason": null,
+   "scores": {
+    "skills_experience": 5,
+    "level_fit": 8,
+    "domain_interest": 3,
+    "timing": 7,
+    "location": 10,
+    "compensation": 6,
+    "company_signal": 7
+   },
+   "recommended_resume": "swe",
+   "flags": [
+    "health_tech"
+   ],
+   "one_line": "Entry-level distributed data systems role at a health-tech company in SF; limited AI content and hybrid onsite."
+  },
+  "7d117a076497321b": {
+   "job_id": "7d117a076497321b",
+   "disqualified": false,
+   "disqualify_reason": null,
+   "scores": {
+    "skills_experience": 6,
+    "level_fit": 7,
+    "domain_interest": 6,
+    "timing": 7,
+    "location": 10,
+    "compensation": 8,
+    "company_signal": 7
+   },
+   "recommended_resume": "swe",
+   "flags": [],
+   "one_line": "1-3 yr backend role in San Mateo on real-time ML moderation; Python and model-serving overlap with the candidate."
+  },
+  "f44465fe7c95e2d2": {
+   "job_id": "f44465fe7c95e2d2",
+   "disqualified": false,
+   "disqualify_reason": null,
+   "scores": {
+    "skills_experience": 3,
+    "level_fit": 5,
+    "domain_interest": 9,
+    "timing": 7,
+    "location": 10,
+    "compensation": 5,
+    "company_signal": 9
+   },
+   "recommended_resume": "ai_ml",
+   "flags": [
+    "robotics",
+    "ai_core",
+    "comp_not_listed"
+   ],
+   "one_line": "Robot foundation-model training compute scheduler in SF; strong AI-infra fit but cluster-scheduling experience is thin."
+  },
+  "8703731980fcbde9": {
+   "job_id": "8703731980fcbde9",
+   "disqualified": false,
+   "disqualify_reason": null,
+   "scores": {
+    "skills_experience": 1,
+    "level_fit": 2,
+    "domain_interest": 1,
+    "timing": 6,
+    "location": 4,
+    "compensation": 5,
+    "company_signal": 7
+   },
+   "recommended_resume": "swe",
+   "flags": [
+    "health_tech"
+   ],
+   "one_line": "Cleanroom process engineering for neural implants requiring 2+ years of fab experience; no software or AI fit."
+  },
+  "25d248543f943142": {
+   "job_id": "25d248543f943142",
+   "disqualified": true,
+   "disqualify_reason": "too_senior",
+   "scores": {
+    "skills_experience": 2,
+    "level_fit": 0,
+    "domain_interest": 4,
+    "timing": 6,
+    "location": 6,
+    "compensation": 9,
+    "company_signal": 10
+   },
+   "recommended_resume": "ai_ml",
+   "flags": [],
+   "one_line": "Requires 8+ years of technical consulting with C-level stakeholders; far above the candidate's level."
+  },
+  "8170f8eb2f5c5b90": {
+   "job_id": "8170f8eb2f5c5b90",
+   "disqualified": true,
+   "disqualify_reason": "too_senior",
+   "scores": {
+    "skills_experience": 4,
+    "level_fit": 1,
+    "domain_interest": 7,
+    "timing": 6,
+    "location": 6,
+    "compensation": 8,
+    "company_signal": 8
+   },
+   "recommended_resume": "ai_ml",
+   "flags": [],
+   "one_line": "Requires 5+ years as a software engineer and senior ownership; New York remote and too senior for the candidate."
+  }
+ },
+ "usage": {
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4,
+  "output_tokens": 12219,
+  "cache_read_tokens": 94740,
+  "cache_creation_tokens": 8987,
+  "total_cost_usd": 0.0088547,
+  "duration_ms": 47764,
+  "num_turns": 3
+ }
+}

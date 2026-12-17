@@ -1,0 +1,79 @@
+{#
+  Shared rendering for digest and backlog cards.
+
+  Gmail constraints drive every layout choice here: tables rather than flex or grid,
+  inline styles rather than a <style> block (Gmail strips much of what's in <head>),
+  600px max width, and no web fonts. It looks plain because plain is what survives.
+#}
+
+{# One neutral badge style for every configured interest domain. The old version had a
+   hand-picked colour per tag, which cannot survive user-defined domains. #}
+{% macro tag_badges(badge_list) -%}
+{%- for b in badge_list -%}
+<span style="display:inline-block;background:#eef2ff;color:#3730a3;border-radius:3px;padding:1px 6px;font-size:11px;margin-right:4px;">{{ b.emoji }} {{ b.label }}</span>
+{%- endfor -%}
+{%- endmacro %}
+
+{% macro score_badge(score) -%}
+{%- if score >= 70 %}{% set bg = '#065f46' %}{% elif score >= 55 %}{% set bg = '#1d4ed8' %}{% else %}{% set bg = '#6b7280' %}{% endif -%}
+<span style="display:inline-block;background:{{ bg }};color:#ffffff;border-radius:4px;padding:3px 9px;font-size:15px;font-weight:bold;">{{ score }}</span>
+{%- endmacro %}
+
+{# The score breakdown. A small table, not a hover tooltip: hover doesn't exist in email. #}
+{% macro breakdown(scored) -%}
+<table cellpadding="0" cellspacing="0" border="0" style="width:100%;border-collapse:collapse;font-size:12px;color:#4b5563;margin:8px 0 0 0;">
+  <tr style="background:#f9fafb;">
+    <th align="left" style="padding:4px 6px;font-weight:600;">dimension</th>
+    <th align="right" style="padding:4px 6px;font-weight:600;">raw</th>
+    <th align="right" style="padding:4px 6px;font-weight:600;">weight</th>
+    <th align="right" style="padding:4px 6px;font-weight:600;">points</th>
+  </tr>
+  {%- for name, raw, weight, points in scored.breakdown_rows() %}
+  {%- if weight > 0 %}
+  <tr>
+    <td style="padding:3px 6px;border-top:1px solid #f3f4f6;">{{ name.replace('_', ' ') }}
+      {%- if name == 'timing' %} <span style="color:#9ca3af;">(code)</span>{% endif -%}
+      {%- if name == 'domain_interest' and scored.bonuses_applied %} <span style="color:#065f46;">+{{ '%.1f'|format(scored.bonuses_applied.values()|sum) }}</span>{% endif -%}
+    </td>
+    <td align="right" style="padding:3px 6px;border-top:1px solid #f3f4f6;">{{ '%.1f'|format(raw) }}</td>
+    <td align="right" style="padding:3px 6px;border-top:1px solid #f3f4f6;color:#9ca3af;">{{ weight|int }}</td>
+    <td align="right" style="padding:3px 6px;border-top:1px solid #f3f4f6;font-weight:600;">{{ '%.1f'|format(points) }}</td>
+  </tr>
+  {%- endif %}
+  {%- endfor %}
+  {%- if scored.freshness_penalty %}
+  <tr>
+    <td style="padding:3px 6px;border-top:1px solid #f3f4f6;color:#b45309;">staleness penalty</td>
+    <td align="right" style="padding:3px 6px;border-top:1px solid #f3f4f6;"></td>
+    <td align="right" style="padding:3px 6px;border-top:1px solid #f3f4f6;"></td>
+    <td align="right" style="padding:3px 6px;border-top:1px solid #f3f4f6;color:#b45309;font-weight:600;">&minus;{{ '%.1f'|format(scored.freshness_penalty) }}</td>
+  </tr>
+  {%- endif %}
+  <tr style="background:#f9fafb;">
+    <td style="padding:4px 6px;font-weight:700;">total</td>
+    <td colspan="2"></td>
+    <td align="right" style="padding:4px 6px;font-weight:700;">{{ scored.score }}</td>
+  </tr>
+</table>
+{%- endmacro %}
+
+{% macro meta_line(scored, age_label) -%}
+<div style="font-size:13px;color:#4b5563;margin:4px 0 0 0;">
+  {{ scored.job.location_summary }}{% if scored.job.is_remote %} &middot; remote{% endif %}
+  &middot; {{ scored.job.comp_text or 'comp not listed' }}
+</div>
+<div style="font-size:13px;color:#6b7280;margin:2px 0 0 0;">
+  {{ age_label }}
+  {%- if scored.is_new_grad %} &middot; <strong style="color:#065f46;">new grad</strong>{% endif -%}
+  {%- if scored.job.description_missing %} &middot; <span style="color:#b45309;">title-only</span>{% endif -%}
+  {%- if scored.job.also_seen_in %} &middot; also on {{ scored.job.also_seen_in|map(attribute='source')|join(', ') }}{% endif -%}
+</div>
+{%- endmacro %}
+
+{% macro apply_button(job) -%}
+<table cellpadding="0" cellspacing="0" border="0" style="margin:10px 0 0 0;"><tr>
+  <td style="background:#1d4ed8;border-radius:4px;">
+    <a href="{{ job.apply_url or job.url }}" style="display:inline-block;padding:8px 18px;color:#ffffff;font-size:14px;font-weight:600;text-decoration:none;">Apply &rarr;</a>
+  </td>
+</tr></table>
+{%- endmacro %}

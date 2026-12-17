@@ -1,0 +1,321 @@
+"""Core data models.
+
+The one model that matters is `Job`: every source normalizes into it.
+
+Note `date_trust`. Company boards (Greenhouse/Lever/Ashby) publish a real posting
+timestamp; JSearch and SimplifyJobs publish a relative or derived one, so a job
+reposted today looks brand new even if it has been open a month. DESIGN.md §1 makes
+that distinction load-bearing: on a cross-source duplicate the exact date wins,
+and a fuzzy date must never overwrite it even when the fuzzy date is newer.
+"""
+
+from __future__ import annotations
+
+import hashlib
+import re
+from datetime import datetime, timezone
+from enum import StrEnum
+
+from pydantic import BaseModel, Field, field_validator
+
+
+class Source(StrEnum):
+    """Where a posting came from. Values match the `freshness.date_trust` keys in settings.yaml."""
+
+    GREENHOUSE = "greenhouse"
+    LEVER = "lever"
+    ASHBY = "ashby"
+    JSEARCH = "jsearch"
+    SIMPLIFY = "simplify"
+
+
+#: Sources whose posting dates come straight from the employer's ATS.
+EXACT_DATE_SOURCES = frozenset({Source.GREENHOUSE, Source.LEVER, Source.ASHBY})
+
+
+class DateTrust(StrEnum):
+    """How much to believe a posting's date.
+
+    EXACT   — from the company's own ATS; `posted_at` is the real publish time.
+    FUZZY   — relative/derived ("3 days ago", a feed's scrape date). Treat as a ceiling
+              on freshness, not a fact.
+    UNKNOWN — no date at all; `posted_at` falls back to `first_seen_at`.
+    """
+
+    EXACT = "exact"
+    FUZZY = "fuzzy"
+    UNKNOWN = "unknown"
+
+
+class Status(StrEnum):
+    """A job's lifecycle in state.json.
+
+    NEW is the important one: a job stays NEW (and therefore still eligible for a future
+    digest) through dry runs, crashes and spend-cap stops. Only an actual send moves it
+    out of NEW. See state.py.
+
+    EMAILED and SHOWN are both "you have seen this": EMAILED for a job that got a full
+    deep-analysis card, SHOWN for one that appeared as a worth-a-look one-liner. The
+    distinction is kept because it is the record of *how* a job was presented, but both
+    suppress it from later digests — a one-liner you read is still a job you've seen,
+    and repeating it is the thing this project exists to avoid. `jobradar mark <id> new`
+    puts a job back in circulation.
+    """
+
+    NEW = "new"
+    EMAILED = "emailed"
+    SHOWN = "shown"
+    APPLIED = "applied"
+    SKIPPED = "skipped"
+
+
+#: Statuses that suppress a job from future digests.
+SEEN_STATUSES = frozenset({
+    Status.EMAILED, Status.SHOWN, Status.APPLIED, Status.SKIPPED,
+})
+
+
+class CompanyTag(StrEnum):
+    """The tags companies.yaml ships with.
+
+    Not a closed set: `Job.company_tags` is `list[str]`, so a fork can invent its own tags
+    and wire them to an interest domain via `company_tags:` in settings.yaml. These four
+    exist as named constants because the shipped companies.yaml and tests use them.
+    """
+
+    AI = "ai"
+    ROBOTICS = "robotics"
+    HEALTH_TECH = "health_tech"
+    BIG_TECH = "big_tech"
+
+
+_PUNCT = re.compile(r"[^a-z0-9]+")
+_COMPANY_SUFFIXES = re.compile(
+    r"\b(inc|incorporated|llc|ltd|limited|corp|corporation|co|company|technologies|"
+    r"technology|labs|lab|ai|holdings|group|plc|gmbh)\b"
+)
+
+
+def normalize_for_fingerprint(text: str) -> str:
+    """Lowercase, strip punctuation and collapse whitespace. Used for cross-source matching."""
+    return _PUNCT.sub(" ", text.lower()).strip()
+
+
+def normalize_company(name: str) -> str:
+    """Normalize a company name for fingerprinting.
+
+    Strips corporate suffixes so "Figure AI, Inc." and "Figure" fingerprint alike. This is
+    aggressive on purpose — the fingerprint is for spotting the same job in two feeds, and a
+    false merge there is cheaper than showing the same job twice. `company` keeps the
+    display name.
+    """
+    stripped = _COMPANY_SUFFIXES.sub(" ", normalize_for_fingerprint(name))
+    collapsed = " ".join(stripped.split())
+    # Don't let suffix-stripping erase the whole name (e.g. a company literally called "AI").
+    return collapsed or normalize_for_fingerprint(name)
+
+
+def normalize_title(title: str) -> str:
+    """Normalize a job title for fingerprinting.
+
+    Drops req IDs, bracketed year prefixes and location suffixes that vary between feeds:
+    "[2027] Software Engineer, Early Career (San Mateo) - REQ-123"
+      becomes "software engineer early career"
+    """
+    t = title.lower()
+    t = re.sub(r"\[[^\]]*\]", " ", t)  # [2027]
+    t = re.sub(r"\([^)]*\)", " ", t)  # (San Mateo)
+    t = re.sub(r"\b(req|requisition|job)[-\s#]*\w*\d+\w*\b", " ", t)  # req ids
+    t = re.sub(r"-\s*\w*\d{3,}\w*\s*$", " ", t)  # trailing numeric id
+    return " ".join(normalize_for_fingerprint(t).split())
+
+
+#: Requisition IDs as they appear in ATS URLs and fields: a letter prefix then digits,
+#: optionally with a repost suffix. Seen live: JR368047, JR368047-1, R0012117,
+#: JR2026129-1, REQ-26-1145-01.
+_REQ_ID_IN_URL = re.compile(r"(?<![A-Za-z0-9])((?:JR|R|REQ|JOB|REF)[-_]?\d{4,}(?:-\d{1,3})*)",
+                            re.IGNORECASE)
+#: An explicit ATS requisition field: letters, digits and separators, with enough digits
+#: to be an id rather than a word.
+_BARE_REQ_ID = re.compile(r"(?=(?:[^0-9]*[0-9]){4,})[A-Za-z0-9][A-Za-z0-9_-]{2,}")
+#: A trailing `-1`, `-02`, ... that marks a repost of the same requisition.
+_REPOST_SUFFIX = re.compile(r"-\d{1,3}$")
+
+
+def extract_req_id(*candidates: str | None) -> str | None:
+    """Pull a requisition ID out of an explicit field or a URL.
+
+    Checked in the order given, so an ATS's own `requisition_id` wins over a guess
+    parsed from the link.
+    """
+    for candidate in candidates:
+        if not candidate:
+            continue
+        text = str(candidate).strip()
+        # A short candidate is an explicit ATS field, not a URL — trust it as given, so
+        # long as it looks like an id. This is what accepts Greenhouse's
+        # "REQ-26-1145-01", whose digit groups are too short for the URL pattern.
+        if "/" not in text and len(text) <= 40 and _BARE_REQ_ID.fullmatch(text):
+            return text.upper()
+        match = _REQ_ID_IN_URL.search(text)
+        if match:
+            return match.group(1).upper()
+    return None
+
+
+def strip_repost_suffix(req_id: str | None) -> str | None:
+    """Drop a trailing `-1` / `-02` so a repost collapses onto the original.
+
+    Salesforce posts the same role as `JR368047` and `JR368047-1`; stripping the suffix
+    is what lets those merge. Only applied within one company, so the blast radius of a
+    coincidental match is small.
+    """
+    if not req_id:
+        return None
+    stripped = _REPOST_SUFFIX.sub("", req_id.strip().upper())
+    # Don't strip away the whole id, and keep at least the letters plus some digits.
+    return stripped if any(ch.isdigit() for ch in stripped) else req_id.strip().upper()
+
+
+def req_fingerprint(company: str, req_id: str | None) -> str | None:
+    """Merge key for `(company, requisition)`. None when there's no usable req id."""
+    base = strip_repost_suffix(req_id)
+    if not base:
+        return None
+    return hashlib.sha256(
+        f"{normalize_company(company)}|req|{base}".encode()
+    ).hexdigest()[:16]
+
+
+def make_job_id(source: Source | str, source_id: str) -> str:
+    """Stable per-source id. Same posting from the same source always hashes the same."""
+    return hashlib.sha256(f"{source}:{source_id}".encode()).hexdigest()[:16]
+
+
+def make_fingerprint(company: str, title: str, location: str = "") -> str:
+    """Cross-source identity: normalized company + title. **Location is deliberately not
+    part of it.**
+
+    One role posted in several cities is one job to apply to, not three. Including a
+    location hint split them: Harvey's "Creative AI Engineer" appeared twice (SF and
+    NY-remote) and the same OpenAI role appeared once per office. The merge now unions the
+    locations onto a single record (see `freshness.merge_duplicate`), which is both how the
+    user wants to read the digest and what makes the "never show the same job twice"
+    guarantee in actually hold.
+
+    `location` is accepted and ignored so existing call sites keep working.
+    """
+    del location  # intentionally not part of the identity
+    basis = f"{normalize_company(company)}|{normalize_title(title)}"
+    return hashlib.sha256(basis.encode()).hexdigest()[:16]
+
+
+def utcnow() -> datetime:
+    return datetime.now(timezone.utc)
+
+
+class SourceRef(BaseModel):
+    """A secondary sighting of the same job, kept when a duplicate is merged (DESIGN.md §1)."""
+
+    source: Source
+    url: str | None = None
+    posted_at: datetime | None = None
+    date_trust: DateTrust = DateTrust.UNKNOWN
+
+
+class Job(BaseModel):
+    """One normalized job posting."""
+
+    # Identity
+    id: str
+    source: Source
+    source_id: str
+    fingerprint: str
+
+    # Company
+    company: str
+    company_tags: list[str] = Field(default_factory=list)
+
+    # Role
+    title: str
+    location_raw: str = ""
+    locations: list[str] = Field(default_factory=list)
+    is_remote: bool = False
+    is_us: bool | None = None
+
+    # Dates — see DateTrust
+    posted_at: datetime | None = None
+    posted_at_source: str | None = None
+    date_trust: DateTrust = DateTrust.UNKNOWN
+    first_seen_at: datetime = Field(default_factory=utcnow)
+
+    # Compensation
+    comp_min: float | None = None
+    comp_max: float | None = None
+    comp_text: str | None = None
+
+    # Links and content
+    url: str
+    apply_url: str | None = None
+    description_text: str = ""
+
+    # Provenance / quality
+    also_seen_in: list[SourceRef] = Field(default_factory=list)
+    board_slug: str | None = None
+    #: The employer's own requisition ID, when we can find one. Used to merge reposts of
+    #: the same req (see req_fingerprint).
+    req_id: str | None = None
+
+    @property
+    def req_key(self) -> str | None:
+        return req_fingerprint(self.company, self.req_id)
+
+    @field_validator("posted_at", "first_seen_at", mode="after")
+    @classmethod
+    def _ensure_tz(cls, v: datetime | None) -> datetime | None:
+        """Keep every datetime timezone-aware so age arithmetic can never raise."""
+        if v is not None and v.tzinfo is None:
+            return v.replace(tzinfo=timezone.utc)
+        return v
+
+    @property
+    def description_missing(self) -> bool:
+        """True when there is no real description to screen against.
+
+        Per the user's decision, such a job may appear in the digest but never takes a
+        deep-analysis slot on a title alone, and is tagged "title-only" in the email.
+        """
+        return len(self.description_text.strip()) < 200
+
+    @property
+    def location_summary(self) -> str:
+        """All locations this role was posted in, for the digest line."""
+        if self.locations:
+            return " | ".join(self.locations)
+        return self.location_raw or "location unknown"
+
+    @property
+    def effective_date(self) -> datetime:
+        """The date to measure age from: the posting date, else when we first saw it."""
+        return self.posted_at or self.first_seen_at
+
+    def __str__(self) -> str:
+        return f"{self.company} — {self.title} ({self.location_raw or 'location unknown'})"
+
+
+class FilterOutcome(BaseModel):
+    """Why a job was dropped, for the `--explain` funnel."""
+
+    job_id: str
+    company: str
+    title: str
+    stage: str
+    reason: str
+
+
+class SourceError(BaseModel):
+    """A source that failed, so the digest footer can report it."""
+
+    source: Source
+    target: str
+    error: str

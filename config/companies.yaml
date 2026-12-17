@@ -1,0 +1,97 @@
+# Target companies — STARTER LIST. Edit freely: prune, add, re-tag.
+#
+# This list was written from general knowledge and is NOT verified for current
+# hiring status, acquisitions, or which job system each company uses.
+# The `discover` command (see SPEC.md) checks Greenhouse / Lever / Ashby for each
+# company and saves the board it finds in data/boards.json. Companies with no
+# public board (Workday / custom portals — usually big companies) are covered
+# through JSearch employer queries instead.
+#
+# Fields:
+#   name:     display name
+#   tags:     any of [ai, robotics, health_tech, big_tech] — used for the interest bonus
+#   slug:     optional board slug if you already know it (e.g. "anthropic")
+#   ats:      optional: greenhouse | lever | ashby | other  (other = use JSearch only)
+
+companies:
+  # ---------- AI: labs, infra, applied AI ----------
+  - {name: Anthropic, tags: [ai]}
+  - {name: OpenAI, tags: [ai]}
+  - {name: Scale AI, tags: [ai]}
+  - {name: Databricks, tags: [ai]}
+  - {name: Perplexity, tags: [ai]}
+  - {name: Glean, tags: [ai], slug: gleanwork, ats: greenhouse}
+  - {name: Harvey, tags: [ai]}
+  - {name: Sierra, tags: [ai]}
+  - {name: Decagon, tags: [ai]}
+  - {name: Cognition, tags: [ai]}
+  # `discover` matches ashby/cursor, but that board belongs to an unrelated company
+  # (life-sciences field roles). `anysphere` was probed on Greenhouse, Lever and Ashby
+  # (incl. case variants) and does not exist, so JSearch covers this one.
+  - {name: Anysphere (Cursor), tags: [ai], ats: other}
+  - {name: Replit, tags: [ai]}
+  - {name: Baseten, tags: [ai]}
+  - {name: Together AI, tags: [ai]}
+  - {name: Fireworks AI, tags: [ai]}
+  - {name: Modal, tags: [ai]}
+  - {name: Pinecone, tags: [ai]}
+  - {name: LangChain, tags: [ai]}
+  - {name: Hebbia, tags: [ai], ats: other}
+  - {name: Character.AI, tags: [ai]}
+  - {name: Snorkel AI, tags: [ai]}
+
+  # ---------- Robotics, autonomy, embodied AI ----------
+  - {name: Physical Intelligence, tags: [robotics, ai]}
+  - {name: Figure AI, tags: [robotics, ai]}
+  - {name: 1X Technologies, tags: [robotics, ai]}
+  - {name: Skild AI, tags: [robotics, ai], ats: other}
+  - {name: Dyna Robotics, tags: [robotics, ai]}
+  - {name: The Bot Company, tags: [robotics, ai]}
+  - {name: Collaborative Robotics, tags: [robotics, ai], slug: Cobot, ats: ashby}
+  - {name: Dexterity, tags: [robotics, ai]}
+  - {name: Field AI, tags: [robotics, ai]}
+  - {name: Agility Robotics, tags: [robotics]}
+  - {name: Bear Robotics, tags: [robotics], ats: other}
+  - {name: Applied Intuition, tags: [robotics, ai]}
+  - {name: Waymo, tags: [robotics, ai]}
+  - {name: Zoox, tags: [robotics, ai]}
+  - {name: Nuro, tags: [robotics, ai]}
+  - {name: Aurora Innovation, tags: [robotics, ai], ats: other}
+  - {name: Tesla, tags: [robotics, ai, big_tech], ats: other}
+
+  # ---------- Health tech, med tech, bio + AI ----------
+  - {name: Abridge, tags: [health_tech, ai]}
+  - {name: Ambience Healthcare, tags: [health_tech, ai]}
+  - {name: Hippocratic AI, tags: [health_tech, ai], ats: other}
+  - {name: OpenEvidence, tags: [health_tech, ai]}
+  - {name: Suki AI, tags: [health_tech, ai]}
+  - {name: Notable, tags: [health_tech, ai]}
+  - {name: Commure, tags: [health_tech, ai]}
+  - {name: Akasa, tags: [health_tech, ai]}
+  - {name: Viz.ai, tags: [health_tech, ai], ats: other}
+  - {name: Tempus AI, tags: [health_tech, ai], ats: other}
+  - {name: Color Health, tags: [health_tech]}
+  - {name: Freenome, tags: [health_tech, ai]}
+  - {name: GRAIL, tags: [health_tech], ats: other}
+  - {name: Insitro, tags: [health_tech, ai]}
+  - {name: Chai Discovery, tags: [health_tech, ai]}
+  - {name: Xaira Therapeutics, tags: [health_tech, ai]}
+  - {name: Arc Institute, tags: [health_tech, ai]}
+  - {name: Benchling, tags: [health_tech]}
+  - {name: Verily, tags: [health_tech, ai], ats: other}
+  - {name: Neuralink, tags: [health_tech, robotics]}
+  - {name: Intuitive Surgical, tags: [health_tech, robotics], ats: other}
+  - {name: PROCEPT BioRobotics, tags: [health_tech, robotics], ats: other}
+  - {name: Genentech, tags: [health_tech], ats: other}
+  - {name: Gilead Sciences, tags: [health_tech], ats: other}
+  - {name: Kaiser Permanente, tags: [health_tech], ats: other}
+
+  # ---------- Big tech / large new-grad programs (JSearch only) ----------
+  - {name: Google, tags: [big_tech, ai], ats: other}
+  - {name: Meta, tags: [big_tech, ai], ats: other}
+  - {name: Apple, tags: [big_tech, ai], ats: other}
+  - {name: NVIDIA, tags: [big_tech, ai, robotics], ats: other}
+  - {name: Microsoft, tags: [big_tech, ai], ats: other}
+  - {name: Salesforce, tags: [big_tech, ai], ats: other}
+  - {name: Roblox, tags: [big_tech]}
+  - {name: Snowflake, tags: [big_tech, ai]}

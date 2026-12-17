@@ -1,0 +1,26 @@
+JOB RADAR — {{ date_label }}
+{{ described|length }} job{{ '' if described|length == 1 else 's' }} posted in the last {{ max_age }} days{% if title_only %} · {{ title_only|length }} title-only{% endif %}
+
+{{ '=' * 72 }}
+{% for s in described %}
+{{ loop.index }}. {{ s.job.company }} — {{ s.job.title }} · {{ s.score }}
+   {{ s.job.location_summary }}{% if s.job.is_remote %} (remote){% endif %} · {{ ages[s.job.id] }} · {{ s.job.comp_text or 'comp n/a' }}{{ tag_text(s) }}
+   {{ s.screen.one_line }} · Resume: {{ resume_labels.get(s.screen.recommended_resume, s.screen.recommended_resume) }}
+   {{ s.job.apply_url or s.job.url }}
+{% endfor %}
+{% if not described %}
+Nothing new today.
+{% if zero_reason %}{{ zero_reason }}{% else %}No job posted in the last {{ max_age }} days cleared a score of {{ min_score }}.{% endif %}
+{% endif %}
+{% if title_only %}
+{{ '-' * 72 }}
+TITLE-ONLY — CHECK BEFORE APPLYING
+No description was available, so these were scored from title and company alone.
+{% for s in title_only %}
+{{ loop.index }}. {{ s.job.company }} — {{ s.job.title }} · {{ s.score }}
+   {{ s.job.location_summary }} · {{ ages[s.job.id] }} · {{ s.job.comp_text or 'comp n/a' }} · Resume: {{ resume_labels.get(s.screen.recommended_resume, s.screen.recommended_resume) }}
+   {{ s.job.apply_url or s.job.url }}
+{% endfor %}
+{% endif %}
+{{ '=' * 72 }}
+{{ footer_line }}
