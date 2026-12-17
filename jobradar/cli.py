@@ -755,8 +755,9 @@ def send_test(to_addr: str | None) -> None:
 def deep_cmd(job_id: str, as_json: bool) -> None:
     """Deep-analyze one job on demand, by id or unique prefix.
 
-    `top_n_deep` is 3 because deep analysis is the cost driver. This is how you get the
-    full treatment for a worth-a-look entry without raising that for every run.
+    The daily run ships with `top_n_deep: 0` because deep analysis is the cost driver, so
+    the email is a finder. This is how you get the full treatment for one entry that looks
+    worth it, without turning it on for every job in every run.
     """
     settings = load_settings()
     companies = load_companies()
