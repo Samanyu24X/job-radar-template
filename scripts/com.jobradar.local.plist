@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.jobradar.local</string>
+
+  <!-- Runs the pipeline on THIS machine. This is the default daily trigger: a fork's
+       Actions checkout has no config/profile.md (it is gitignored), so the dispatch route
+       cannot screen anything. See SCHEDULING.md.
+
+       Install (the script must live outside the repo AND outside ~/Desktop, ~/Documents
+       and ~/Downloads — macOS TCC denies a LaunchAgent access to those):
+         mkdir -p ~/.local/bin
+         cp scripts/run-local.sh ~/.local/bin/jobradar-run.sh
+         chmod +x ~/.local/bin/jobradar-run.sh
+         cp scripts/com.jobradar.local.plist ~/Library/LaunchAgents/
+         # replace YOUR_USERNAME and the JOBRADAR_DIR path below, then:
+         launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.jobradar.local.plist
+
+       Check it without waiting for the schedule:
+         launchctl kickstart -k gui/$(id -u)/com.jobradar.local
+         tail -f ~/Library/Logs/jobradar-run.log -->
+  <key>ProgramArguments</key>
+  <array>
+    <string>/Users/YOUR_USERNAME/.local/bin/jobradar-run.sh</string>
+  </array>
+
+  <!-- Set here so the installed script needs no editing. Must be the repo checkout. -->
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>JOBRADAR_DIR</key>
+    <string>/Users/YOUR_USERNAME/path/to/job-radar-template</string>
+  </dict>
+
+  <!-- Local time, so this follows PST/PDT without edits. Two firings: the send itself,
+       and an afternoon retry for a day the Mac was asleep at the first one.
+       `--only-if-due` makes the second a no-op once the digest has gone out, so the
+       redundancy is free.
+
+       launchd replays a StartCalendarInterval missed while ASLEEP on the next wake
+       (coalescing several missed firings into one), so a closed lid only delays the
+       digest. A firing missed while the Mac was powered OFF is lost — that is the one
+       gap the GitHub cron backup would cover, if you set it up. -->
+  <key>StartCalendarInterval</key>
+  <array>
+    <dict>
+      <key>Hour</key><integer>12</integer>
+      <key>Minute</key><integer>0</integer>
+    </dict>
+    <dict>
+      <key>Hour</key><integer>16</integer>
+      <key>Minute</key><integer>30</integer>
+    </dict>
+  </array>
+
+  <!-- The script keeps its own timestamped log; these catch anything it cannot, such as
+       a bad interpreter path or a TCC denial. -->
+  <key>StandardOutPath</key>
+  <string>/Users/YOUR_USERNAME/Library/Logs/jobradar-run.out.log</string>
+  <key>StandardErrorPath</key>
+  <string>/Users/YOUR_USERNAME/Library/Logs/jobradar-run.err.log</string>
+
+  <!-- Never at load: bootstrapping this should not fire a real send. -->
+  <key>RunAtLoad</key>
+  <false/>
+</dict>
+</plist>

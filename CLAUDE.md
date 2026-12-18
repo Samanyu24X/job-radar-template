@@ -193,8 +193,19 @@ here.
 
 ## Scheduling
 
-**The local trigger is primary; GitHub's cron is a backup.** This is not a preference — it
-is a measured finding, and `SCHEDULING.md` has the detail. In short:
+**The pipeline runs locally; Actions cannot run it as shipped.** `config/profile.md` and
+`config/resumes/` are gitignored, so a fork's Actions checkout has no profile and
+`load_profile()` raises before any screening. This is true of the crons *and* of a
+`workflow_dispatch` fired from a laptop — dispatching only asks GitHub to run, and GitHub
+has nothing to run against. `scripts/run-local.sh` + `com.jobradar.local.plist` are the
+default; `trigger-digest.sh` + `com.jobradar.daily.plist` are the dispatch pair, kept for
+forks that commit their config to a *private* repo.
+
+This caught a real first user: they followed SCHEDULING.md, got `FileNotFoundError` in CI,
+and ran locally instead. If you are tempted to recommend the Actions route, say what it
+requires first. **Never suggest un-ignoring the config on a public fork.**
+
+The cron timing findings below still stand, and `SCHEDULING.md` has the detail. In short:
 
 GitHub's `schedule` event fires, but on a low-traffic repo it can run **6–11 hours late**,
 and GitHub's own docs name the cause: "High load times include the start of every hour. To

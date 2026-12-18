@@ -195,10 +195,15 @@ constraint, not the per-run one. `jobradar budget` shows where things stand.
 
 ## Running it daily
 
-**Read [SCHEDULING.md](SCHEDULING.md) first.** GitHub's scheduler runs 6-11 hours late on a
-low-traffic repo, so a cron here cannot deliver at an hour you pick. The working setup is a
-local trigger (launchd, a systemd timer, any always-on box) firing `workflow_dispatch`, with
-the crons in `daily.yml` as a backup aimed at where a *delayed* run would land.
+**Read [SCHEDULING.md](SCHEDULING.md) first.** The digest runs on **your machine**, not in
+CI: `config/profile.md` and `config/resumes/` are gitignored, so an Actions checkout has
+nothing to score you against and fails before screening. `scripts/run-local.sh` plus
+`scripts/com.jobradar.local.plist` run it under launchd; a systemd timer or crontab works
+the same way.
+
+GitHub's scheduler is also 6-11 hours late on a low-traffic repo, so a cron here cannot
+deliver at an hour you pick. The Actions route is still available, but only if you commit
+your config to a *private* fork or inject it from secrets — SCHEDULING.md covers both.
 
 `--only-if-due` is what makes multiple triggers safe: it proceeds only past
 `run.earliest_send_hour_local`, and only if today's digest hasn't already gone out. So a
