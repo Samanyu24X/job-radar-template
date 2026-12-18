@@ -1,4 +1,4 @@
-"""Freshness, date trust and cross-source precedence (SPEC §3.1).
+"""Freshness, date trust and cross-source precedence.
 
 The scenario these tests exist for: a job has been open on the company's board for a month,
 an aggregator re-lists it today, and the aggregator's "posted today" must not win.
@@ -90,7 +90,7 @@ class TestWording:
         assert "stale" not in age_label(job_factory(days_old=2), 7, now)
 
     def test_every_job_gets_a_label(self, job_factory, now):
-        """SPEC §6: every digest entry shows an age, with no exceptions."""
+        """Every digest entry shows an age, with no exceptions."""
         cases = [
             job_factory(days_old=0),
             job_factory(days_old=99),

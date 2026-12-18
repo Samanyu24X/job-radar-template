@@ -281,6 +281,10 @@ class FilterSettings(_Base):
     #: happens to contain an excluded word isn't thrown out for it. See
     #: filters.strip_exceptions.
     title_exclude_exceptions: list[str] = Field(default_factory=list)
+    #: Employers to drop before any LLM call, matched whole-word against the company name
+    #: so "Anduril" also catches "Anduril Industries". A hard skip in profile.md only works
+    #: if the screener sees the job, which costs a call per posting; this does not.
+    company_exclude: list[str] = Field(default_factory=list)
     level_hints_boost: list[str] = Field(default_factory=list)
     max_required_years: int = 2
     comp_floor_usd: float = 100_000

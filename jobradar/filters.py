@@ -232,8 +232,8 @@ class FilterStats:
         # True pipeline order, so the funnel reads as what actually happened: dedupe runs
         # before filtering, and the description-dependent filters run last.
         order = [
-            "cross_source_duplicate", "already_emailed", "title", "location", "lookback",
-            "required_years", "comp_floor",
+            "cross_source_duplicate", "already_emailed", "company_exclude", "title",
+            "location", "lookback", "required_years", "comp_floor",
         ]
         lines = [f"  fetched{'.' * 22} {self.fetched:>5}"]
         running = self.fetched
@@ -254,8 +254,29 @@ class FilterStats:
         return "\n".join(lines)
 
 
+def check_company_exclude(job: Job, settings: Settings) -> str | None:
+    """Drop an employer outright, before any LLM call.
+
+    Aggregator feeds carry ordinary titles — "Software Engineer, New Grad" — from employers
+    someone will not work for on principle. The title and location filters pass them, so
+    without this the cheap screener has to recognise the company, at a call per posting.
+
+    Matched whole-word against the company name, so "Anduril" also catches "Anduril
+    Industries" without "Palantir" matching an unrelated "Palantir Foundry Consultant" at
+    some other employer.
+    """
+    terms = settings.filters.company_exclude
+    if not terms:
+        return None
+    hit = matched_terms(job.company, terms)
+    if hit:
+        return f"company excluded: {hit[0]}"
+    return None
+
+
 #: Filters that need no description — cheap, run before any detail fetch.
 PRE_DETAIL_CHECKS = (
+    ("company_exclude", check_company_exclude),
     ("title", check_title),
     ("location", check_location),
     ("lookback", check_lookback),

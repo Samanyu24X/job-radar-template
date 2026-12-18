@@ -23,6 +23,9 @@ the employer's industry. They are what the candidate has said they care about:
 
 Leave a flag off when you are unsure. A wrong flag quietly adds points to the wrong job.
 
+Write `one_line` **to the candidate, in the second person** — "serving isn't on your
+resume", not "I lack serving experience". You are advising them, not speaking as them.
+
 ## User (one job per call, or a small batch of jobs with one result per job)
 <job id="{{job_id}}">
 Company: {{company}} (tags: {{tags}})
@@ -52,7 +55,7 @@ Return only JSON that matches this schema:
   },
   "recommended_resume": "one of the resume keys listed above",
   "flags": ["<any of the domain flags below>", "early_start", "late_start", "gpa_required", "cover_letter_required", "cover_letter_optional", "comp_not_listed", "relocation_needed", "description_missing", "heavy_travel"],
-  "one_line": "≤ 25 words: why this is or isn't a fit"
+  "one_line": "≤ 25 words, second person (\"your\", \"you\"), never first: why this is or isn't a fit"
 }
 ```
 

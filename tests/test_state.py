@@ -1,4 +1,4 @@
-"""State and dedupe semantics (SPEC §7).
+"""State and dedupe semantics.
 
 These tests carry the weight that a dry run used to: because `run` no longer writes state
 by default, dedupe correctness is proven here rather than by running the pipeline twice.
@@ -235,7 +235,7 @@ class TestShownSuppression:
     """Worth-a-look entries count as shown.
 
     A one-liner you read is still a job you've seen; repeating it tomorrow is exactly
-    what SPEC §1's "never show the same job twice" rules out. The status records *how*
+    what "never show the same job twice" rules out. The status records *how*
     the job was presented — full card vs one-liner — but both suppress.
     """
 

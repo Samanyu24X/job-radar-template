@@ -26,7 +26,7 @@ class TestGreenhouse:
         assert job.board_slug == "anthropic"
 
     def test_uses_first_published_not_updated_at(self, greenhouse_payload):
-        """`updated_at` moves on every edit; using it would fake freshness (SPEC §3.1)."""
+        """`updated_at` moves on every edit; using it would manufacture fake freshness."""
         entry = dict(greenhouse_payload["jobs"][0])
         entry["first_published"] = "2026-10-01T00:00:00-04:00"
         entry["updated_at"] = "2026-11-19T00:00:00-04:00"

@@ -82,7 +82,7 @@ llm:
   # Starts at 1 in this template. Bump it whenever you change prompts/screen.md, the
   # `interest_bonus.domains` flag vocabulary, or anything else that would make a stored
   # screen result stale.
-  screen_version: 1
+  screen_version: 2
 
   usage:
     # PRIMARY BUDGET. Set this to your monthly spend limit from claude.ai →
@@ -166,6 +166,11 @@ filters:                           # code-level filters run BEFORE any LLM call
   # (security engineering is real SWE here), `partner` (would drop Baseten's
   # "Software Engineer - Partner Platform"), `associate` (some firms use it for new
   # grads), `ii` (too ambiguous).
+  # Employers to drop before any LLM call, matched whole-word so "Anduril" also catches
+  # "Anduril Industries". Use this for a principled no: aggregator feeds carry ordinary
+  # titles from them, so otherwise the screener pays a call each to recognise the company.
+  # A hard-skip line in profile.md cannot help — it only applies once a job is screened.
+  company_exclude: []
   level_hints_boost: ["new grad", "new graduate", "early career", "university grad", "entry level", "2027", "0-2 years", "recent graduate"]
   max_required_years: 2
   comp_floor_usd: 100000           # base salary; postings with no comp listed are NOT filtered out

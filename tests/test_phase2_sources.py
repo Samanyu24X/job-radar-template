@@ -194,7 +194,7 @@ class TestJSearchParsing:
         assert job.description_text
 
     def test_dates_are_fuzzy_not_exact(self, jsearch_payload):
-        """An aggregator timestamp reflects indexing, not publication (SPEC §3.1)."""
+        """An aggregator timestamp reflects indexing, not publication."""
         for job in JSearchSource.parse(jsearch_payload):
             if job.posted_at:
                 assert job.date_trust is DateTrust.FUZZY

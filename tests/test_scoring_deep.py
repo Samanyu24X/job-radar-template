@@ -233,7 +233,7 @@ class TestSelection:
         assert len(deep) == settings.run.top_n_deep
 
     def test_stale_job_cannot_take_a_deep_slot(self, settings, job_factory, now):
-        """SPEC §3.1: stale is demoted, not excluded — it may appear, not take a slot."""
+        """Stale is demoted, not excluded — it may appear, but not take a deep slot."""
         stale = self._scored(
             settings, job_factory, now, source_id="s", title="Software Engineer",
             days_old=40,

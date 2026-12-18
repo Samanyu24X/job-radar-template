@@ -412,3 +412,41 @@ class TestCustomInterestDomains:
         s = self._settings([])
         assert s.interest_bonus.flags == []
         assert s.interest_bonus.tag_triggers == {}
+
+
+class TestTheFixturePersonaStaysInStep:
+    """`conftest.FIXTURE_RESUMES` is a hand-maintained copy of the example persona.
+
+    It exists so that renaming your own resumes cannot break the suite. The cost is that
+    it can drift from `tests/fixtures/config/resumes/`, and nothing would notice until a
+    collection-time FileNotFoundError in an unrelated test.
+
+    Deliberately checks only the fixtures against each other. Asserting them against the
+    shipped `config/settings.yaml` would put the coupling straight back.
+    """
+
+    def test_every_fixture_resume_file_exists(self):
+        from tests.conftest import FIXTURE_RESUMES, PROFILE_DIR
+
+        for resume in FIXTURE_RESUMES:
+            path = PROFILE_DIR / "resumes" / resume.file
+            assert path.is_file(), (
+                f"FIXTURE_RESUMES names {resume.file!r}, which is not in {PROFILE_DIR}"
+                f"/resumes/ — the `profile` fixture will fail at collection"
+            )
+
+    def test_every_fixture_resume_file_is_used(self):
+        """The other direction: an orphan file means the list was edited and the dir wasn't."""
+        from tests.conftest import FIXTURE_RESUMES, PROFILE_DIR
+
+        on_disk = {p.name for p in (PROFILE_DIR / "resumes").glob("*.md")}
+        named = {r.file for r in FIXTURE_RESUMES}
+        assert on_disk == named, f"on disk but unused: {sorted(on_disk - named)}"
+
+    def test_the_fixture_profile_loads(self):
+        """The end state the two checks above exist to protect."""
+        from tests.conftest import FIXTURE_RESUMES, PROFILE_DIR
+
+        loaded = load_profile(PROFILE_DIR, FIXTURE_RESUMES)
+        assert [r.key for r in loaded.resumes] == [r.key for r in FIXTURE_RESUMES]
+        assert all(r.text.strip() for r in loaded.resumes)

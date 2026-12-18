@@ -153,6 +153,19 @@ uv run jobradar llm-check        # screens ONE small batch and reports usage
 Real token counts and a cost estimate for a single batch — the honest way to judge what a
 full run costs before you make one.
 
+### What the first run will and won't cover
+
+`run.max_jobs_to_screen` (150 by default) caps how many survivors get screened, and it keeps
+the **newest**. On a first run that is usually ~1,800 survivors, so recent aggregator
+postings fill the cap and older roles at your target companies go unscreened. That is not a
+misconfiguration and it evens out: later runs only see what is new, so the cap stops binding
+after a few days.
+
+To reach the older roles sooner, raise `run.max_jobs_to_screen` for a run or two — that is
+the only thing that screens them, and it costs roughly one call per `batch_size` extra jobs.
+(`jobradar backlog-report` won't help here: it re-renders jobs that were *already* screened,
+so it can only show you what the cap already let through.)
+
 ### Then the real thing
 
 ```bash

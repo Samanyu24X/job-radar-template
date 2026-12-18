@@ -1,4 +1,4 @@
-"""Code-level filters (SPEC §4).
+"""Code-level filters.
 
 Heavy on the whole-word cases, because substring matching fails in ways that are invisible:
 the digest just gets quietly worse and there is nothing to see.
@@ -6,11 +6,15 @@ the digest just gets quietly worse and there is nothing to see.
 
 from __future__ import annotations
 
+import pytest
+
 from jobradar.filters import (
+    PRE_DETAIL_CHECKS,
     FilterStats,
     apply_post_detail,
     apply_pre_detail,
     check_comp_floor,
+    check_company_exclude,
     check_location,
     check_lookback,
     check_required_years,
@@ -265,7 +269,7 @@ class TestRequiredYears:
         assert check_required_years(job, settings) is None
 
     def test_ambiguous_description_passes_through(self, settings, job_factory):
-        """SPEC §4: "be conservative — if unsure, let it through to the LLM"."""
+        """Be conservative: if unsure, let it through to the LLM."""
         job = job_factory(description="Experience with distributed systems. " * 20)
         assert check_required_years(job, settings) is None
 
@@ -392,3 +396,51 @@ class TestSortAndCap:
         fresh = [job_factory(source_id=f"f{i}", days_old=1) for i in range(5)]
         out = sort_and_cap(stale + fresh, settings, now=now)
         assert all(j.source_id.startswith("f") for j in out[:5])
+
+
+class TestCompanyExclude:
+    """Dropping an employer outright, before any LLM call.
+
+    The need came from a real first run: defence employers arrived through SimplifyJobs
+    with ordinary titles like "Software Engineer New Grad", so every code filter passed
+    them and only the screener could tell — at one call per posting.
+    """
+
+    @pytest.fixture
+    def settings(self, settings):
+        return settings.model_copy(deep=True, update={
+            "filters": settings.filters.model_copy(
+                update={"company_exclude": ["Anduril", "Shield AI"]}
+            ),
+        })
+
+    def test_an_excluded_company_is_dropped(self, settings, job_factory):
+        job = job_factory(company="Anduril")
+        assert check_company_exclude(job, settings) is not None
+
+    def test_the_match_is_whole_word_but_not_whole_name(self, settings, job_factory):
+        """"Anduril" must catch "Anduril Industries" — people write the short name."""
+        assert check_company_exclude(job_factory(company="Anduril Industries"), settings)
+        assert check_company_exclude(job_factory(company="Shield AI, Inc."), settings)
+
+    def test_a_substring_of_a_longer_word_is_not_a_match(self, settings, job_factory):
+        """Whole-word, so an unrelated employer sharing a prefix survives."""
+        assert check_company_exclude(job_factory(company="Andurilium Labs"), settings) is None
+
+    def test_other_companies_survive(self, settings, job_factory):
+        assert check_company_exclude(job_factory(company="Anthropic"), settings) is None
+
+    def test_an_empty_list_drops_nothing(self, settings, job_factory):
+        bare = settings.model_copy(deep=True, update={
+            "filters": settings.filters.model_copy(update={"company_exclude": []}),
+        })
+        assert check_company_exclude(job_factory(company="Anduril"), bare) is None
+
+    def test_the_reason_names_the_term_that_matched(self, settings, job_factory):
+        reason = check_company_exclude(job_factory(company="Anduril Industries"), settings)
+        assert "Anduril" in reason
+
+    def test_it_runs_before_the_title_filter(self):
+        """Ordering is the point: it must cost nothing, so it goes first in the chain."""
+        stages = [name for name, _ in PRE_DETAIL_CHECKS]
+        assert stages.index("company_exclude") < stages.index("title")
