@@ -38,31 +38,34 @@ def _scored(settings, job_factory, **over):
 
 
 class TestInterestBonusCap:
-    def test_total_is_capped(self, settings, job_factory):
+    def test_total_is_capped(self, example_settings, job_factory):
         """Uncapped this reached +5.5 and pinned domain_interest at 10."""
         job = job_factory()
         job.company_tags = [CompanyTag.ROBOTICS, CompanyTag.HEALTH_TECH]
         screen = _screen(flags=["ai_core", "robotics", "health_tech"])
-        applied = interest_bonus_for(job, screen, settings)
-        assert sum(applied.values()) == pytest.approx(settings.interest_bonus.max_total)
+        applied = interest_bonus_for(job, screen, example_settings)
+        assert sum(applied.values()) == pytest.approx(example_settings.interest_bonus.max_total)
 
-    def test_components_still_add_up_to_the_capped_total(self, settings, job_factory):
+    def test_components_still_add_up_to_the_capped_total(self, example_settings, job_factory):
         job = job_factory()
         job.company_tags = [CompanyTag.ROBOTICS, CompanyTag.HEALTH_TECH]
         applied = interest_bonus_for(
-            job, _screen(flags=["ai_core", "robotics", "health_tech"]), settings,
+            job, _screen(flags=["ai_core", "robotics", "health_tech"]), example_settings,
         )
         assert len(applied) == 3
         assert all(v > 0 for v in applied.values())
 
-    def test_a_single_bonus_under_the_cap_is_untouched(self, settings, job_factory):
-        applied = interest_bonus_for(job_factory(), _screen(flags=["health_tech"]), settings)
-        assert applied == {"health_tech": settings.interest_bonus.points_for("health_tech")}
+    def test_a_single_bonus_under_the_cap_is_untouched(self, example_settings, job_factory):
+        applied = interest_bonus_for(
+            job_factory(), _screen(flags=["health_tech"]), example_settings,
+        )
+        points = example_settings.interest_bonus.points_for("health_tech")
+        assert applied == {"health_tech": points}
 
-    def test_bonus_cannot_outweigh_skills(self, settings, job_factory):
+    def test_bonus_cannot_outweigh_skills(self, example_settings, job_factory):
         """The whole point: interest tilts a close call, it doesn't overrule skills."""
         weak_skills_high_interest = _scored(
-            settings, job_factory, source_id="a", title="Robotics Engineer New Grad",
+            example_settings, job_factory, source_id="a", title="Robotics Engineer New Grad",
             screen={"scores": {**dict.fromkeys(MODEL_SCORE_FIELDS, 5),
                                "skills_experience": 1, "domain_interest": 9}},
         )
@@ -70,7 +73,7 @@ class TestInterestBonusCap:
             CompanyTag.ROBOTICS, CompanyTag.HEALTH_TECH,
         ]
         strong_skills = _scored(
-            settings, job_factory, source_id="b", title="Software Engineer New Grad",
+            example_settings, job_factory, source_id="b", title="Software Engineer New Grad",
             screen={"scores": {**dict.fromkeys(MODEL_SCORE_FIELDS, 5),
                                "skills_experience": 9, "domain_interest": 4}},
         )

@@ -17,6 +17,8 @@ from dataclasses import dataclass
 from email.message import EmailMessage
 from email.utils import formataddr, formatdate, make_msgid
 
+import certifi
+
 from .config import Settings, env
 
 logger = logging.getLogger(__name__)
@@ -102,7 +104,11 @@ def send_email(
     raw = message.as_bytes()
 
     try:
-        context = ssl.create_default_context()
+        # certifi's bundle, not the system store: python.org's macOS builds ship with no
+        # CA bundle until 'Install Certificates.command' is run, which fails STARTTLS
+        # with CERTIFICATE_VERIFY_FAILED. httpx already verifies against certifi, so the
+        # job fetches worked while the mailer did not.
+        context = ssl.create_default_context(cafile=certifi.where())
         with smtplib.SMTP(SMTP_HOST, SMTP_PORT, timeout=timeout) as smtp:
             smtp.ehlo()
             smtp.starttls(context=context)
@@ -119,10 +125,18 @@ def send_email(
     except smtplib.SMTPException as exc:
         raise MailerError(f"SMTP error while sending: {type(exc).__name__}: {exc}") from exc
     except OSError as exc:
-        raise MailerError(
-            f"Could not reach {SMTP_HOST}:{SMTP_PORT} — {exc}. "
-            f"Check network access from this machine or runner."
-        ) from exc
+        # SSLCertVerificationError is an OSError, so it lands here too. Telling someone
+        # with a working network to check it sends them the wrong way.
+        if isinstance(exc, ssl.SSLCertVerificationError):
+            hint = (
+                "This is a TLS certificate problem, not a network one: the server's "
+                "certificate could not be verified against the certifi CA bundle. Update "
+                "certifi, and if a proxy or antivirus intercepts TLS on this network, "
+                "trust its root certificate."
+            )
+        else:
+            hint = "Check network access from this machine or runner."
+        raise MailerError(f"Could not reach {SMTP_HOST}:{SMTP_PORT} — {exc}. {hint}") from exc
 
     logger.info("sent %r to %s", subject, message["To"])
     return SendResult(

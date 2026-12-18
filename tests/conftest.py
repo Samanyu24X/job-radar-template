@@ -17,7 +17,15 @@ from pathlib import Path
 
 import pytest
 
-from jobradar.config import Settings, load_companies, load_profile, load_settings
+from jobradar.config import (
+    InterestBonus,
+    InterestDomain,
+    ResumeSettings,
+    Settings,
+    load_companies,
+    load_profile,
+    load_settings,
+)
 from jobradar.models import (
     DateTrust,
     Job,
@@ -95,9 +103,62 @@ def companies():
     return load_companies(CONFIG_DIR)
 
 
+# The fixture persona's own resume list, matching the files in tests/fixtures/config/resumes/.
+# Pinned here rather than read from config/settings.yaml: a user who renames or replaces
+# their resumes there must not break the suite (no test may depend on user-tunable config).
+FIXTURE_RESUMES = (
+    ResumeSettings(
+        key="ai_ml", file="ai_ml.md", label="AI/ML",
+        when="the role's core is ML, LLM or AI work",
+    ),
+    ResumeSettings(
+        key="swe", file="swe.md", label="SWE",
+        when="it is general software engineering where AI is one tool among many",
+    ),
+)
+
+
 @pytest.fixture
 def profile():
-    return load_profile(PROFILE_DIR, load_settings(CONFIG_DIR).resumes)
+    return load_profile(PROFILE_DIR, FIXTURE_RESUMES)
+
+
+# The example persona's interest domains, as the template ships them. Tests about how the
+# bonus mechanics treat *these* domains (ai_core / robotics / health_tech) use the
+# `example_settings` fixture, so a user replacing the domains with their own can't break them.
+FIXTURE_INTEREST_BONUS = InterestBonus(
+    domains=[
+        InterestDomain(
+            flag="ai_core", points=2, company_tags=["ai"], emoji="🧠",
+            description="the role itself builds AI/ML systems — training, evaluation, "
+                        "inference infrastructure — rather than merely using an AI product",
+        ),
+        InterestDomain(
+            flag="robotics", points=2, company_tags=["robotics"], emoji="🤖",
+            description="robotics, autonomy, embodied AI, perception or control for "
+                        "physical systems",
+        ),
+        InterestDomain(
+            flag="health_tech", points=1.5, company_tags=["health_tech"], emoji="🩺",
+            description="healthcare, clinical workflows, biotech, medical devices or "
+                        "health data",
+        ),
+    ],
+    max_total=2,
+)
+
+
+@pytest.fixture
+def example_settings(settings) -> Settings:
+    """The real settings with the example persona's resumes and interest domains pinned.
+
+    For tests that name a specific resume key or domain flag. Everything else still comes
+    from the shipped settings.yaml.
+    """
+    return settings.model_copy(update={
+        "resumes": list(FIXTURE_RESUMES),
+        "interest_bonus": FIXTURE_INTEREST_BONUS,
+    })
 
 
 @pytest.fixture

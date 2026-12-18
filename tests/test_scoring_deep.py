@@ -126,42 +126,42 @@ class TestWeighting:
 
 
 class TestInterestBonus:
-    def test_ai_core_flag_lifts_domain(self, settings, job_factory):
+    def test_ai_core_flag_lifts_domain(self, example_settings, job_factory):
         screen = _screen(
             scores={**dict.fromkeys(SCORE_FIELDS, 0), "domain_interest": 7},
             flags=["ai_core"],
         )
-        scored = score_job(job_factory(days_old=1), screen, settings)
+        scored = score_job(job_factory(days_old=1), screen, example_settings)
         assert scored.domain_interest_raw == 7
         assert scored.domain_interest_adjusted == pytest.approx(9.0)
 
-    def test_company_tag_also_grants_the_bonus(self, settings, job_factory):
+    def test_company_tag_also_grants_the_bonus(self, example_settings, job_factory):
         """A robotics role at a tagged company gets the bonus with no flag from the model."""
         job = job_factory(days_old=1)
         job.company_tags = [CompanyTag.ROBOTICS]
         screen = _screen(scores={**dict.fromkeys(SCORE_FIELDS, 0), "domain_interest": 5})
-        assert interest_bonus_for(job, screen, settings) == {"robotics": 2.0}
+        assert interest_bonus_for(job, screen, example_settings) == {"robotics": 2.0}
 
-    def test_flag_grants_the_bonus_without_a_tag(self, settings, job_factory):
+    def test_flag_grants_the_bonus_without_a_tag(self, example_settings, job_factory):
         """And a robotics role at an untagged company still gets it."""
         job = job_factory(days_old=1)
         assert job.company_tags == []
         screen = _screen(flags=["robotics"])
-        assert "robotics" in interest_bonus_for(job, screen, settings)
+        assert "robotics" in interest_bonus_for(job, screen, example_settings)
 
-    def test_bonus_is_capped_at_ten(self, settings, job_factory):
+    def test_bonus_is_capped_at_ten(self, example_settings, job_factory):
         job = job_factory(days_old=1)
         job.company_tags = [CompanyTag.ROBOTICS, CompanyTag.HEALTH_TECH]
         screen = _screen(
             scores={**dict.fromkeys(SCORE_FIELDS, 0), "domain_interest": 9},
             flags=["ai_core", "robotics", "health_tech"],
         )
-        scored = score_job(job, screen, settings)
+        scored = score_job(job, screen, example_settings)
         assert scored.domain_interest_adjusted == 10.0
 
-    def test_health_tech_is_a_tiebreaker_not_a_driver(self, settings):
+    def test_health_tech_is_a_tiebreaker_not_a_driver(self, example_settings):
         """The shipped example ranks its domains; a tiebreaker scores below a real one."""
-        bonus = settings.interest_bonus
+        bonus = example_settings.interest_bonus
         assert bonus.points_for("health_tech") < bonus.points_for("ai_core")
         assert bonus.points_for("health_tech") < bonus.points_for("robotics")
 

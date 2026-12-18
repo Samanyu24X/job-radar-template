@@ -4,6 +4,7 @@ version = "0.1.0"
 description = "Personal daily pipeline for new-grad SWE / AI-ML job postings"
 requires-python = ">=3.12,<3.13"
 dependencies = [
+    "certifi>=2024.8.30",          # CA bundle for SMTP STARTTLS (see mailer.py)
     "httpx>=0.28.1",
     "pydantic>=2.10.0",
     "pyyaml>=6.0.2",
