@@ -6,6 +6,7 @@ real connection.
 
 from __future__ import annotations
 
+import ssl
 from datetime import datetime, timedelta, timezone
 
 import pytest
@@ -115,12 +116,12 @@ class TestFinderDigest:
         assert "comp n/a" in out.text
         assert "comp n/a" in out.html
 
-    def test_resume_is_shown_as_a_label(self, settings, job_factory):
+    def test_resume_is_shown_as_a_label(self, example_settings, job_factory):
         job = job_factory(title="ML Engineer New Grad", days_old=1, now_=NOW)
         scored = score_job(
-            job, _screen(job_id=job.id, recommended_resume="ai_ml"), settings, now=NOW,
+            job, _screen(job_id=job.id, recommended_resume="ai_ml"), example_settings, now=NOW,
         )
-        out = self._render(settings, [scored])
+        out = self._render(example_settings, [scored])
         assert "AI/ML" in out.text
         assert "AI/ML" in out.html
 
@@ -680,6 +681,45 @@ class TestMailer:
             send_email(settings=settings, subject="s", html="h", text="t")
         assert secret not in str(exc.value)
         assert "App Password" in str(exc.value)
+
+    @pytest.mark.parametrize(
+        ("error", "says", "does_not_say"),
+        [
+            (ssl.SSLCertVerificationError("certificate verify failed"),
+             "certificate", "Check network access"),
+            (ConnectionRefusedError("refused"), "Check network access", "certificate"),
+        ],
+    )
+    def test_a_cert_failure_is_not_reported_as_a_network_one(
+        self, settings, monkeypatch, error, says, does_not_say,
+    ):
+        """A missing CA bundle used to say 'check network access' on a working network."""
+        import smtplib
+
+        monkeypatch.setenv("GMAIL_ADDRESS", "a@b.com")
+        monkeypatch.setenv("GMAIL_APP_PASSWORD", "x" * 16)
+
+        class FakeSMTP:
+            def __init__(self, *a, **k):
+                pass
+
+            def __enter__(self):
+                return self
+
+            def __exit__(self, *a):
+                return False
+
+            def ehlo(self):
+                pass
+
+            def starttls(self, **k):
+                raise error
+
+        monkeypatch.setattr(smtplib, "SMTP", FakeSMTP)
+        with pytest.raises(MailerError) as exc:
+            send_email(settings=settings, subject="s", html="h", text="t")
+        assert says in str(exc.value)
+        assert does_not_say not in str(exc.value)
 
     def test_a_successful_send_reports_details(self, settings, monkeypatch):
         import smtplib
