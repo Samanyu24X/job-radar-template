@@ -98,14 +98,28 @@ def parse_epoch(value: int | float | None, *, unit: str = "s") -> datetime | Non
 _MONEY = re.compile(
     r"\$\s*(\d{1,3}(?:,\d{3})+|\d+(?:\.\d+)?)\s*([kK])?",
 )
-_HOURLY = re.compile(r"\b(per\s+hour|/\s*hour|hourly|an\s+hour|/hr|per\s+hr)\b", re.I)
+# NOTE the alternatives beginning with "/" carry no leading \b: a word boundary cannot match
+# between the start of the string and "/", so a single leading \b silently disabled the
+# "/hour" and "/hr" forms. "$120/hr" was read as $120,000 and cleared comp_floor_usd.
+_HOURLY = re.compile(
+    r"(?:\bper\s+hours?\b|\ban\s+hour\b|\bhourly\b|\bper\s+hr\b"
+    r"|/\s*hours?\b|/\s*hr\b)",
+    re.I,
+)
 _RANGE_HINT = re.compile(r"\b(salary|compensation|base pay|pay range|base salary)\b", re.I)
 
 
 def _money_to_float(num: str, k_suffix: str | None) -> float:
     value = float(num.replace(",", ""))
-    if k_suffix or value < 1000:
-        value *= 1000
+    if k_suffix:
+        return value * 1000
+    # A bare figure under 1000 is k-shorthand -- "$150 - $200k" writes the low end plain.
+    # But only when it is a whole number: nobody writes $61,000 as "$61.00". A figure with
+    # cents is an hourly rate or a literal amount, and scaling it invented a salary that
+    # looked real -- "$61.00/hour" became comp_max $61,000, and at $120/hour it would have
+    # cleared comp_floor_usd and reached the screener as a plausible full-time salary.
+    if value < 1000 and "." not in num:
+        return value * 1000
     return value
 
 

@@ -4,6 +4,8 @@ from __future__ import annotations
 
 from datetime import datetime, timezone
 
+import pytest
+
 from jobradar.models import make_fingerprint, normalize_company, normalize_title
 from jobradar.normalize import (
     comp_from_structured,
@@ -93,6 +95,41 @@ class TestComp:
     def test_hourly_is_ignored(self):
         """An hourly rate is not an annual salary — reporting it would trip the comp floor."""
         assert parse_comp("$50 per hour") == (None, None, None)
+
+    @pytest.mark.parametrize("text", [
+        "Pay: $61.00/hour",
+        "Pay: $61.00 per hour",
+        "The rate is $120.00 hourly",
+        "$45.50/hr",
+    ])
+    def test_an_hourly_rate_with_cents_is_never_read_as_thousands(self, text):
+        """Found in a real digest: "$61.00/hour" was reported as comp max $61,000.
+
+        A bare figure under 1000 is treated as k-shorthand, because "$150 - $200k" writes
+        the low end plain. Applied to cents it fabricated a salary: at $120.00/hour the
+        job would have cleared comp_floor_usd and reached the screener looking full-time.
+        Nobody writes $61,000 as "$61.00", so a fractional part rules k-shorthand out.
+        """
+        assert parse_comp(text) == (None, None, None)
+
+    @pytest.mark.parametrize("text", [
+        "Pay: $61/hour",
+        "Rate: $120/hr",
+        "Pay: $55 / hour",
+        "Comp: $70/hours",
+    ])
+    def test_a_slash_hourly_rate_is_ignored(self, text):
+        """`_HOURLY` began with a single \\b, which cannot match before "/", so the
+        "/hour" and "/hr" forms never matched at all. "$120/hr" was read as $120,000 —
+        above comp_floor_usd, so it reached the screener as a plausible salary rather
+        than being dropped.
+        """
+        assert parse_comp(text) == (None, None, None)
+
+    def test_k_shorthand_on_a_plain_low_end_still_works(self):
+        """The case the sub-1000 scaling exists for — it must survive the fix above."""
+        lo, hi, _ = parse_comp("Salary: $150 - $200k")
+        assert (lo, hi) == (150_000, 200_000)
 
     def test_no_money_found(self):
         assert parse_comp("Competitive compensation and equity.") == (None, None, None)
