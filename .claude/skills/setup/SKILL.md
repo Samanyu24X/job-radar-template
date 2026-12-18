@@ -122,6 +122,14 @@ It reports the resolved backend and whether they are signed in. `claude --versio
 CLI is installed, not that it is authenticated. On an auth error, send them to
 `claude auth login`.
 
+If they configured email, prove it before spending anything:
+
+```bash
+uv run jobradar send-test        # one test message over Gmail SMTP
+```
+
+A bad App Password should surface here, not after a digest has been built.
+
 Then, once the funnel looks right and they say go ahead, the first live call:
 
 ```bash

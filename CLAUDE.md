@@ -130,13 +130,34 @@ flag vocabulary is part of what the screener was asked for, so stored results pr
 If this inverts, one dry run silently swallows a day of postings — in state, so never shown
 again, but never emailed either. Covered by `tests/test_state.py`.
 
+**This does not mean a dry run writes nothing.** `run --dry-run` (with the LLM) *does* call
+`state.save()`, on purpose: it keeps the screen cache and the usage counters, so a re-run
+re-screens nothing and `max_calls_per_month` doesn't undercount calls that were really made.
+The invariant is about `status`, not about whether the file was touched — and nothing on that
+path marks a job `emailed` or `shown`. Do not "restore" the invariant by deleting that save:
+it was missing once, the branch printed "Screen cache and usage counters saved" while saving
+nothing, and `TestDryRunSavesWhatItClaims` exists to catch exactly that regression.
+(`--no-llm` without `--persist` still writes nothing, and says so.)
+
 **An exact date never loses to a fuzzy one.** All date reasoning lives in `freshness.py`; the
 digest renders ages from `humanize_age`/`age_label` so the email can't disagree with the
 scoring. Covered by `tests/test_freshness.py::TestCrossSourcePrecedence`.
 
+## `--json` owns stdout
+
+A command with a `--json` flag must put **only** the payload on stdout. `run --json` is
+documented as machine-readable, and it used to print progress lines before the array and the
+whole filter funnel after it, so `json.load` on raw stdout failed.
+
+`@_json_aware` (in `cli.py`) points `sys.stdout` at stderr for the duration of such a command
+and keeps the real stream aside for the payload, which `_emit_payload()` writes to. This works
+because `click.echo` resolves stdout per call, so the ~50 existing echo calls needed no edits.
+**A new command that takes `--json` must carry the decorator** — `tests/test_cli_json.py`
+parametrizes over every command with the flag and fails if one doesn't.
+
 ## Tests
 
-`uv run pytest` — 656 tests, no network. Sources are tested through pure `parse()`
+`uv run pytest` — 685 tests, no network. Sources are tested through pure `parse()`
 classmethods against recorded fixtures; `conftest.py` raises on any real socket connection.
 
 **The suite never reads the user's config.** `tests/fixtures/config/` holds a fictional
@@ -221,7 +242,11 @@ uv run jobradar discover                 # resolve companies.yaml -> data/boards
 uv run jobradar run --no-llm --dry-run   # fetch, dedupe, filter; writes nothing, sends nothing
 uv run jobradar run --no-llm --dry-run --explain   # + filter funnel and drop reasons
 uv run jobradar run --no-llm --dry-run --persist   # record as seen (status stays `new`)
-uv run jobradar llm-check --dry-run      # show the screen prompt without calling anything
+uv run jobradar llm-check --dry-run      # backend, auth status and the prompt; calls nothing
+uv run jobradar llm-check                # ONE real batch — the first live test
+uv run jobradar send-test                # prove Gmail SMTP works before a real run
+uv run jobradar deep <id>                # deep-analyze one job on demand (2 calls)
+uv run jobradar backlog-report           # every cached-screened unseen job; zero LLM calls
 uv run jobradar state | show <id> | mark <id> applied|skipped
 
 uv run pytest

@@ -134,6 +134,16 @@ Calls nothing. It prints which backend it resolved, **whether you are signed in*
 and the exact `claude -p` command it would run. `claude --version` only proves the CLI is
 installed; this proves it is signed in. If it isn't, run `claude auth login`.
 
+### Prove email works — free
+
+```bash
+uv run jobradar send-test
+```
+
+Sends one short test message to `email.to` over Gmail SMTP. Do this before the first real
+run, so a bad App Password surfaces now rather than after you've spent calls building a
+digest that can't be delivered.
+
 ### Then one real call, before a whole run
 
 ```bash
