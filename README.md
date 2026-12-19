@@ -220,7 +220,8 @@ confirm the prompt, or no cron and no `workflow_dispatch` will ever fire. Secret
 **Settings → Secrets and variables → Actions → New repository secret**; a fork does not
 inherit the upstream repo's secrets.
 
-Repository secrets:
+Repository secrets (note that this route keeps a subscription credential in GitHub's secret
+store — the local run keeps your Claude login on your own machine; see SCHEDULING.md):
 
 | Secret | Needed for | Where it comes from |
 |---|---|---|

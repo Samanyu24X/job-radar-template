@@ -134,6 +134,13 @@ Either way you also need the repository secrets in README's table
 (`CLAUDE_CODE_OAUTH_TOKEN`, `GMAIL_ADDRESS`, `GMAIL_APP_PASSWORD`), and Actions enabled on
 the fork. **Do not un-ignore your config on a public fork.**
 
+One more thing to weigh before you paste that token: **the dispatch route stores a
+subscription credential in GitHub's secret store and runs the CLI on GitHub's runner.** The
+local run keeps your Claude login on your own machine and sends nothing anywhere — it is the
+only path where no credential of yours passes through a third party. Running Claude Code
+headless on a schedule for your own use is fine; which service holds the token is a separate
+decision, and worth making deliberately rather than by following the shortest set of steps.
+
 `scripts/trigger-digest.sh` and `com.jobradar.daily.plist` are the dispatch-route pair, kept
 for that case. They fire `workflow_dispatch` with `force=false` — load-bearing, because the
 workflow's `force` input defaults to *true* and a forcing trigger would double-send on any
